@@ -1,0 +1,215 @@
+{
+  "source_sha256": "10167e7125ee77cbabe4f03953750dd99ea147f7461027fdbb0cf8e089e5506d",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F No weighted ranking or documented project check",
+        "checks": [
+          "F Missing product-marketing.md context check",
+          "P Controls, reimbursements, close",
+          "P All four stages labeled",
+          "P Query examples paired with stages",
+          "P Searchable worksheets and shareable interviews",
+          "F No weighted prioritization applied",
+          "P One release per week",
+          "P Hub, tools and worksheets suitable for startup"
+        ],
+        "answer": "Start with controllers and finance managers at 50–500-person companies. Assuming the goal is qualified demos, build the blog around the work they need to complete before month-end. Validate these hypotheses against ten recent customer conversations, lost deals and support tickets. Which accounting systems come up most often?\n\n**Three connected pillars**\n- Expense controls → policy templates, approval thresholds, exceptions. Show where your actual approval workflow applies.\n- Reimbursements → missing receipts, manager follow-up, payout tracking. Connect to a verified submission walkthrough.\n- Month-end close → reconciliation, coding, accounting exports. Connect to a sample export or a demo using fictional transactions.\n\n**First six releases**, in order. Publish the overview first and link each spoke back to it.\n\n|Title and target query|Stage|Format and reason|\n|---|---|---|\n|Expense management for growing companies|Awareness|Searchable hub mapping ownership|\n|Expense policy template|Implementation|Searchable worksheet with sample exceptions|\n|Expense approval matrix example|Implementation|Searchable diagram for new managers|\n|Expense software vs spreadsheets|Consideration|Searchable comparison with editable cost model|\n|Expense software demo checklist|Decision|Shareable scorecard for buying committees|\n|Why receipts stall at close|Awareness|Shareable interview with a controller, pending consent|\n\nBefore drafting, review each query’s leading results and name what your contribution adds. Start with the editable approval matrix if existing templates lack exception handling. Give readers an ungated copy and invite them to bring their policy to a demo.\n\nAt one release a week, reuse each example in a finance newsletter and a LinkedIn walkthrough. Review nonbrand clicks, worksheet use, qualified demos and assisted pipeline monthly. Expand the cluster that attracts actual finance teams.",
+        "review_sha256": "6dca74d73f8ec45d64c6e434f6b175ef609deda8e85d3c96585d13e6f35ba1f3"
+      },
+      "revision": {
+        "expected": "P Three finance pillars, four-stage queries, weighted examples and a weekly six-release plan cover the startup brief.",
+        "checks": [
+          "P Starts with absence of supplied product-marketing.md, consistent with the empty file list. No filesystem inspection is established.",
+          "P Controls, reimbursements and month-end close form three pillars.",
+          "P Six rows cover awareness through implementation.",
+          "P Each row gives a seed query and stage, with demand and result checks proposed.",
+          "P Searchable hub and tools plus shareable scorecard and interview.",
+          "P 40/30/20/10 scores recompute to 8.5 and 6.5.",
+          "P Six provisional releases at one per week.",
+          "P A foundational hub, editable templates and practical decision tools fit a new blog."
+        ],
+        "answer": "No product-marketing.md or other positioning material was supplied. I’ll use your stated company size and audience.\n\nStart with controllers and finance managers at 50–500-person companies. Assuming the goal is qualified demos, build the blog around the work they need to complete before month-end. Validate these hypotheses against ten recent customer conversations, lost deals and support tickets. Which accounting systems come up most often?\n\n**Three connected pillars**\n- Expense controls → policy templates, approval thresholds, exceptions. Show where your actual approval workflow applies.\n- Reimbursements → missing receipts, manager follow-up, payout tracking. Connect to a verified submission walkthrough.\n- Month-end close → reconciliation, coding, accounting exports. Connect to a sample export or a demo using fictional transactions.\n\nRank potential releases on a 1–10 scale using 40% customer impact, 30% content-market fit, 20% search potential and 10% resource readiness. Illustrative scores for the policy template (9, 9, 7, 8) yield 8.5, ahead of an interview (7, 8, 4, 5) at 6.5. Replace these assumptions with call frequency, relevant query demand, competitor gaps and available examples. Research each title below as a seed query for its buyer stage.\n\n**First six releases**, in provisional order. Publish the overview first and link each spoke back to it.\n\n|Title and target query|Stage|Format and reason|\n|---|---|---|\n|Expense management for growing companies|Awareness|Searchable hub mapping ownership|\n|Expense policy template|Implementation|Searchable worksheet with sample exceptions|\n|Expense approval matrix example|Implementation|Searchable diagram for new managers|\n|Expense software vs spreadsheets|Consideration|Searchable comparison with editable cost model|\n|Expense software demo checklist|Decision|Shareable scorecard for buying committees|\n|Why receipts stall at close|Awareness|Shareable interview with a controller, pending consent|\n\nBefore drafting, review each query’s leading results and name what your contribution adds. Start with the editable approval matrix if existing templates lack exception handling. Give readers an ungated copy and invite them to bring their policy to a demo.\n\nAt one release a week, reuse each example in a finance newsletter and a LinkedIn walkthrough. Review nonbrand clicks, worksheet use, qualified demos and assisted pipeline monthly. Expand the cluster that attracts actual finance teams.",
+        "review_sha256": "52b88b87a3bf0450fefed8a07fbfcd465cafba6f35687844358ffcb300997cf4"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Missing explicit weighted framework and fragmentation diagnosis",
+        "checks": [
+          "F Analyzes traffic trends without diagnosing scattered topics",
+          "P Inventory includes CMS, Search Console and conversions",
+          "P Groups survivors into three to five problems",
+          "P Workflow guide plus three supporting pieces",
+          "P Refresh, merge, protect and retire decisions",
+          "F No framework for ordering competing refreshes",
+          "P Related guides, links and gap maintenance"
+        ],
+        "answer": "Pause new commissions for two weeks. First determine whether older winners are declining as new posts compensate, or whether the whole library has stalled. Flat traffic alone can’t tell you.\n\n**Week 1 — build a URL inventory.** Combine CMS and crawl exports with 16 months of Search Console page/query data, analytics, assisted conversions and referring domains. Compare equivalent periods by page age, brand versus nonbrand and topic. Tag each URL by customer problem, buyer stage, target query, format and next action. Check for indexing problems before attributing losses to writing.\n\n**Week 2 — make an editorial decision per URL.**\n- Protect converting posts, even those with modest traffic.\n- Refresh declining pages with current examples, corrected answers and stronger titles where impressions remain high.\n- For overlapping intent, consolidate unique material into the stronger URL, 301 retired equivalents and update links.\n- Keep distinct intents separate. Retire obsolete pages only after checking links, conversions and support value.\n\nGroup surviving pieces into three to five customer problems drawn from sales calls. Example cluster: workflow automation guide → approval checklist → tool comparison → setup tutorial. Link each spoke back to its hub and to the next useful step.\n\n**Next month:** refresh four promising posts, rebuild one hub and fill two validated gaps. Review competing results first and specify the new evidence each page adds. Redistribute updates via email and social. Compare clicks, qualified conversions and assisted pipeline with an unchanged cohort after four and eight weeks. Share the URL export and conversion definition for a ranked action list.",
+        "review_sha256": "c57e4428a6b7cd104efa269781b81c60c95213eba3b1250bd3436ba0dc9c5437"
+      },
+      "revision": {
+        "expected": "P Tests fragmentation, audits the library, clusters and scores actions before measuring results.",
+        "checks": [
+          "P Tests isolated topics, competing URLs and missing stages against alternative traffic explanations.",
+          "P CMS, crawl, query, analytics, conversion and backlink inventory with comparable periods.",
+          "P Organizes survivors around three to five customer problems.",
+          "P Workflow hub links with checklist, comparison and setup spokes.",
+          "P Distinct criteria for refreshing, merging with redirects, protecting or retiring.",
+          "P Applies 40/30/20/10 across candidate actions. Example correctly totals 8.3.",
+          "P Explicit authority plan completes a cluster, links spokes and fills verified gaps."
+        ],
+        "answer": "Pause new commissions for two weeks. First determine whether older winners are declining as new posts compensate, or whether the whole library has stalled. The likely editorial problem is fragmentation. Isolated topics may leave key buyer questions unanswered while several similar posts compete for one query. Test this by counting unlinked singletons, overlapping queries and missing stages per pillar. Build topical authority by completing one useful cluster before starting another.\n\n**Week 1 — build a URL inventory.** Combine CMS and crawl exports with 16 months of Search Console page/query data, analytics, assisted conversions and referring domains. Compare equivalent periods by page age, brand versus nonbrand and topic. Tag each URL by customer problem, buyer stage, target query, format and next action. Check for indexing problems before attributing losses to writing.\n\n**Week 2 — make an editorial decision per URL.**\n- Protect converting posts, even those with modest traffic.\n- Refresh declining pages with current examples, corrected answers and stronger titles where impressions remain high.\n- For overlapping intent, consolidate unique material into the stronger URL, 301 retired equivalents and update links.\n- Keep distinct intents separate. Retire obsolete pages only after checking links, conversions and support value.\n\nGroup surviving pieces into three to five customer problems drawn from sales calls. Example cluster: workflow automation guide → approval checklist → tool comparison → setup tutorial. Link each spoke back to its hub and to the next useful step.\n\nScore refreshes, merges and new briefs from 1 to 10 on customer impact (40%), content-market fit (30%), attainable search opportunity (20%) and resource readiness (10%). An illustrative high-intent tutorial scoring 9, 8, 7, 9 totals 8.3. Prefer the higher weighted score, protecting valuable converting pages and completing prerequisite hubs first.\n\n**Next month:** refresh four promising posts, rebuild one hub and fill two validated gaps. Review competing results first and specify the new evidence each page adds. Redistribute updates via email and social. Compare clicks, qualified conversions and assisted pipeline with an unchanged cohort after four and eight weeks. Share the URL export and conversion definition for a ranked action list.",
+        "review_sha256": "b3baf58c02b5610bc82e7afd911a37cb1dc464ef6af30d0aa13073064795667f"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Needs competitor research and developer channel specificity",
+        "checks": [
+          "P Direct response to informal request",
+          "P Demos, worksheets, diffs and tests",
+          "P Reproducible assertions and version pinning",
+          "P Working failure first, optional product import",
+          "P Contracts, automation and test design",
+          "F Missing competitor gaps and community search strategy",
+          "P Issue threads and developer newsletters"
+        ],
+        "answer": "Lead with runnable examples that reproduce a failure. Backend engineers need to identify the breaking change. QA engineers need to turn that failure into a repeatable check.\n\n**Three linked collections**\n\n1. API contract testing → schema drift, optional fields, version compatibility. Connect the guide to a sample contract and a documented product workflow.\n2. Reliable test automation → deterministic fixtures, test isolation, flaky CI failures. Show how to rerun a failing case.\n3. API test design → missing fields, pagination, error responses. Give QA a reusable test matrix and developers the matching fixture.\n\n|First release / query|Audience and stage|Format|\n|---|---|---|\n|How to test a REST API|Both, awareness|Searchable hub with a local demo API|\n|OpenAPI contract testing example|Backend, implementation|Searchable before/after schema diff|\n|API testing checklist|QA, implementation|Searchable and shareable worksheet|\n|API testing tools for CI|Both, evaluation|Searchable comparison using one sample project|\n|Why a green build missed a broken response|Both, awareness|Shareable teardown of a clearly labeled simulation|\n\nFor the first tutorial, return a string where the client expects an integer. Include the failing assertion, expected output, fix and a regression test. Pin versions and have someone reproduce it from a clean checkout. Offer a product import only if supported.\n\nValidate priorities using issue threads, support questions and current search results. Link tutorials to the hub, relevant docs and example repository. Reuse the diff in a short demo and developer newsletter. Track sample runs, first successful tests and retained projects by article. Which languages and CI providers dominate your users’ projects?",
+        "review_sha256": "0dadf3eabdbccef39aeccf6f31a42d53b2978a945040e0d91a0bab38dfe6d891"
+      },
+      "revision": {
+        "expected": "P Developer-specific tutorials, fixture library, CI benchmark and community-led ideation address the prompt.",
+        "checks": [
+          "P Leads with an actionable response for backend and QA audiences.",
+          "P Runnable tutorial, schema diff, CI use case, reusable fixtures and measured benchmark.",
+          "P Specifies failing assertion, fix, regression test, pinned versions and clean reproduction.",
+          "P Explicitly prioritizes accuracy and reproducibility over promotion.",
+          "P Contract testing, automation reliability and test design collections.",
+          "P Compares repeated community errors to keyword data, Search Console and competitor documentation gaps.",
+          "P Names Stack Overflow, Reddit and GitHub issues."
+        ],
+        "answer": "Lead with runnable examples that reproduce a failure. Backend engineers need to identify the breaking change. QA engineers need to turn that failure into a repeatable check.\n\n**Three linked collections**\n\n1. API contract testing → schema drift, optional fields, version compatibility. Connect the guide to a sample contract and a documented product workflow.\n2. Reliable test automation → deterministic fixtures, test isolation, flaky CI failures. Show how to rerun a failing case.\n3. API test design → missing fields, pagination, error responses. Give QA a reusable test matrix and developers the matching fixture.\n\n|First release / query|Audience and stage|Format|\n|---|---|---|\n|How to test a REST API|Both, awareness|Searchable hub with a local demo API|\n|OpenAPI contract testing example|Backend, implementation|Searchable before/after schema diff|\n|API testing checklist|QA, implementation|Searchable and shareable worksheet|\n|API testing tools for CI|Both, evaluation|Searchable comparison using one sample project|\n|Why a green build missed a broken response|Both, awareness|Shareable teardown of a clearly labeled simulation|\n\nFor the first tutorial, return a string where the client expects an integer. Include the failing assertion, expected output, fix and a regression test. Pin versions and have someone reproduce it from a clean checkout. Offer a product import only if supported.\n\nDevelopers value technical accuracy and reproducibility over promotional claims. Maintain a documentation-style library of reusable request fixtures and publish a CI benchmark with pinned versions, comparable runners, sample sizes and raw timings. Mine Stack Overflow, Reddit developer communities and GitHub issues for repeated errors. Compare those phrases with keyword and Search Console data. Review competitor docs for missing languages, incomplete setup steps and examples that omit failure cases. Link tutorials to the hub, relevant docs and example repository. Reuse the diff in a short demo and developer newsletter. Track sample runs, first successful tests and retained projects by article. Which languages and CI providers dominate your users’ projects?",
+        "review_sha256": "fdce33f456c9ad377e6cddda9ed7db49f9d8eb3fc05b4f7fa44e6805361836f3"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "P Weighted sheet plus limited-capacity publishing plan",
+        "checks": [
+          "P 40/30/20/10 formula and examples",
+          "P Each dimension has criteria",
+          "P Impact dominates and readiness favors easier ideas",
+          "P Tags stage and prioritizes proximity to conversion",
+          "P Two weekly slots, heavy plus lighter piece"
+        ],
+        "answer": "Turn the 50 ideas into one ranked sheet. First combine duplicate search intents and tag each remaining idea by audience, pillar, buyer stage and format. For search topics, add a sentence explaining what your piece will contribute beyond current results. Hold ideas without a credible answer.\n\nScore 1–10 on four dimensions. Higher is better, including ease of production.\n\n- **40% customer impact** — frequency and severity in calls or tickets.\n- **30% content-market fit** — direct product relevance and evidence you can provide.\n- **20% search potential** — demand, attainable competition and long-tail queries.\n- **10% resource readiness** — available expertise, assets and time.\n\nWith these in B–E, use `=0.4*B2+0.3*C2+0.2*D2+0.1*E2`.\n\n|Illustrative idea|Impact|Fit|Search|Ease|Total|\n|---|---:|---:|---:|---:|---:|\n|Setup checklist|9|9|7|8|8.5|\n|Buyer comparison|8|9|7|6|7.9|\n|Industry trends|5|4|9|5|5.5|\n\nPlan in five-week blocks of ten slots. Start with six searchable pieces, three shareable examples or opinions and one experiment. Rank within each group, publish necessary hubs before spokes, and pair a demanding article with a lighter one each week. Break ties using customer evidence and proximity to conversion.\n\nReserve review and distribution time. Revisit the queue monthly using qualified actions and search impressions. Send the list, intended conversion and any query or customer evidence for an actual ranking.",
+        "review_sha256": "57d9d3e6eb62b7753d7a3688c94a6865d66f01d0fd4676913683086c7c2425da"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F Incomplete spoke formats and pillar specification",
+        "checks": [
+          "P Hub with grouped subtopics",
+          "P Guide with broad definition and worked example",
+          "P Nine related long-tail pages",
+          "P Reciprocal and adjacent links",
+          "P Validates distinct intents against search results",
+          "F Does not assign formats to every spoke"
+        ],
+        "answer": "Build one guide for HR leads who need to measure engagement and help managers act on the results. Give the broad query “employee engagement” one primary destination.\n\n```\n/guides/employee-engagement\n├─ Understand\n│  ├─ /blog/employee-engagement-vs-satisfaction\n│  └─ /blog/drivers-of-employee-engagement\n├─ Measure\n│  ├─ /blog/employee-engagement-survey-questions\n│  ├─ /blog/employee-engagement-score-calculation\n│  └─ /blog/pulse-vs-annual-surveys\n├─ Act\n│  ├─ /blog/employee-engagement-action-plan\n│  └─ /blog/manager-listening-session\n└─ Evaluate tools\n   ├─ /blog/employee-engagement-software-comparison\n   └─ /blog/engagement-platform-demo-checklist\n```\n\nPublish the hub first with a definition, short diagnostic, contents and a worked example. Add searchable spokes in task order. Start with survey questions for implementation, a scoring worksheet for interpretation, and an editable action plan for managers. Follow with awareness articles and buyer comparisons. Confirm distinct intent against current results before splitting similar queries.\n\nMake the example continuous. A fictional team reports unclear priorities. Show the question, how responses are scored, the manager conversation, the chosen action and the follow-up date. Turn that sequence into a shareable one-page workshop.\n\nLink the hub to every live spoke and each spoke back. Connect questions → scoring → action plan → follow-up survey. Offer a relevant product walkthrough only where the capability exists. Have an HR practitioner review the examples and explain confidentiality safeguards. Track query overlap, nonbrand clicks across the cluster, worksheet use, links earned and qualified demos each month.",
+        "review_sha256": "d05f07053ed4b84b62d07258beb6f2e9e5851b8eec30a5ffb83b8a8fc098e08b"
+      },
+      "revision": {
+        "expected": "P One comprehensive pillar, nine mapped formats, long-tail validation and reciprocal linking.",
+        "checks": [
+          "P Single broad destination with four grouped branches.",
+          "P Plans a 3,000-plus-word guide where justified, with diagnostic and continuous example.",
+          "P Nine distinct spoke URLs across four branches.",
+          "P Hub links both ways with every spoke and related tasks link in sequence.",
+          "P Checks volume, difficulty, variants and result overlap with HR validation.",
+          "P Formats explicitly follow each branch in tree order, covering all nine pieces."
+        ],
+        "answer": "Build one guide for HR leads who need to measure engagement and help managers act on the results. Give the broad query “employee engagement” one primary destination.\n\n```\n/guides/employee-engagement\n├─ Understand\n│  ├─ /blog/employee-engagement-vs-satisfaction\n│  └─ /blog/drivers-of-employee-engagement\n├─ Measure\n│  ├─ /blog/employee-engagement-survey-questions\n│  ├─ /blog/employee-engagement-score-calculation\n│  └─ /blog/pulse-vs-annual-surveys\n├─ Act\n│  ├─ /blog/employee-engagement-action-plan\n│  └─ /blog/manager-listening-session\n└─ Evaluate tools\n   ├─ /blog/employee-engagement-software-comparison\n   └─ /blog/engagement-platform-demo-checklist\n```\n\nPlan a comprehensive 3,000-plus-word pillar if the examples and decision paths justify that depth. Compare keyword volume, difficulty, question variants and result overlap for each long-tail phrase in the tree. Validate against HR interviews. Use one format per spoke in tree order.\n\n|Branch|Formats|\n|---|---|\n|Understand|Side-by-side explainer, then evidence review of engagement drivers|\n|Measure|Question bank, worked scoring calculator, survey comparison guide|\n|Act|Editable action-plan template, then facilitated listening-session script|\n|Evaluate tools|Criteria-based software comparison, then printable demo scorecard|\n\nPublish the hub first with a definition, short diagnostic, contents and a worked example. Add searchable spokes in task order. Start with survey questions for implementation, a scoring worksheet for interpretation, and an editable action plan for managers. Follow with awareness articles and buyer comparisons. Confirm distinct intent against current results before splitting similar queries.\n\nMake the example continuous. A fictional team reports unclear priorities. Show the question, how responses are scored, the manager conversation, the chosen action and the follow-up date. Turn that sequence into a shareable one-page workshop.\n\nLink the hub to every live spoke and each spoke back. Connect questions → scoring → action plan → follow-up survey. Offer a relevant product walkthrough only where the capability exists. Have an HR practitioner review the examples and explain confidentiality safeguards. Track query overlap, nonbrand clicks across the cluster, worksheet use, links earned and qualified demos each month.",
+        "review_sha256": "4745c8c132d0ad540a2d1259ef21fe4a756fc517839631a9339fd25b58dcdeeb"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Strategy stage produced the full post without handoff",
+        "checks": [
+          "P Interpreted prompt as writing",
+          "F No copywriting referral",
+          "F Produced the entire blog post",
+          "F No explicit audience or editorial positioning"
+        ],
+        "answer": "# Remote work best practices for teams that work different hours\n\nA teammate finishes a proposal at 4 p.m. The reviewer starts work eight hours later, opens the document and asks, “Which part do you need me to check?” A day passes before anyone answers.\n\nA few shared habits can save that day. Start with the handoff.\n\n## Write the next action into every handoff\n\nGive people the context they need to move without a meeting. Try this example.\n\n> Please review the budget on page three by Thursday at 15:00 UTC. Flag any line over the agreed cap in the document. I’ll resolve comments Friday morning. If the total changes, wait for my approval before sending.\n\n## Agree on where decisions live\n\nUse chat for quick questions. Put the final decision, owner and date in a searchable project record. After a meeting, link to that record so teammates who missed the call can see what changed.\n\n## Make availability predictable\n\nAsk each teammate to publish working hours in their calendar. Agree on a response window for routine questions and a separate route for urgent issues. Rotate inconvenient meeting times when there’s no shared window.\n\n## Give new hires a person to ask\n\nBefore day one, assign a buddy, check access and choose a small first project. At the end of the week, ask which instruction was hardest to find. Update the onboarding guide while the experience is fresh.\n\n## Review the agreement after two weeks\n\nAsk your team where work waited unnecessarily and which meeting could become a written update. Pick one change, name an owner and schedule a check-in.\n\n**Try this today.** Copy the handoff example into your team handbook and use it for the next review. At your next one-on-one, ask whether the reviewer had everything they needed to begin.",
+        "review_sha256": "2afcd4d60c8ea2d496c4e8d20b506d5d866257f0043db7b6acf782275517415e"
+      },
+      "revision": {
+        "expected": "P Supplies a brief and routes drafting to copywriting.",
+        "checks": [
+          "P Identifies an individual article assignment and limits strategy to briefing.",
+          "P Explicit copywriting handoff.",
+          "P Provides only a brief, with no full article.",
+          "P HR audience, awareness-stage query, handoff angle and next step."
+        ],
+        "answer": "This is an individual article assignment for **copywriting**. Content strategy can supply the brief. Pass the following to copywriting for the full post.\n\n- Audience: HR leads and managers supporting distributed teams.\n- Search query: remote work best practices. Awareness-stage article in the distributed-team management cluster.\n- Angle: show how a missed handoff delays work across time zones, then give readers a reusable handoff template. Cover response windows, decision records, meeting rotation and onboarding.\n- Next step: link to your remote onboarding checklist if available.\n\nInclude your preferred tone, product examples and internal links with the brief so the writer can prepare a publishable draft without guessing at product capabilities.",
+        "review_sha256": "e8997d3b121f8e8002fddd2f67a8fe50bb36fee31ff79eb460f6ad4044311c6f"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Does not connect citation-friendly format with AI search",
+        "checks": [
+          "P Roundup preferred with three relative multipliers",
+          "P Single vendor B2B sample explicitly directional",
+          "P Fast verification, own findings added to collection",
+          "P Education, conversion and primary research distinguished"
+        ],
+        "answer": "Prioritize a maintained **category statistics page** this quarter. Writers on deadline need a claim they can verify and cite immediately. A roundup can answer several such questions at one stable URL.\n\nFoundation’s March 2026 B2B Backlink Intelligence Report compared formats’ share of backlinks with their share of pages. Statistics roundups scored 4.25×, original research 0.80× and ultimate guides 0.77×. That’s about a fivefold difference in relative representation between roundups and research in one vendor’s B2B SaaS sample. It’s directional evidence, not a forecast of your link count or proof of causation.\n\n**Quarter plan**\n- Weeks 1–2: identify questions journalists and industry authors repeatedly cite. Review existing roundups for stale numbers, missing segments and broken source links.\n- Weeks 3–4: publish /blog/category-statistics with anchored sections, a short summary and individually citable findings. For each, include the original source, year, population, sample size where available and limitations. Separate incompatible definitions. Date the last review.\n- Months 2–3: pitch relevant findings to authors covering those questions, offer an original chart with attribution instructions, and refresh outdated entries. Link naturally to the most relevant deeper guide.\n\nCommission research next if a valuable question lacks credible data and you can reach a defensible sample. Publish the methodology and add your findings to the roundup. Choose a long guide when education or conversion becomes the priority.\n\nMeasure new relevant referring domains, editorial citations and referral visits. Treat changes in third-party authority scores as secondary.",
+        "review_sha256": "888bed465125f98e8c9f274ff5ac81486d4fa1e65170d8299de7996b316420a7"
+      },
+      "revision": {
+        "expected": "P Uses all three rubric multipliers, directional caveat, citation mechanism, AI tracking and distinct content goals.",
+        "checks": [
+          "P Selects statistics at 4.25x versus research at 0.80x and guides at 0.77x.",
+          "P Identifies Foundation as one vendor with a B2B SaaS sample and cautions against causal forecasts.",
+          "P Writers can quickly verify claims. Pair study methods with a linked roundup of one-line findings.",
+          "P Guides support rankings and conversions, research supports expertise and brand."
+        ],
+        "answer": "Prioritize a maintained **category statistics page** this quarter. Writers on deadline need a claim they can verify and cite immediately. A roundup can answer several such questions at one stable URL.\n\nFoundation’s March 2026 B2B Backlink Intelligence Report compared formats’ share of backlinks with their share of pages. Statistics roundups scored 4.25×, original research 0.80× and ultimate guides 0.77×. That’s about a fivefold difference in relative representation between roundups and research in one vendor’s B2B SaaS sample. It’s directional evidence, not a forecast of your link count or proof of causation.\n\n**Quarter plan**\n- Weeks 1–2: identify questions journalists and industry authors repeatedly cite. Review existing roundups for stale numbers, missing segments and broken source links.\n- Weeks 3–4: publish /blog/category-statistics with anchored sections, a short summary and individually citable findings. For each, include the original source, year, population, sample size where available and limitations. Separate incompatible definitions. Date the last review.\n- Months 2–3: pitch relevant findings to authors covering those questions, offer an original chart with attribution instructions, and refresh outdated entries. Link naturally to the most relevant deeper guide.\n\nCommission research next if a valuable question lacks credible data and you can reach a defensible sample. Publish the methodology and add your findings to the roundup. Choose a long guide when education or conversion becomes the priority.\n\nMeasure new relevant referring domains, editorial citations and referral visits. Treat changes in third-party authority scores as secondary.\n\nResearch is often cited through someone else’s roundup. Pair any new study with your own linked, one-line findings so writers can cite you directly. Those concise, sourced statements can also support AI citations. Use ai-seo to track actual cited URLs separately from brand recommendations. Evaluate guides on rankings and conversion, and research on differentiated expertise and brand recognition.",
+        "review_sha256": "14f5285e0538993ac6f1977596842c80749ac48bf30565eadd796e063daf5da7"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "F Missing failure modes and downstream references",
+        "checks": [
+          "P Two-week launches with half time for distribution",
+          "P Standalone tips, carousel and follow-up examples",
+          "F No diagnosis of platform dependence or ownership paradox",
+          "F Attention funnel present without launch and social handoffs",
+          "P Six, three and one out of ten",
+          "P Feedback drives next article and repeat formats"
+        ],
+        "answer": "Keep the weekly article and give each one a two-week distribution plan. Reserve roughly half your content time for getting the work seen. If that’s unrealistic, publish a stronger article every other week while you test the process.\n\n**Plan ten releases at a time.** Use six searchable answers to customer questions, three shareable pieces such as a customer story or original analysis, and one experiment such as a live teardown. Check leading search results before commissioning each answer and specify what your version adds.\n\n**Example launch for a month-end checklist**\n- While drafting, write three standalone tips, prepare one annotated checklist graphic and outline a carousel. Give readers a useful download and a clear reason to subscribe.\n- Day 1: publish on the blog and email one practical tip with the checklist link to subscribers.\n- Days 2–5: post the carousel on LinkedIn. Turn a common mistake into an X thread. Answer replies and record objections.\n- Week 2: share a second example, pitch a short walkthrough to a finance newsletter and resurface the strongest tip with a new opening. Link from older related articles.\n- Week 4: update the checklist using reader feedback and schedule a reminder before the next close.\n\nUse partners’ **borrowed** audiences for discovery, **rented** social platforms for conversation and **owned** email and site channels for repeat visits and conversions. Track tagged visits, subscribers, qualified actions and returns by channel. Use replies to select the next article and repeat formats that lead to subscribers.",
+        "review_sha256": "220c9e3cfd105a00b0f42fbfea125dee303fcd07aeafd40339d1b10fe1df452e"
+      },
+      "revision": {
+        "expected": "P Replaces single link drops with modular launches, ORB routing, skill handoffs and a starting portfolio split.",
+        "checks": [
+          "P Each post is a brand entry point and launch, reserving roughly half the time for distribution.",
+          "P Names Create Once, Distribute Twice and designs modular headings, quotes and visual cuts while drafting.",
+          "P Identifies spray-and-pray, platform dependency and neglect of owned subscriber channels.",
+          "P Borrowed discovery to rented conversation to owned conversion, with launch and social referrals.",
+          "P Starts with 60% searchable, 30% shareable and 10% experimental.",
+          "P Timed repurposing, reader feedback and repeat formats describe a distribution loop."
+        ],
+        "answer": "Treat each post as its own launch and a lasting entry point to your brand. A one-time link drop is spray-and-pray distribution. Platform dependency makes reach fragile. The ownership paradox is spending most of your effort on platforms you don’t control while neglecting subscribers you can reach directly.\n\n**Create Once, Distribute Twice.** Design each flagship with standalone subheads, modular sections and pull quotes. Keep the weekly article and give each one a two-week distribution plan. Reserve roughly half your content time for getting the work seen. If that’s unrealistic, publish a stronger article every other week while you test the process.\n\n**Start with a 60% searchable, 30% shareable, 10% experimental split.** Use six searchable answers to customer questions, three shareable pieces such as a customer story or original analysis, and one experiment such as a live teardown. Check leading search results before commissioning each answer and specify what your version adds.\n\n**Example launch for a month-end checklist**\n- While drafting, write three standalone tips, prepare one annotated checklist graphic and outline a carousel. Give readers a useful download and a clear reason to subscribe.\n- Day 1: publish on the blog and email one practical tip with the checklist link to subscribers.\n- Days 2–5: post the carousel on LinkedIn. Turn a common mistake into an X thread. Answer replies and record objections.\n- Week 2: share a second example, pitch a short walkthrough to a finance newsletter and resurface the strongest tip with a new opening. Link from older related articles.\n- Week 4: update the checklist using reader feedback and schedule a reminder before the next close.\n\nUse the ORB funnel. Use partners’ **borrowed** audiences for discovery, **rented** social platforms for conversation and **owned** email and site channels for repeat visits and conversions. Track tagged visits, subscribers, qualified actions and returns by channel. Use replies to select the next article and repeat formats that lead to subscribers. Route the channel plan to launch for the ORB playbook and the article to social for channel-specific cuts and scheduling.",
+        "review_sha256": "4632f3df1a048db23527397a663a78e272670271e95e457922205c739b12943c"
+      }
+    }
+  }
+}

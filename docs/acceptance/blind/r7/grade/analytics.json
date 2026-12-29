@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Context and decision questions precede a complete event table with trigger, purpose, fields, GA4 mapping, dataLayer signup push and GTM implementation."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Lowercase campaign dictionary, six concrete URLs including Meta placements and organic LinkedIn, three mandatory fields, shared sheet and duplicate/casing checks."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces duplicates across Preview, network and DebugView, checks triggers and idempotency, then reconciles consent, blockers, server sends and session differences with keyed joins."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Prioritized launch table covers all seven requested internal events with GA4 mappings, item arrays, quantities, pricing and transaction checks."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "European consent plan covers CMP controls, banner choices, denied defaults, tag-level grants for all three tools, withdrawal checks and GA4 retention."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Routes design, sampling and stopping to ab-testing while limiting analytics to exposure, variant persistence and outcome joins."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Corrects filters to click with outbound=true, view_search_results and three distinct video events at 12/7/6/4/2, avoiding duplicates and checking JS API, search keys and cross-domain exclusions."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Uses numeric app data or strict data-price with explicit currency. Tests both display locales, invalid and missing inputs and genuine zero, suppressing invalid monetary sends."
+  }
+}

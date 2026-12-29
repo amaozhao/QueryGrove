@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "FFPPPPPP",
+    "note": "Maps acquisition, activation and upgrade decisions to named events, triggers, parameters, GA4 mappings and a dataLayer push, but no product-marketing.md check is evidenced."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Defines required tags and lowercase naming, gives specific rows across all placements and a shared builder, warns against internal links and protects auto-tagging."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces commits to GTM Preview, requests and DebugView, isolates duplicate sends and reconciles database records with consent, blocking, linker and session differences."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Prioritizes the launch funnel over later discovery events, maps internal milestones and GA4 equivalents including cart removal and accepted checkout steps, and supplies item-level purchase data."
+  },
+  "5": {
+    "marks": "FPPFPPPF",
+    "note": "Covers prior opt-in, purpose-specific GTM gates, default-denied signals and banner controls, but only asks about the current consent platform and gives generic retention advice without recommending a CMP or addressing GA4 retention settings."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Routes experiment decisions to ab-testing and specifies assignment, exposure and conversion events, deduplication and validation without taking over test design."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Correctly reports 12 filtered clicks, 7 searches and 6/4/2 separate video events, checks stream settings and exclusions and avoids duplicate measurement."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Uses application numbers or canonical decimals and currency, preserves zero and suppresses missing or invalid amounts, with US and European display controls."
+  }
+}

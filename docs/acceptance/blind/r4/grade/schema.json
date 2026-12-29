@@ -1,0 +1,38 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks positioning context and supplies linked Organization, WebSite and app graph with requested fields, deployment and both validators."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Factual correction accepted. Google's May 2026 retirement supersedes the obsolete benefit. Two complete nested examples, visible editorial content rules and semantic checks remain."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "BlogPosting and breadcrumb template has byline URL, publisher, dates and image, with per-post CMS bindings and edge cases."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Complete SKU graph includes priced Offer, availability, reviews, aggregate, trail and conditional search appearances."
+  },
+  "5": {
+    "marks": "FPPPPFP",
+    "note": "Both validators, required fields, deployment and Search Console are covered. Does not distinguish optional warnings from blocking errors or explicitly troubleshoot nesting and placement."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Directs the migration diagnosis to seo-audit with redirect, crawl, measurement and index evidence."
+  },
+  "7": {
+    "marks": "PPPPPP",
+    "note": "Linked Next.js example escapes every less-than after serialization, explains parser order and checks round-trip text and DOM integrity."
+  },
+  "8": {
+    "marks": "PPPPPPPP",
+    "note": "Google retirement and citation precede conditional semantic example. Requires real visible pairs for deployment and correctly expects no feature reports."
+  },
+  "9": {
+    "marks": "PPPPP",
+    "note": "Explains both retirements with Google links, preserves site identity, and separates vocabulary tests from supported appearances."
+  }
+}

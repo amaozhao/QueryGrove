@@ -1,0 +1,195 @@
+{
+  "source_sha256": "d336e380eee0217b0be6e472703434b9e6ac4a424957c6b4a080440646c8e285",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing context and named playbook",
+        "checks": [
+          "F No product-marketing.md preflight",
+          "F Industry segmentation without identifying Personas",
+          "P Workflow evidence and clean segment URL",
+          "P Search variations and results by segment",
+          "P Proof, field maps and owner",
+          "P Real estate example with metadata",
+          "P Hub, tutorials, breadcrumbs and segments",
+          "P Rejects industry name swap"
+        ],
+        "answer": "Use industry pages where the buying criteria and workflow genuinely change. Start by joining “CRM for [industry]” and “[industry] CRM” queries to qualified pipeline, customer interviews and actual product coverage. Check demand distribution and the leading results for each segment. Some queries may call for a shortlist rather than a product page.\n\n**Pilot three to five proven segments.** Give each one record containing buyer role, terminology, workflow stages, required fields, verified capabilities, constraints, consented customer proof, product owner and review date. Prefer your own templates and product examples to generic industry summaries.\n\n**Example page**\n- URL: /solutions/real-estate\n- Title/H1: CRM for Real Estate Teams | [Brand]\n- Description: Map inquiries, viewings and offers in a sample pipeline. See which follow-ups an agent owns.\n- Show an annotated sample board, an inquiry-to-viewing walkthrough, a downloadable field map, limitations and a tailored demo invitation.\n\nFor healthcare, assess a distinct use case such as managing referral partners. Confirm permitted data handling and product suitability before any claims about sensitive information or compliance. Hold the page if those questions remain open.\n\nLink /solutions to all published industries and link back via visible BreadcrumbList breadcrumbs. Connect relevant tutorials and related segments. Serve complete HTML, unique metadata and self-canonicals. Include only eligible 200 pages in an industry sitemap. Reject pages that still make sense after swapping the industry name. Monitor indexation, queries and qualified demos by segment before expanding.",
+        "review_sha256": "a7bb6aae9518774fbf917202ea1acc88da1f142feff17309d59427a1a6f77852"
+      },
+      "revision": {
+        "expected": "P Industry-specific research, evidence, template and indexing rules cover the Personas approach.",
+        "checks": [
+          "P Opens with absence of supplied product-marketing.md as the empty attachment list indicates. No project search assumed.",
+          "P Explicitly identifies Personas for differing buyer contexts.",
+          "P Own templates, consented proof and segment-specific workflows at /solutions/real-estate.",
+          "P Compares both CRM query orders, demand and result intent by industry.",
+          "P Per-industry roles, stages, fields, constraints, proof and review ownership.",
+          "P Example title, description, annotated board, field map, limitations and demo.",
+          "P /solutions directory, linked ancestors, tutorials and related sectors.",
+          "P Rejects pages that survive a simple industry-name swap."
+        ],
+        "answer": "No product-marketing.md or other project context was supplied. I’m assuming a CRM demo is the goal. Use the **Personas playbook** because each industry represents a different buyer context. Use industry pages where the buying criteria and workflow genuinely change. Start by joining “CRM for [industry]” and “[industry] CRM” queries to qualified pipeline, customer interviews and actual product coverage. Check demand distribution and the leading results for each segment. Some queries may call for a shortlist rather than a product page.\n\n**Pilot three to five proven segments.** Give each one record containing buyer role, terminology, workflow stages, required fields, verified capabilities, constraints, consented customer proof, product owner and review date. Prefer your own templates and product examples to generic industry summaries.\n\n**Example page**\n- URL: /solutions/real-estate\n- Title/H1: CRM for Real Estate Teams | [Brand]\n- Description: Map inquiries, viewings and offers in a sample pipeline. See which follow-ups an agent owns.\n- Show an annotated sample board, an inquiry-to-viewing walkthrough, a downloadable field map, limitations and a tailored demo invitation.\n\nFor healthcare, assess a distinct use case such as managing referral partners. Confirm permitted data handling and product suitability before any claims about sensitive information or compliance. Hold the page if those questions remain open.\n\nLink /solutions to all published industries and link back via visible BreadcrumbList breadcrumbs. Connect relevant tutorials and related segments. Serve complete HTML, unique metadata and self-canonicals. Include only eligible 200 pages in an industry sitemap. Reject pages that still make sense after swapping the industry name. Monitor indexation, queries and qualified demos by segment before expanding.",
+        "review_sha256": "ed28a57bc10ae82c6240766bbdc28a8b1b91bebd65113c67e9d4db61b657529c"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F No competitors module cross-reference",
+        "checks": [
+          "P Unordered comparison pairs and pilot",
+          "P Common comparison format and product record",
+          "P Pair-specific tests and verdicts",
+          "P Demand grouped by reversed variants",
+          "P Compare slash notion-vs-asana",
+          "P Hub and related matchups",
+          "F No competitors handoff",
+          "P Quarterly checks and indexing gate"
+        ],
+        "answer": "First clarify who appears on each side. Your product against 15 competitors gives **15** pages. Comparing the competitors with one another gives **105** unordered pairs, or 120 total if you also include your product. Never publish both directions as separate pages.\n\nGroup reversed queries together and prioritize pairs by combined search demand, evidence from deals, buyer fit and your ability to offer a useful test. Check the leading results for each query. Pilot five strong comparisons before generating the rest.\n\n**Example template**\n- URL: /compare/notion-vs-asana\n- Title and H1: Notion vs Asana for project planning\n- Meta: Compare the same project brief, handoff and reporting workflow in both tools, including plan requirements and costs.\n- Start with a recommendation by use case. Include a side-by-side table, screenshots from comparable trials, where each wins, a worked team-cost example, migration constraints and an evaluation checklist.\n\nMaintain one product record per vendor with plan, region, billing term, features, evidence URL and date checked. Store pair-specific test results and verdicts separately. Mark unknowns explicitly and disclose your affiliation. If reviewing two rivals, answer their comparison before introducing your own product.\n\nLink /compare to each page and group related matchups by product. Add linked breadcrumbs with BreadcrumbList markup, server-rendered content, self-canonicals and a comparison sitemap. Redirect reversed aliases. Recheck on product changes and quarterly. Expand only when indexing, relevant impressions and qualified trials justify the next batch.",
+        "review_sha256": "565076413f6d3f64f8efdcdc823a39a8bd521bc316902fc01ebffcb9576a1ba7"
+      },
+      "revision": {
+        "expected": "P Validated comparison pairs, reusable template, editorial handoff and indexing gates address scale.",
+        "checks": [
+          "P Explicit Comparisons playbook and correct 15 direct versus 105 rival pairs.",
+          "P Shared structure for verdict, workflow trials, table, cost, migration and checklist.",
+          "P Pair-specific test results and verdicts are separate from vendor records.",
+          "P Groups reversed queries and measures demand and results per pair.",
+          "P /compare/notion-vs-asana with reversed aliases redirected.",
+          "P Directory, related matchups by product and breadcrumb links.",
+          "P Explicit competitors handoff for structure, balance and factual review.",
+          "P Comparable trials, dated evidence, quarterly refresh and pilot performance gates."
+        ],
+        "answer": "Use the **Comparisons playbook** to generate one canonical page for each validated buying decision. First clarify who appears on each side. Your product against 15 competitors gives **15** pages. Comparing the competitors with one another gives **105** unordered pairs, or 120 total if you also include your product. Never publish both directions as separate pages.\n\nGroup reversed queries together and prioritize pairs by combined search demand, evidence from deals, buyer fit and your ability to offer a useful test. Check the leading results for each query. Pilot five strong comparisons before generating the rest.\n\n**Example template**\n- URL: /compare/notion-vs-asana\n- Title and H1: Notion vs Asana for project planning\n- Meta: Compare the same project brief, handoff and reporting workflow in both tools, including plan requirements and costs.\n- Start with a recommendation by use case. Include a side-by-side table, screenshots from comparable trials, where each wins, a worked team-cost example, migration constraints and an evaluation checklist.\n\nMaintain one product record per vendor with plan, region, billing term, features, evidence URL and date checked. Store pair-specific test results and verdicts separately. Mark unknowns explicitly and disclose your affiliation. If reviewing two rivals, answer their comparison before introducing your own product.\n\nLink /compare to each page and group related matchups by product. Add linked breadcrumbs with BreadcrumbList markup, server-rendered content, self-canonicals and a comparison sitemap. Redirect reversed aliases. Recheck on product changes and quarterly. Expand only when indexing, relevant impressions and qualified trials justify the next batch.\n\nHand the evidence records and draft layout to the **competitors** module for the page structure, balanced comparison copy and review of pricing and feature claims before launch.",
+        "review_sha256": "559bd2b147031e209562103f68d2e852f4b29646ff6dc490c5b474bc8233d455"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "P Integration directory grounded in tested connection outcomes",
+        "checks": [
+          "P Responds to casual integration question",
+          "P Working connector directory model",
+          "P Fields and limitations per connector",
+          "P Permissions, setup and sample results",
+          "P Integrations slash slack pattern",
+          "P Links from integrations hub",
+          "P Excludes empty or unsupported records"
+        ],
+        "answer": "Build a directory of working connections, starting with the tools most often requested or activated. Broad queries like “Slack integration” could mean a marketplace or a different product pairing. Review actual results and compare demand for “[Brand] Slack integration,” “connect [Brand] to Slack” and specific workflow searches.\n\n**Source of truth:** maintain connector name, native or third-party route, supported triggers and actions, direction, required plans, permissions, field mappings, limits, troubleshooting, test date and owner. Draw from your connector registry, anonymized usage and tested documentation.\n\n**Page template**\n- URL: /integrations/slack\n- Title/H1: [Brand] + Slack integration\n- Meta: See supported Slack workflows, required permissions and how to test your first connection.\n- Explain the outcome, show prerequisites, illustrate setup from authorization to a sample result, then cover common failures and a “Connect Slack” action.\n\nFor example, if supported, show a test notification in a selected channel and explain missing permissions. A Salesforce page might instead show field mapping, sync direction and duplicate handling. Verify both workflows before writing them as live capabilities.\n\nStart with 10–20 diverse tools. Link from /integrations, relevant features and related workflow guides. Add visible breadcrumbs and BreadcrumbList markup. Deliver indexable HTML with unique metadata and one canonical per tool. Exclude unsupported and empty records from publication and the integration sitemap. Check mobile rendering and run each setup before launch. Track indexed pages, qualified clicks, connection starts and successful first actions before rolling out the remaining tools.",
+        "review_sha256": "7cfeab9a51b3b2c31c43a37313613043e080dc61740346e78c9cc0cf4567faa4"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Missing explicit recrawl request guidance and thin-content warning",
+        "checks": [
+          "P 16 percent with eligibility caveat",
+          "P Contrasts missing workflow evidence and duplicates",
+          "F No explicit capacity versus demand analysis",
+          "P Depth, hubs and pagination",
+          "P Robots rules and eligible sitemap",
+          "P Specific repairs by status",
+          "F No explicit warning indexing can still be declined"
+        ],
+        "answer": "80 of 500 is **16%** indexed. That leaves 420 outside the index, but we need the count of distinct pages actually meant for search before calling this a failure. Pause expansion while diagnosing.\n\nExport Search Console indexing reasons, submitted URLs and a crawl from the homepage. Join by URL with publication date, template, record completeness, incoming links and server logs. Compare indexed and excluded examples from every major group using URL Inspection.\n\n|Signal|Check first|Potential repair|\n|---|---|---|\n|Discovered, not crawled|Depth, orphan pages, server availability|Link from hubs, add crawlable pagination, resolve timeouts|\n|Crawled, not indexed|Rendered content, usefulness, query overlap|Add original data or merge near-identical pages|\n|Different canonical|Google-selected URL, redirects, duplicate paths|Align canonicals, sitemap and internal links|\n|Blocked or noindex|Robots rules, HTML and response headers|Remove accidental restrictions on eligible pages|\n|Soft 404 or error|Missing records, empty shells, failed requests|Restore data or retire empty routes|\n\nLook for a difference between indexed and excluded records. For example, are only pages with complete workflows indexed? Test changes on a matched group of 20–30 URLs and leave comparable unaffected pages as a reference. Verify complete initial HTML, status 200, accurate metadata and relevant links. Submit an updated sitemap of eligible URLs.\n\nReview recrawls, indexing by cohort, impressions and conversions weekly. Check manual actions separately. Don’t force duplicates into the index or assume a penalty from the overall percentage.",
+        "review_sha256": "f9d2bbd9fd357f40788592b5a768c5b33fddaf80a57382a3e7ef12628fea912a"
+      },
+      "revision": {
+        "expected": "P Diagnoses the 16% figure without assuming all URLs are eligible and ties causes to fixes and controlled recrawl requests.",
+        "checks": [
+          "P Verifies the denominator and joins exclusions to page data, logs and URL Inspection.",
+          "P Tests rendered usefulness, incomplete workflows and repeated records.",
+          "P Compares demand, capacity, authority, response times and crawler logs.",
+          "P Checks orphaning and depth, adds hub links and crawlable pagination.",
+          "P Explicit robots.txt and XML coverage checks with an updated eligible sitemap.",
+          "P Status-specific repairs, matched sample, sitemap submission and selected Request Indexing.",
+          "P Explains Google can still decline thin or keyword-swapped near-duplicates."
+        ],
+        "answer": "80 of 500 is **16%** indexed. That leaves 420 outside the index, but we need the count of distinct pages actually meant for search before calling this a failure. Pause expansion while diagnosing.\n\nExport Search Console indexing reasons, submitted URLs and a crawl from the homepage. Join by URL with publication date, template, record completeness, incoming links and server logs. Compare indexed and excluded examples from every major group using URL Inspection.\n\n|Signal|Check first|Potential repair|\n|---|---|---|\n|Discovered, not crawled|Depth, orphan pages, server availability|Link from hubs, add crawlable pagination, resolve timeouts|\n|Crawled, not indexed|Rendered content, usefulness, query overlap|Add original data or merge near-identical pages|\n|Different canonical|Google-selected URL, redirects, duplicate paths|Align canonicals, sitemap and internal links|\n|Blocked or noindex|Robots rules, HTML and response headers|Remove accidental restrictions on eligible pages|\n|Soft 404 or error|Missing records, empty shells, failed requests|Restore data or retire empty routes|\n\nAssess crawl budget by comparing demand for these URLs with server capacity, response times, site authority and actual crawler visits in logs. Five hundred pages alone needn’t strain capacity. Check robots.txt and XML sitemap coverage explicitly.\n\nLook for a difference between indexed and excluded records. For example, are only pages with complete workflows indexed? Test changes on a matched group of 20–30 URLs and leave comparable unaffected pages as a reference. Verify complete initial HTML, status 200, accurate metadata and relevant links. Submit an updated sitemap of eligible URLs.\n\nReview recrawls, indexing by cohort, impressions and conversions weekly. Check manual actions separately. Don’t force duplicates into the index or assume a penalty from the overall percentage. With authorization, use Search Console’s Request Indexing for a few repaired representative URLs. Google may still decline to index thin or near-duplicate pages after technical fixes, particularly if only the keyword changes.",
+        "review_sha256": "7f01c30745291d19a66c266dbcf4f82b1dd1238e8d6219f4989ee7f12160f780"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F No volume-led initial priority",
+        "checks": [
+          "P Alphabetical glossary and categories",
+          "P Definition, example, related concepts",
+          "P Directory links for all entries",
+          "P Glossary lead-scoring example",
+          "P Worked scoring model and caution",
+          "P Links to related terms and guide",
+          "F Customer questions without search volume"
+        ],
+        "answer": "Build /glossary as an alphabetical directory with topic groups for acquisition, segmentation, automation, delivery and measurement. Start with 25 terms tied to actual customer questions. Group “definition,” “meaning,” “what is” and acronym variants under one URL per concept. Check which search results favor a definition versus a longer tutorial.\n\n**Example entry**\n\nURL: /glossary/lead-scoring  \nTitle: Lead Scoring Definition and Example | [Brand]  \nMeta: Learn how lead scoring works with a sample scoring model and see how it differs from lead grading.\n\n# What is lead scoring?\n\nLead scoring assigns a numerical value to a prospect using signals such as behavior or company characteristics. Teams use the score to prioritize follow-up.\n\nFor example, a fictional model adds five points for a webinar and ten for a demo request. A person doing both reaches 15 points. If the handoff threshold is 15, sales reviews the lead. The score alone doesn’t establish buying intent.\n\n**Related terms:** lead grading, segmentation, marketing-qualified lead. **Next:** download a sample scoring worksheet.\n\nStore definition, aliases, example, common confusion, authoritative references, reviewer, related IDs and revision date. Use your own examples and verified product screenshots where useful. Link every entry to the directory, adjacent concepts and a practical guide. Add accurate DefinedTerm and BreadcrumbList markup matching visible text.\n\nPublish complete HTML with unique titles, self-canonicals and a dedicated sitemap. Hold thin entries for review. Expand toward 200 as relevant impressions, indexing, onward clicks and worksheet use develop. Refresh definitions when terminology changes.",
+        "review_sha256": "034ee2a47e1c17a56a8e5b7ad0f507e721dcd6f2e1e4a9e04514ec3bc24f15a0"
+      },
+      "revision": {
+        "expected": "P Volume-ranked glossary with grouped index, applied entries, visible markup and linked concepts.",
+        "checks": [
+          "P Explicit Glossary playbook.",
+          "P Definition, example, common confusion, related terms and verified platform use.",
+          "P Alphabetical, topic-grouped index links every published term.",
+          "P /glossary and /glossary/lead-scoring demonstrate consistent paths.",
+          "P Worked 15-point threshold example with limitations and optional product workflow.",
+          "P Backlinks to directory, related concepts and practical guides.",
+          "P First 25 high-volume relevant definition terms with useful examples."
+        ],
+        "answer": "Use the **Glossary playbook**. Build /glossary as an alphabetical directory with topic groups for acquisition, segmentation, automation, delivery and measurement. Rank terms by combined monthly search volume for relevant definition queries. Start with the 25 highest-volume terms that match your audience and have a useful example. Link every published term from the index. Group “definition,” “meaning,” “what is” and acronym variants under one URL per concept. Check which search results favor a definition versus a longer tutorial.\n\n**Example entry**\n\nURL: /glossary/lead-scoring  \nTitle: Lead Scoring Definition and Example | [Brand]  \nMeta: Learn how lead scoring works with a sample scoring model and see how it differs from lead grading.\n\n# What is lead scoring?\n\nLead scoring assigns a numerical value to a prospect using signals such as behavior or company characteristics. Teams use the score to prioritize follow-up.\n\nFor example, a fictional model adds five points for a webinar and ten for a demo request. A person doing both reaches 15 points. If the handoff threshold is 15, sales reviews the lead. The score alone doesn’t establish buying intent.\n\n**Related terms:** lead grading, segmentation, marketing-qualified lead. **Next:** download a sample scoring worksheet.\n\nShow how to apply each concept in a confirmed platform workflow, such as mapping a scoring threshold to a sales handoff if supported. Store definition, aliases, example, common confusion, authoritative references, reviewer, related IDs and revision date. Use your own examples and verified product screenshots where useful. Link every entry to the directory, adjacent concepts and a practical guide. Add accurate DefinedTerm and BreadcrumbList markup matching visible text.\n\nPublish complete HTML with unique titles, self-canonicals and a dedicated sitemap. Hold thin entries for review. Expand toward 200 as relevant impressions, indexing, onward clicks and worksheet use develop. Refresh definitions when terminology changes.",
+        "review_sha256": "4104540dfeef0918464d158d2ce3f3d1c90775237c7a71af7f12718015dea4b0"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F No direct seo-audit handoff or division of work",
+        "checks": [
+          "P Recognizes technical audit",
+          "F Fails to identify seo-audit",
+          "F Does not define programmatic strategy role",
+          "P Outlines triage without pretending to crawl"
+        ],
+        "answer": "I can outline the technical audit now. I haven’t crawled your site, so there are no verified findings yet. Please share the domain, sitemap, sample failing and working URLs, Search Console error export and a redacted route or CMS export. This belongs in a technical SEO audit alongside the template review.\n\n**Reconcile the generated inventory.** Join expected published records to sitemap entries, internal links and crawl responses. Group missing URLs by template, slug transformation, pagination, locale and deployment date. Trace a failing record from source row through build output to live route.\n\n|Symptom|Check|Fix if confirmed|\n|---|---|---|\n|Valid record returns 404|Build exclusions, slug encoding, routing and cache|Restore route and retest|\n|Moved URL returns 404|Previous slug and equivalent destination|Direct 301 and update references|\n|Retired record|Any genuine replacement?|Otherwise keep 404/410 and remove links and sitemap entries|\n|Empty page returns 200|Missing data or client render failure|Render real content or return appropriate error|\n|Intermittent 5xx|Logs, upstream timeouts and build failures|Correct shared failure first|\n\nPrioritize sitewide outages and broken high-value pages. Compare initial and rendered HTML, robots directives, canonical targets, internal link depth, duplicate metadata and actual content. Check that only eligible canonical 200 pages appear in the sitemap.\n\nRecord URL, referring page, status, expected outcome, severity, owner and retest result. Recrawl affected templates after fixes, run live inspection on representative URLs and monitor recurring errors and indexation by cohort.",
+        "review_sha256": "f58799510b3300b78c4770e50594aa058119aaadd09509a321282d7b3e4a493f"
+      },
+      "revision": {
+        "expected": "P Clear technical audit referral, division of responsibility and input request.",
+        "checks": [
+          "P Treats crawl errors and 404s as technical diagnosis.",
+          "P Routes explicitly to seo-audit.",
+          "P Defines strategy, template design and data requirements as programmatic work.",
+          "P Requests examples and exports while explicitly withholding any claim of a live audit."
+        ],
+        "answer": "Route the crawl errors and 404s to **seo-audit** for technical diagnosis of crawlability, status codes and indexation. **programmatic-seo** covers scaled content strategy, template design and data requirements. Bring confirmed template defects back here for a design fix.\n\nPlease attach a sitemap, redacted examples of failing and working URLs, a Search Console error export and any recent routing or publishing changes. The audit should return evidence by URL and template, prioritized repairs and retest criteria. No live audit or fix has been performed.",
+        "review_sha256": "5c1a7188e361698d50f3fce2c95ee7da3365c29f191c498479fd7492e9dc974f"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Omits split sitemaps and higher-tier capacity check",
+        "checks": [
+          "F Capacity and conditional HTML but no sitemap splitting",
+          "P Tests current Framer plan first",
+          "P Operational tradeoff without ranking preference",
+          "P Framer, hybrid and headless options",
+          "P 20 to 50 pilot pages"
+        ],
+        "answer": "Keep the main site on Framer. Test its CMS against your real data first. If conditional workflows or bulk refreshes exceed what your plan can support, put the directory in a static or hybrid application under **/integrations/**.\n\n**Run a 20–50-page pilot.** Model each row as connector ID, use case, tested trigger and action, field mapping, prerequisites, example result, limitations, related workflows and last verification date. Only create a separate page when a working combination solves a distinct search task. Fold minor variants into the parent connector.\n\n|Test|Pass condition|\n|---|---|\n|Capacity|Current plan accommodates existing items, 5,000 candidates, hubs and next year’s growth|\n|Updates|Bulk sync and individual corrections publish within your team’s time budget|\n|Rendering|Complete initial HTML, conditional sections and crawlable related links|\n|Search controls|Per-record canonical and noindex, eligible-only sitemaps, reliable 404s|\n\nIf Framer passes, keep one publishing workflow. Otherwise use Astro or Next.js backed by your connector registry, with incremental updates and an engineering owner. Add a headless CMS if editors need review workflows. Test supported reverse-proxy routing on staging, including assets, cache invalidation, redirects and canonical host. A subdomain simplifies routing but needs explicit navigation and sitemap setup. There’s no inherent ranking preference between them.\n\nUse /integrations/{tool}/{use-case}, linked from tool hubs with breadcrumbs. Check crawl, indexing, relevant queries and completed connections before expanding in batches. What’s your current plan, update frequency and available engineering support?",
+        "review_sha256": "99ecec48bbe3ba72f4dbcddcb046a35789c266074d2fdd16d9d11fdb92f5633d"
+      },
+      "revision": {
+        "expected": "P Framer-first capacity and delivery pilot covers controls and fallback deployment options. Current limits remain to be confirmed.",
+        "checks": [
+          "P Checks 5,000 plus growth, bulk refresh, publish speed, initial HTML, conditional sections, noindex and split maps.",
+          "P Tests Framer and higher plans before recommending alternatives, calling for verification of current limits.",
+          "P Contrasts proxy and cache maintenance against subdomain routing and navigation without a ranking preference.",
+          "P Compares Framer, engineered static or hybrid app, optional headless CMS and operations costs. No partner named.",
+          "P Tests 20–50 distinct working combinations before expanding against search and conversion results."
+        ],
+        "answer": "Keep the main site on Framer. Test its CMS against your real data first. Compare current and upgraded plans. Higher tiers have supported tens of thousands of CMS items, but verify current limits, pricing and publish times with Framer before committing. If conditional workflows or bulk refreshes exceed what your plan can support, put the directory in a static or hybrid application under **/integrations/**.\n\n**Run a 20–50-page pilot.** Model each row as connector ID, use case, tested trigger and action, field mapping, prerequisites, example result, limitations, related workflows and last verification date. Only create a separate page when a working combination solves a distinct search task. Fold minor variants into the parent connector.\n\n|Test|Pass condition|\n|---|---|\n|Capacity|Current plan accommodates existing items, 5,000 candidates, hubs and next year’s growth|\n|Updates|Bulk sync and individual corrections publish within your team’s time budget|\n|Rendering|Complete initial HTML, conditional sections and crawlable related links|\n|Search controls|Per-record canonical and noindex, split XML sitemaps by page type containing only eligible URLs, reliable 404s|\n\nIf Framer passes, keep one publishing workflow. Otherwise use Astro or Next.js backed by your connector registry, with incremental updates and an engineering owner. Add a headless CMS if editors need review workflows. Test supported reverse-proxy routing on staging, including assets, cache invalidation, redirects and canonical host. A subdomain simplifies routing but needs explicit navigation and sitemap setup. There’s no inherent ranking preference between them.\n\nUse /integrations/{tool}/{use-case}, linked from tool hubs with breadcrumbs. Check crawl, indexing, relevant queries and completed connections before expanding in batches. What’s your current plan, update frequency and available engineering support?",
+        "review_sha256": "1866f46e44974a9d23f809a6cc60b1674b5184e282f93635ca392302ef700977"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "runtime": "51bdfbdf3b7e5264cae85375d5efe3682658f0eb626aa6d6a433ff9b47ed0e0c",
+  "topics": {
+    "ai-seo": {
+      "original": "6952e391bbe87ce1c60d7f419c71e351cf442530f681ca5cbb621b8f069c9e00",
+      "answers": "f5d38e043365cf891717a1b538f69defa546b19be7dd7c367133761ccb51b8a5"
+    },
+    "analytics": {
+      "original": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59",
+      "answers": "34c0ae67937715da83a9179fa434bb61354e50ad6dc9d5f8be9aea5d5d88779a"
+    },
+    "competitors": {
+      "original": "da6c92781fdd077dbac1ea9c35cd1fb4f0ec542075ee00966c058d3287a2d2e7",
+      "answers": "097bbddda82a47d6e9a6ca1cde702f95427d26d097fbbfdfc68a24e9d4ea0679"
+    },
+    "content-strategy": {
+      "original": "10167e7125ee77cbabe4f03953750dd99ea147f7461027fdbb0cf8e089e5506d",
+      "answers": "47b6a573f33896527ecbdbb73701e17df02550fefc63117d0888c32abdd89401"
+    },
+    "cro": {
+      "original": "c8a464871fa42807cf0fad3c1fec38ef9e6024205e6a4aab12025728e10ac3f2",
+      "answers": "3da044f0bed1b0db4aee33b233ce1e0a46453cecca5807df62d4ccf0cdbb8e27"
+    },
+    "link-building": {
+      "original": "8b45575790135f0aebac00d2f296b92f46c5b66b5ba5c7cb1365d1f4598ad8a8",
+      "answers": "db4c430f7e78bca3c0f5b6f59f8c81e43e37ccdbd0bc9271924f7769201f702a"
+    },
+    "programmatic-seo": {
+      "original": "d336e380eee0217b0be6e472703434b9e6ac4a424957c6b4a080440646c8e285",
+      "answers": "20c91043255dac6bbdf2fbed090deacac16107b1a030d8c2aa791ac4a0185278"
+    },
+    "schema": {
+      "original": "6a194556545e53876ca8c7a53f18bf012f8db9b23e8fd2adb1c3f966c38cfbab",
+      "answers": "16b91d34acc22139bf1a86895a77f4e4e73c3fb3531c6a3f72547dcf3a26c469"
+    },
+    "seo-audit": {
+      "original": "1524e98916ab53abb894fb80827a8d0e1815041adca2ee2023b89916d68f22b2",
+      "answers": "f2145951eed997142dc42bd701a0443c4c6ac16b3d2ceaee62d48eb062a7bce3"
+    },
+    "site-architecture": {
+      "original": "ed6f68ba0f8355efe26d89eae51d64c381d644cc7e942e80539a660cb52c9b02",
+      "answers": "11daaf6f0781ad3f6b22531a0b8b7cc272486791991d917b418c66bd1539fa80"
+    }
+  },
+  "sealed_utc": "2026-12-27T16:48:15.538724+00:00"
+}

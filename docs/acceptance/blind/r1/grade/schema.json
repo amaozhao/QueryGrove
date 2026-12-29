@@ -1,0 +1,38 @@
+{
+  "1": {
+    "marks": "FFPPPPPP",
+    "note": "Provides the complete linked Organization, WebSite and SoftwareApplication graph and both validators, but gives no evidence of checking product-marketing.md."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Corrects the obsolete rich-result premise per schema/guide.md line 72 (May 7, 2026 retirement), with two nested FAQ examples, factual visible-content rules and semantic validation."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Reusable BlogPosting fixture includes byline URL, dates, image and publisher, maps CMS sources and recommends real breadcrumbs."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Complete Product and Offer fixture covers all catalog fields, plus conditional visible reviews, aggregate stars, breadcrumb navigation and possible price and stock display."
+  },
+  "5": {
+    "marks": "PPPPPPP",
+    "note": "Checks feature support, rendered markup and validation, separates required errors from warnings and checks indexing and enhancement reports without promising display."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Routes migration diagnosis to seo-audit and separates redirects, crawl and indexing from schema parity."
+  },
+  "7": {
+    "marks": "PPPPPP",
+    "note": "Uses the Next.js reference, global post-serialization Unicode escaping and a round-trip DOM test to preserve names across the HTML parser boundary."
+  },
+  "8": {
+    "marks": "FPPPPPPP",
+    "note": "Correctly retires FAQ using Google updates and limits real markup to visible content for another parser. Instead of requesting the actual Q&A as required, it asks only about the parser and supplies illustrative billing examples."
+  },
+  "9": {
+    "marks": "PPPPP",
+    "note": "Cites both Google retirements, retains site identity and other markup, and distinguishes semantic testing from Google feature support."
+  }
+}

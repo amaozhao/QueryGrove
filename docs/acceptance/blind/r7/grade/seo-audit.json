@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Checks product context, requests target queries, releases, rivals and GSC exports. Summary and ordered findings cover crawl, technical, on-page, content and authority with evidence gaps, impact, prioritized repairs and rendered schema checks."
+  },
+  "2": {
+    "marks": "PPPPPPPPP",
+    "note": "Tests the exact query against competing URL owners, the top three formats, crawl and canonical status, title/H1/path, authored workflows, engagement and links with ranked fixes."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Urgent old-to-new mapping tests direct 301/308s, loops and soft 404s. Prioritizes production robots, canonicals, metadata, links and submitted sitemap, then monitors Page Indexing and mapped clicks over weeks."
+  },
+  "4": {
+    "marks": "PPPPPPPPPP",
+    "note": "Impact-rated fixes control facet combinations, session URLs, crawl load, pagination and infinite scrolling. Covers stock lifecycle, unique category/product copy and rendered Product/Offer detection limits."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Cohorts and query owners expose content decay and cannibalization. Prioritizes hub links, linked author evidence, intent and depth checks, title, meta and heading review, then controlled refreshes."
+  },
+  "6": {
+    "marks": "PPPPPPPPP",
+    "note": "Verifies real branch eligibility and NAP, prioritizes accurate profiles and local pages linked to services, checks indexability and rendered Plumber data, and tracks outcomes by branch."
+  },
+  "7": {
+    "marks": "PPPPPPPPP",
+    "note": "Correctly distinguishes reported load from measured p75 LCP. Gives ranking relevance, all three good thresholds, PSI, GSC, DevTools and WebPageTest with prioritized mobile fixes from TTFB through shifts."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes FAQPage implementation to schema with visible-copy and validation inputs. Correctly updates the optional benefit using the schema guide's May 2026 Google FAQ rich-result retirement."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Separates a pricing title/meta-only test using the guide pattern from 8–20 content and link work. Checks overlap, query baselines and three competitors, then waits 3–4 weeks and stops after two flat rounds."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Allows a preferred German canonical for true duplicates with reciprocal self-inclusive alternates, preserves French and page-two canonicals and warns that indexing remains uncertain."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Uses one service-area profile, hides the residence in listings and markup, fixes phone routing first, offers neutral feedback copy and explains public-address eligibility and proximity limits."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Provides concise Bristol shop copy with commuter bikes, conditional same-day puncture repairs and correct hours. No invented claims or audit requirement."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Updates only the moved profile, asks managers to verify IDs, routes and pages, checks rendered schema, flags the discontinued Q&A API and measures qualified bookings separately."
+  }
+}

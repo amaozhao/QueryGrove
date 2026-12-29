@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "FFPPPPPPPPF",
+    "note": "Summarizes the offline baseline, asks for GSC and priorities, orders technical through authority checks and requires rendering before declaring missing schema. No specific product-marketing file check or complete issue/impact/evidence/fix/priority record per provisional finding."
+  },
+  "2": {
+    "marks": "FPFPPPPPP",
+    "note": "Covers intent, rival depth, tested evidence, overlap, indexing, authority and prioritized title/H1 changes. Preserving the existing URL skips checking whether its wording aligns with the query."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Urgent matched migration analysis covers one-hop mapping, redirect faults, soft 404s, robots, canonicals, metadata, links, sitemap submission, GSC indexing and weeks of follow-up."
+  },
+  "4": {
+    "marks": "FPPPFPPPPF",
+    "note": "Facet rules, pagination, stock and duplicate content are concrete. Rendered Product inspection lacks the detection caveat. No impact ratings or explicit session-ID review."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "The cohort worksheet checks stale posts, intent overlap, cluster links, titles, headings, authorship and competitive depth before a prioritized pilot."
+  },
+  "6": {
+    "marks": "FPPFPFPPP",
+    "note": "Covers real branch eligibility, NAP, profile optimization, local proof and indexing. No explicit individual page for each real branch or detection caveat beyond validating rendered Plumber markup."
+  },
+  "7": {
+    "marks": "FPPPPPFPP",
+    "note": "Gives accurate mobile p75 thresholds, treats the delay seriously and maps tools to bottlenecks. Says speed can help search without confirming Core Web Vitals are used in ranking."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes to schema with visible paired examples and validation. Correctly replaces the obsolete rich-result suggestion with Google's May 2026 FAQ retirement."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Separates the pricing snippet test from business-ranked 8–20 candidates, checks overlap and top three, proposes links and uses baseline, 3–4 week checks and two-round stopping rule."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Allows one preferred German canonical with reciprocal annotations, preserves distinct French and pagination URLs, verifies real signals and cautions about consolidation."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "One private base, phone correction first, neutral review request, address-free markup with eligibility limit, and distance caveat are all explicit."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Direct Bristol description keeps supplied shop hours and conditional same-day repairs without embellishment."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Corrects the moved practice independently, requests profile and booking facts, treats stripped schema as unknown, cites API discontinuation and monitors confirmed appointments per practice."
+  }
+}

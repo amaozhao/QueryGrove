@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "FPPPPPPPP",
+    "note": "The context check, shallow tree, URL table, five header links and reciprocal hubs are sound. About is footer-only despite the specified main-nav placement."
+  },
+  "2": {
+    "marks": "FPPPPPPP",
+    "note": "Inventory, task-based five-item dropdowns, click tests and 301s are covered. There is an after tree but no Mermaid sitemap or structured before tree."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Answers both path debates, maps all four collections and explains canonicalization, recrawl risks and redirect checks."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Both directories have stable URLs and detail discovery outside global navigation, with crawl controls, log review and a programmatic-seo handoff."
+  },
+  "5": {
+    "marks": "PPPPPP",
+    "note": "A labeled illustrative Mermaid hierarchy separates header, details, footer and next steps, and gives design review instructions."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Correctly routes XML and crawl troubleshooting to seo-audit, distinguishing it from human navigation design."
+  },
+  "7": {
+    "marks": "FFPPPP",
+    "note": "Opens with a Webflow recommendation ahead of the decision criteria and omits a migration redirect map. Compares native, proxy, subdomain and rebuild tradeoffs without naming a partner."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Saves URLs and SEO fields, tests import losses by diffing full staging crawls including metadata and redirects, maps equivalents and checks forms, sitemap and 404s at and after cutover."
+  }
+}

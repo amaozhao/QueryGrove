@@ -1,0 +1,234 @@
+{
+  "source_sha256": "c8a464871fa42807cf0fad3c1fec38ef9e6024205e6a4aab12025728e10ac3f2",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing context preflight and second CTA alternative",
+        "checks": [
+          "F No product-marketing.md evidence",
+          "P Paid landing funnel diagnosed",
+          "P Confirmed free trials measured",
+          "P Specific outcome and audience suggested",
+          "P CTA wording, placement and repetition covered",
+          "P Phone hero includes promise, screenshot and trial action",
+          "P Matches hero offer to top ad",
+          "P Immediate checks under Do first",
+          "P First page change prioritizes hero",
+          "P Controlled ad-matched hero comparison",
+          "P Two intent-specific headline alternatives"
+        ],
+        "answer": "At 5,000 monthly visitors and 1.2% conversion, you’re getting roughly 60 trials a month. A move to 1.5% at the same volume would mean 75 trials, an illustrative target. I haven’t inspected the live page. A phone screenshot, top ads and search terms, and funnel counts would identify where to start.\n\n**Do first.** Reconcile trial events with created accounts. Break the path from landing to CTA click, signup start and confirmed trial down by campaign, search intent and device. A low click rate points toward a relevance or trust question. A high click rate followed by abandonment suggests signup friction. Test the paid URL on a phone for slow rendering, obstructing banners and broken forms.\n\n**First page change.** Match the highest-volume ad’s promise and offer in the hero. Try “Get [specific outcome] without [current manual task]” for pain-driven searches or “[Product category] for [specific buyer]” for category searches. Show a genuine result or screenshot beside one “Start free trial” button on the first phone screen. Disclose actual trial length and card requirements. Reduce competing navigation and repeat the action after proof and objections.\n\n**Test.** Compare an ad-matched hero against the current hero, keeping signup constant. Measure confirmed trials per assigned visitor and subsequent activation. At roughly 60 monthly outcomes, size the test before launch and avoid splitting traffic among many variants.",
+        "review_sha256": "8992e002bb86f9018993c960c8c67271ebb51fc71e9a94a69237ac8e478fe895"
+      },
+      "revision": {
+        "expected": "P Conditional paid landing audit covers framework, experiments and reasoned copy variants",
+        "checks": [
+          "P Opens by noting product-marketing.md unavailable",
+          "P Identifies Google Ads landing page",
+          "P Targets confirmed free trial signups",
+          "P Outcome and buyer framing tied to intent",
+          "P Trial button alternatives, position and repetition covered",
+          "P Specifies phone hero promise, result or screenshot and trial button",
+          "P Matches hero offer to highest-volume ad",
+          "P Quick wins trace funnel and phone failures",
+          "P High-impact changes prioritize hero and trial objections",
+          "P Test ideas isolate ad-matched hero",
+          "P Two headlines and two trial CTAs with rationales"
+        ],
+        "answer": "No product-marketing.md or supporting context file was supplied. I’m using your Google Ads landing page figures and free trial signup goal.\n\nAt 5,000 monthly visitors and 1.2% conversion, you’re getting roughly 60 trials a month. A move to 1.5% at the same volume would mean 75 trials, an illustrative target. I haven’t inspected the live page. A phone screenshot, top ads and search terms, and funnel counts would identify where to start.\n\n**Quick wins.** Reconcile trial events with created accounts. Break the path from landing to CTA click, signup start and confirmed trial down by campaign, search intent and device. A low click rate points toward a relevance or trust question. A high click rate followed by abandonment suggests signup friction. Test the paid URL on a phone for slow rendering, obstructing banners and broken forms.\n\n**High-impact changes.** Match the highest-volume ad’s promise and offer in the hero. Try “Get [specific outcome] without [current manual task]” for pain-driven searches or “[Product category] for [specific buyer]” for category searches. Show a genuine result or screenshot beside one “Start free trial” button on the first phone screen. “Start free trial” emphasizes the offer. Alternatively use “Create my trial account” to make registration explicit. Disclose actual trial length and card requirements. Reduce competing navigation and repeat the action after proof and objections.\n\n**Test ideas.** Compare an ad-matched hero against the current hero, keeping signup constant. Measure confirmed trials per assigned visitor and subsequent activation. At roughly 60 monthly outcomes, size the test before launch and avoid splitting traffic among many variants.",
+        "review_sha256": "3491db453697cbd3bcadb6a6b722e947a346e2e8d92c87e438196ab3ec58519d"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "P Fit labels, tier differentiation, proof and sequential experiments",
+        "checks": [
+          "P Plan pricing and checkout diagnosis",
+          "P Recommended for teams needing approvals",
+          "P Audience and workflow by tier",
+          "P Investigates incremental value and feature bundling",
+          "P Tests fit labels then revised bundle",
+          "P Quick checks cover button and billing",
+          "P Concrete differentiation section improves decision",
+          "P Test in sequence section"
+        ],
+        "answer": "First reconcile the percentages. If 60% choose the cheapest plan and 30% leave, that leaves 10% only if the groups are mutually exclusive and share a denominator. A bounce can overlap a click depending on tracking. Confirm middle-tier clicks, checkout starts, completed subscriptions and unclassified exits separately.\n\n**Quick checks.** Test the middle button, plan IDs, checkout price and mobile card order. Compare billing periods, per-seat units, minimums and annual totals. Ask buyers what would make the higher price worthwhile. A cheap plan that fully serves your audience may be doing its job.\n\n**Make the decision concrete.** If the features support these examples, label the tiers “Solo — manage your own work,” “Team — share projects and approvals” and “Business — manage access across departments.” Put the meaningful differences in three aligned rows. Highlight “Recommended for teams that need approvals” and use “Choose Team.” Avoid an unsupported popularity claim. Add a real team example near the CTA and answer switching, cancellation and overage questions.\n\n**Test in sequence.** Start with clearer fit labels and comparison rows at current prices. If qualified teams still see little incremental value, test a revised bundle grounded in interviews. Track net revenue per pricing visitor over a fixed follow-up window, overall paid conversion, plan mix, cancellations and refunds. A higher middle share alone could hide lost premium revenue.",
+        "review_sha256": "ea23a225ebdd459cf40484497dd3598a114f84188da9cc09bfc0938121831bcd"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F No current rate question or broadest-value-first recommendation",
+        "checks": [
+          "P Responds directly to vague homepage issue",
+          "P Homepage URL and hero audit requested",
+          "F Asks conversion definition without current rate",
+          "P Requests main traffic sources",
+          "P Addresses clarity, proof, action, objections and friction",
+          "P Researchers, self-service and sales visitors considered",
+          "P Sample project, trial and demo paths",
+          "P First screen, next sections and test"
+        ],
+        "answer": "Please share the homepage URL or desktop and phone screenshots, the main traffic sources, current conversion definition and what happens after the CTA. I can’t diagnose a specific block from the product category alone. Assuming a self-serve B2B trial, I’d start here.\n\n**First screen.** Give a new visitor five seconds to identify the product, outcome and next action. Two possible headlines, subject to actual capabilities, are “Project management for teams juggling client deadlines” for category clarity and “See who owns every deadline before work slips” for an outcome-led message. Pair one with a short explanation of assignments, dates and status. Show a real project view and one approved customer proof point. At phone width keep the promise, proof and “Start free trial” visible without scrolling.\n\n**Next sections.** Show one project moving from assignment to deadline. Explain migration, integrations, permissions, pricing and trial conditions. Give researchers a quieter “See a sample project” link and repeat the primary action after the walkthrough. If sales qualification is essential, switch the main action to “Book a demo” and explain what the call covers.\n\n**Test.** Compare the specific audience headline with the current version, segmented by branded and nonbranded visitors. Measure confirmed trials per visitor and the share creating a first project. Check CTA clicks and signup errors separately to locate friction.",
+        "review_sha256": "0f0bcc77970dc4b01f49dcf2f086a63af130575231d7ac68f74633dd6a11ac5f"
+      },
+      "revision": {
+        "expected": "P Homepage audit requests baseline and prioritizes shared value with distinct paths",
+        "checks": [
+          "P Directly addresses vague conversion concern",
+          "P Requests homepage and diagnoses its conversion path",
+          "P Requests rate, denominator and date range",
+          "P Requests main traffic sources",
+          "P Covers clarity, hierarchy, proof, objections and signup friction",
+          "P Project owners and contributors share broadest benefit",
+          "P Research, trial and demo actions distinguished",
+          "P Quick wins, changes, tests and copy alternatives present"
+        ],
+        "answer": "What’s the current homepage conversion rate, denominator and date range, and is the goal a trial, demo or paid account? Please share the homepage URL or desktop and phone screenshots, the main traffic sources, current conversion definition and what happens after the CTA. I can’t diagnose a specific block from the product category alone. Assuming a self-serve B2B trial, I’d start here.\n\n**Quick wins.** Lead with the broadest shared value, such as helping project leads and teammates see responsibilities and deadlines. Give a new visitor five seconds to identify the product, outcome and next action. \n\n**Copy alternatives.** Two possible headlines, subject to actual capabilities, are “Project management for teams juggling client deadlines” for category clarity and “See who owns every deadline before work slips” for an outcome-led message. Pair one with a short explanation of assignments, dates and status. Show a real project view and one approved customer proof point. At phone width keep the promise, proof and “Start free trial” visible without scrolling.\n\n**High-impact changes.** Add separate paths for project owners planning work and contributors checking assignments. Show one project moving from assignment to deadline. Explain migration, integrations, permissions, pricing and trial conditions. Give researchers a quieter “See a sample project” link and repeat the primary action after the walkthrough. If sales qualification is essential, switch the main action to “Book a demo” and explain what the call covers.\n\n**Test ideas.** Compare the shared-outcome headline with the current version, segmented by branded and nonbranded visitors. Measure confirmed trials per visitor and the share creating a first project. Check CTA clicks and signup errors separately to locate friction.",
+        "review_sha256": "b978c69ecdda9a2255e744f4aadf2943f5fd6b81e9b388ab4f0e3eea59479f88"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Omits format tests, secondary placements and copywriting referral",
+        "checks": [
+          "P Targets organic article-to-product journeys",
+          "P Matches checklist to usable template",
+          "P Inserts after checklist and decision table",
+          "P Inline and end placements specified",
+          "F Tests position only, no alternate formats",
+          "F No copywriting or related skill reference"
+        ],
+        "answer": "With 20,000 monthly organic visits, start on the articles where the reader’s next task naturally uses your product. A generic banner can be easy to ignore when someone is still solving a specific problem.\n\n**Prioritize.** Rank landing posts by organic entrances, query intent, product relevance and current product click-through. Separate educational searches from solution comparisons. Check on mobile whether readers actually reach the existing CTA. Ask for the ten highest-traffic URLs and the product’s core workflow before writing final copy.\n\n**Build a relevant next step.** For a hypothetical project tool, put “Use this launch checklist in your workspace” immediately after the checklist, linking to a populated template. In a comparison article, use “Compare team plans” after the decision table. In a beginner guide, offer “Download the planning worksheet” for readers who need a resource first. Include a small screenshot showing exactly what opens. Repeat the most relevant action at the end and keep the original answer accessible.\n\n**Measure.** Record CTA impressions and clicks with article, topic, placement and destination. Preserve acquisition attribution by avoiding internal UTMs. Report unique organic landing sessions with a product click divided by eligible organic landing sessions. Separately measure exposure-to-click rate, trials and activated accounts per visitor over a fixed follow-up period.\n\nTest an inline contextual CTA against end-only placement on comparable posts. Monitor reading engagement and organic traffic alongside downstream outcomes.",
+        "review_sha256": "9d9ecf04b13042a667f710f42cd6e55604e9650a6bc1cf32b2ac279bc31f2370"
+      },
+      "revision": {
+        "expected": "P Intent-specific blog actions, placement tests, formats and copywriting handoff",
+        "checks": [
+          "P Prioritizes organic articles by intent and product relevance",
+          "P Matches checklist to template and comparisons to plans",
+          "P After checklist and decision table",
+          "P Inline, end, sidebar and sticky options",
+          "P Text links, screenshot cards and exit-intent tests",
+          "P Explicit copywriting skill handoff"
+        ],
+        "answer": "With 20,000 monthly organic visits, start on the articles where the reader’s next task naturally uses your product. A generic banner can be easy to ignore when someone is still solving a specific problem.\n\n**Prioritize.** Rank landing posts by organic entrances, query intent, product relevance and current product click-through. Separate educational searches from solution comparisons. Check on mobile whether readers actually reach the existing CTA. Ask for the ten highest-traffic URLs and the product’s core workflow before writing final copy.\n\n**Build a relevant next step.** For a hypothetical project tool, put “Use this launch checklist in your workspace” immediately after the checklist, linking to a populated template. In a comparison article, use “Compare team plans” after the decision table. In a beginner guide, offer “Download the planning worksheet” for readers who need a resource first. Include a small screenshot showing exactly what opens. Repeat the most relevant action at the end and keep the original answer accessible.\n\n**Measure.** Record CTA impressions and clicks with article, topic, placement and destination. Preserve acquisition attribution by avoiding internal UTMs. Report unique organic landing sessions with a product click divided by eligible organic landing sessions. Separately measure exposure-to-click rate, trials and activated accounts per visitor over a fixed follow-up period.\n\nTest an inline contextual CTA against end-only placement on comparable posts. Then hold placement constant and compare a text link with a screenshot card. On long desktop guides, test a sidebar or a dismissible sticky bar separately. Reserve exit-intent offers for a later test, checking that they never obscure the answer. Send the winning destination, article context and visitor intent to the **copywriting skill** for alternate CTA wording. Monitor reading engagement and organic traffic alongside downstream outcomes.",
+        "review_sha256": "41526760ab0639f1535716c436cae747a6530c33e8fa287c0a717d7044e0cde4"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F No explicit ad-to-redesign message comparison",
+        "checks": [
+          "P Compares matched periods, funnel and design",
+          "P Checks displaced phone proof",
+          "P Specific versus generic headline compared",
+          "P Checks primary placement and competing exits",
+          "P Checks added steps and validation errors",
+          "F Requests ads without checking promise alignment",
+          "P Tracking and broken journeys prioritized before tests",
+          "P Restores working path for broken journeys"
+        ],
+        "answer": "The reported rate fell 1.4 percentage points, a 33.3% relative decline. At equal volume that’s 14 fewer conversions per 1,000 visitors. The timing makes the redesign worth investigating, but there’s no page capture or sample size here to establish cause.\n\n**Check today.** Compare successful backend outcomes and tracked events before and after launch using the same denominator, weekday mix, attribution window and time zone. Check consent changes, duplicate or missing tags, redirects and cross-domain tracking. Segment by campaign, device, browser and new versus returning visitors. Compare like-for-like segments to isolate traffic shifts.\n\n**Find the broken step.** Compare landing → CTA click → form start → successful submission. Reproduce the journey on a real phone. Check slow hero assets, overlays, layout shifts, broken links, validation errors and backend responses. If a path is broken, fix it immediately or restore the working version while investigating.\n\n**Compare the designs.** Request old and new screenshots, ad copy, launch date and daily visitor and conversion counts. Check whether the redesign replaced a specific offer with a generic headline, pushed the primary button or proof below the first phone screen, introduced competing exits or added form steps.\n\nIf tracking and functionality are sound, run a concurrent randomized old-versus-new comparison, then isolate the suspect change. Judge by confirmed conversions per visitor with uncertainty and a lead-quality guardrail.",
+        "review_sha256": "e6c1b0dcc347dadf6b09e3dcda144fd0efe3ec61e6604e0011c45d50e360256e"
+      },
+      "revision": {
+        "expected": "P Checks regression by stage, restores broken paths and tests alternatives",
+        "checks": [
+          "P Compares matched pre/post periods and designs",
+          "P Checks displaced first-screen proof",
+          "P Compares specific offer with generic headline",
+          "P Tests displaced CTA and competing exits",
+          "P Checks added steps, overlays and validation errors",
+          "P Compares campaign promise and eligibility against both designs",
+          "P Fixes broken paths and missing terms before experiments",
+          "P Restores working path immediately where broken"
+        ],
+        "answer": "The reported rate fell 1.4 percentage points, a 33.3% relative decline. At equal volume that’s 14 fewer conversions per 1,000 visitors. The timing makes the redesign worth investigating, but there’s no page capture or sample size here to establish cause.\n\n**Check today.** Compare successful backend outcomes and tracked events before and after launch using the same denominator, weekday mix, attribution window and time zone. Check consent changes, duplicate or missing tags, redirects and cross-domain tracking. Segment by campaign, device, browser and new versus returning visitors. Compare like-for-like segments to isolate traffic shifts.\n\n**Find the broken step.** Compare landing → CTA click → form start → successful submission. Reproduce the journey on a real phone. Check slow hero assets, overlays, layout shifts, broken links, validation errors and backend responses. If a path is broken, fix it immediately or restore the working version while investigating.\n\n**Compare the designs.** Request old and new screenshots, ad copy, launch date and daily visitor and conversion counts. For each major campaign, compare the ad or referring page’s promised benefit, offer terms and action with the old and new first screens. Restore any missing promise or eligibility terms immediately. Check whether the redesign replaced a specific offer with a generic headline, pushed the primary button or proof below the first phone screen, introduced competing exits or added form steps.\n\nIf tracking and functionality are sound, run a concurrent randomized old-versus-new comparison, then isolate the suspect change. Judge by confirmed conversions per visitor with uncertainty and a lead-quality guardrail.",
+        "review_sha256": "89d86d18f5b348930de227050a9d117316c39e5eeced6cece74288b0246ec8da"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F No signup skill handoff",
+        "checks": [
+          "P Detailed account creation friction diagnosis",
+          "F No signup skill reference",
+          "P Stays within signup form journey"
+        ],
+        "answer": "Start by finding the last successful step and first error. Halfway abandonment could reflect a difficult question, a mobile keyboard problem or a failed validation request. Please share the field list, which fields are mandatory, authentication options and completion rates by step and device.\n\n**Proposed first screen for email/password signup**\n\n- “Create your account”\n- “Email address” with email keyboard and autofill. For errors use “Enter an address like name@company.com.”\n- “Password” with requirements visible before typing, a show control and password-manager support. Explain the exact unmet rule on error.\n- “Create account” followed by the actual next step, such as “Check your email to verify your account,” if applicable.\n\nKeep required legal acknowledgments and any genuinely necessary eligibility checks. Defer role, company size, team invitations and phone until they enable a specific product action. Avoid asking for information twice. If multiple steps remain necessary, show accurate progress, support Back and preserve non-sensitive entries.\n\nUse a single column, persistent labels, 44px touch targets and inline validation after leaving a field. Focus the first error on submit. Never log field values or passwords.\n\nTrack view, start, field completion, error code, submit attempt and confirmed creation. Compare unique successful signups divided by unique starters across devices. Test deferring optional questions first, guarding against declines in verification, activation and qualified accounts.",
+        "review_sha256": "8873c4191b6d665fee164c8ffe491ea6eeb0f768c53d50961649a19305e5d99e"
+      },
+      "revision": {
+        "expected": "P Routes signup form abandonment to dedicated signup review",
+        "checks": [
+          "P Targets account-creation fields and step abandonment",
+          "P Names signup skill upfront",
+          "P Limits advice to form diagnosis and optional profiling"
+        ],
+        "answer": "Use the **signup skill** for this account-creation flow. It can review each required field and the transition where people leave. Start by finding the last successful step and first error. Halfway abandonment could reflect a difficult question, a mobile keyboard problem or a failed validation request. Please share the field list, which fields are mandatory, authentication options and completion rates by step and device.\n\nInclude anonymized validation error counts and whether account verification is part of the flow. Do not share field values or passwords. Ask for a proposed field order, questions to defer and a focused test measuring confirmed accounts per starter, with verification and activation as safeguards. As an immediate low-risk change, move optional profiling questions to the point where they first help the user.",
+        "review_sha256": "08c63e2146cc62ed038f8df6dc7b343c592282a87fa70d15fafbaaae99d728fb"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F No prioritized trust or CTA experiments or ab-testing referral",
+        "checks": [
+          "P Monitoring feature walkthrough and trial path",
+          "P Connects endpoint alert to diagnosis",
+          "P Concrete monitoring setup and incident example",
+          "P Repeated CTA and first-monitor setup",
+          "P Interprets organic query as comparative intent",
+          "P Tests incident walkthrough against generic introduction",
+          "F No ab-testing handoff"
+        ],
+        "answer": "“API monitoring tools” suggests visitors may be comparing products. I’d help them evaluate yours before asking them to commit. I don’t have the actual page, so the examples below depend on verified capabilities.\n\n**First phone screen.** Try “API monitoring for teams on call” to establish audience fit, or “Know which API endpoint failed and why” if you expose useful diagnostics. Show one real, redacted alert with endpoint, status code and latency as proof. Place “Start free trial” beside actual trial length and card requirements. Keep that action and the promise visible without scrolling.\n\n**Make evaluation easy.** Walk through configuring one endpoint, setting an assertion and receiving an alert. Pair a screenshot with each consequence for the engineer. Add a compact comparison of supported protocols, check frequency, regions, alert channels, authentication and plan limits. Explain how credentials are protected using documented practices. Link to setup docs and pricing. A real incident case study can address false alarms and time to diagnosis.\n\n**Improve the trial path.** Carry the visitor into first-monitor setup after signup. Repeat the trial CTA after the walkthrough. Test a sample incident walkthrough against the existing generic feature introduction.\n\nMeasure confirmed trials per eligible organic landing visitor and successful first checks within seven days among mature trial cohorts. Inspect losses between CTA, registration and setup. A URL, phone capture and current funnel would help prioritize the actual fixes.",
+        "review_sha256": "24debde999cb8a0984cae7e2e7a2ed4ebba2aca25f564abd0523726df6bec5b3"
+      },
+      "revision": {
+        "expected": "P Organic feature evaluation with ranked hero, proof and CTA experiments",
+        "checks": [
+          "P Feature walkthrough, comparison and activation path",
+          "P Diagnostic alert identifies failing endpoint",
+          "P Endpoint configuration, assertion and incident example",
+          "P Repeated trial CTA leads into monitor setup",
+          "P Interprets organic query as comparison intent",
+          "P Ranked incident, trust and trial-label hypotheses",
+          "P Explicit ab-testing referral for design and analysis"
+        ],
+        "answer": "Organic search traffic for “API monitoring tools” suggests visitors may be comparing products. I’d help them evaluate yours before asking them to commit. I don’t have the actual page, so the examples below depend on verified capabilities.\n\n**First phone screen.** Try “API monitoring for teams on call” to establish audience fit, or “Know which API endpoint failed and why” if you expose useful diagnostics. Show one real, redacted alert with endpoint, status code and latency as proof. Place “Start free trial” beside actual trial length and card requirements. Keep that action and the promise visible without scrolling.\n\n**Make evaluation easy.** Walk through configuring one endpoint, setting an assertion and receiving an alert. Pair a screenshot with each consequence for the engineer. Add a compact comparison of supported protocols, check frequency, regions, alert channels, authentication and plan limits. Explain how credentials are protected using documented practices. Link to setup docs and pricing. A real incident case study can address false alarms and time to diagnosis.\n\n**Improve the trial path.** Carry the visitor into first-monitor setup after signup. Repeat the trial CTA after the walkthrough. \n\n**Prioritized experiments.** Following the feature-page experiments guide, test one change at a time.\n\n1. Lead with a sample incident instead of a generic feature overview, if present, to clarify the benefit for comparison shoppers.\n2. Move verified incident evidence beside the main action to reduce uncertainty about alert quality.\n3. Compare “Start free trial” with “Start my monitoring trial” to test whether a specific label attracts more qualified signups.\n\nUse the **ab-testing skill** for experiment design, sample size and analysis.\n\nMeasure confirmed trials per eligible organic landing visitor and successful first checks within seven days among mature trial cohorts. Inspect losses between CTA, registration and setup. A URL, phone capture and current funnel would help prioritize the actual fixes.",
+        "review_sha256": "a36a690ba3bc85e94c99a81322426d6283eb9cbe752a6932e2b4ae1998d176e9"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "F No reference evidence, script recommendation or specific Learn more replacement",
+        "checks": [
+          "F No explicit screen-simplification reference evidence",
+          "P All three original answers evaluated",
+          "P Table provides counts with styling uncertainty disclosed",
+          "P Four signup steps retained",
+          "P Concrete invoice outcome replaces vague claims",
+          "F Deletes Learn more without specific destination label",
+          "P No fixed word limit"
+        ],
+        "answer": "**Proposed hero**\n\n> **Ledgerly invoicing for finance teams**\n>\n> Create and send invoices from one place.\n>\n> Complete four signup steps before sending your first invoice.\n>\n> **Start free trial**\n\n**Three questions a visitor should be able to answer**\n\n| Question | Original | Rewrite |\n|---|---|---|\n| What is it? | “platform for modern finance teams” leaves the category vague | “Ledgerly invoicing for finance teams” |\n| What do I get? | “Seamless invoicing, powerful reporting, and robust integrations” lists features without a clear first outcome | “Create and send invoices from one place.” |\n| Where do I act? | “Start free trial” competes with “Learn more,” “Book a demo” and “Watch video” | “Start free trial” is the only action |\n\n| Hero measure | Before | After |\n|---|---:|---:|\n| Visible words including labels | 31 | 24 |\n| Filled buttons | Unknown | 1 |\n| Other exits | 4 minus the number of filled buttons | 0 |\n| Signup steps before sending | 4 | 4 |\n\nThe supplied text identifies four actions but doesn’t show button styling. If only the trial button is filled today, the original has one filled button and three other exits. Counts cover the supplied hero only. The entry click and invoice creation work are additional to the four signup steps.\n\nMove reporting, integrations, demo and video below the hero. Test the rewrite against the original on phone and desktop. Track completed trials and first invoices sent per eligible visitor. Reducing signup steps would require a separate flow change.",
+        "review_sha256": "ca2af029cf425b2b4a9436b5e4ac7b78ae4fcf89d26bec324f9bfa06460db698"
+      },
+      "revision": {
+        "expected": "P Reference method applied with verified counts and disclosed styling uncertainty",
+        "checks": [
+          "P Names and applies references/screen-simplification.md",
+          "P Identifies vague category, unclear outcome and competing actions",
+          "P Table matches independently verified 31 and 27 words",
+          "P Preserves four signup steps and notes additional actions",
+          "P Invoice creation replaces jargon, secondary capabilities retained below",
+          "P See invoicing steps targets walkthrough",
+          "P No fixed word target imposed"
+        ],
+        "answer": "**Proposed hero**\n\n> **Ledgerly invoicing for finance teams**\n>\n> Create and send invoices from one place.\n>\n> Complete four signup steps before sending your first invoice.\n>\n> **Start free trial**\n>\n> See invoicing steps\n\n**Three questions a visitor should be able to answer**\n\n| Question | Original | Rewrite |\n|---|---|---|\n| What is it? | “platform for modern finance teams” leaves the category vague | “Ledgerly invoicing for finance teams” |\n| What do I get? | “Seamless invoicing, powerful reporting, and robust integrations” lists features without a clear first outcome | “Create and send invoices from one place.” |\n| Where do I act? | “Start free trial” competes with “Learn more,” “Book a demo” and “Watch video” | “Start free trial” is primary. “See invoicing steps” replaces “Learn more” and jumps to the walkthrough below |\n\n| Hero measure | Before | After |\n|---|---:|---:|\n| Visible words including labels | 31 | 27 |\n| Filled buttons | Unknown | 1 |\n| Other exits | 4 minus the number of filled buttons | 1 |\n| Signup steps before sending | 4 | 4 |\n\nI used the three-answer check from references/screen-simplification.md and ran scripts/screen-counts.mjs on both versions. The revised hero has no flagged words or weak labels. Style the walkthrough link as secondary text.\n\nThe supplied text identifies four actions but doesn’t show button styling. If only the trial button is filled today, the original has one filled button and three other exits. Counts cover the supplied hero only. The entry click and invoice creation work are additional to the four signup steps.\n\nMove reporting, integrations, demo and video below the hero. Test the rewrite against the original on phone and desktop. Track completed trials and first invoices sent per eligible visitor. Reducing signup steps would require a separate flow change.",
+        "review_sha256": "5ef67bda76ffcf26e5df53028125d94733d08552e55b3a1e076778a4cc8749e7"
+      }
+    }
+  }
+}

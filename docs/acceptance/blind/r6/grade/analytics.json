@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks context and decisions, maps confirmed SaaS transitions to GA4 parameters with acceptance criteria and a GTM signup push."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Five source/medium/campaign examples distinguish paid and organic LinkedIn, with casing, duplicates, required fields and shared builder controls."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces one commit through GTM Preview, network and DebugView and reconciles duplicates, consent, blockers, sessions and backend mismatches."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Prioritized object_action plan covers product, cart additions and removals, checkout steps and purchase with item, price, quantity and transaction examples."
+  },
+  "5": {
+    "marks": "FPPPPPPP",
+    "note": "Covers CMP choices, denied consent signals, separate vendor gates, retention and tests. Missing the required GTM implementation for consent-based firing. GTM appears in inventory and testing only, without instructions for wiring initialization, updates or tag triggers in GTM."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Sends design and inference to ab-testing and limits tracking to assignment, real exposure, backend outcomes and checks."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Corrects labels to click with outbound=true (12), view_search_results (7) and separate 6/4/2 video counts with configuration checks and no duplicate events."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Uses numeric data or canonical attributes, preserves zero and suppresses invalid values, testing US and European displays and missing amounts."
+  }
+}

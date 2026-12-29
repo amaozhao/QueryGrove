@@ -1,0 +1,24 @@
+{
+  "site":"example.org",
+  "as_of":"2026-12-27",
+  "markets":["GB"],
+  "topics":[
+    {"task":"export","need":"迁移工具时怎样确认标签和附件完整？","coverage":"gap",
+     "inventory":"已查帮助、设置页和已排期指南，只有下载步骤",
+     "difference":"读者需要核对迁移前后是否一致","deliverable":"一份匿名迁移对照表和失败示例"},
+    {"task":"reading","need":"零基础读者应先读哪一版？","coverage":"partial","inventory":"书目页已有版本表，缺先修提示"}
+  ],
+  "records":[
+    {"id":"A","kind":"question","country":"GB","task":"export","text":"迁移后怎样核实标签？",
+     "url":"https://forum.example/questions/41","date":"2026-12-09","locator":"原问题","checked":"2026-12-27",
+     "access":"original","verified":true,"match":"direct"},
+    {"id":"B","kind":"switch","country":"GB","task":"export","text":"导出后有附件找不到，想先做小批核对。",
+     "decision_context":"试迁移后决定是否更换服务","url":"https://community.example/topics/72",
+     "date":"2026-10-19","locator":"首帖","checked":"2026-12-27","access":"original","verified":true,"match":"direct"},
+    {"id":"C","kind":"mirror","lineage":"A","task":"export","text":"同一原帖被转载",
+     "url":"https://news.example/story/4","date":"2026-12-24","checked":"2026-12-27","access":"secondary"},
+    {"id":"D","kind":"question","country":"GB","task":"reading","text":"没学过统计，可以从第二版开始吗？",
+     "url":"https://books.example/threads/11","date":"2026-11-30","locator":"第一个问题","checked":"2026-12-27",
+     "access":"original","verified":true,"match":"direct"}
+  ]
+}

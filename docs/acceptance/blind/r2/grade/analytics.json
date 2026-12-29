@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "FPPPPPPF",
+    "note": "Decision-oriented signup, feature and upgrade triggers and GA4/GTM mapping are present, but the plan omits trial start and gives shared objectives instead of a purpose for each event."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Gives all five tagged channels, a lowercase controlled vocabulary, mandatory keys, duplicate and redirect checks, and a shared placement log."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces pushes through Preview, network and DebugView, diagnoses duplicate senders and reconciles consent-eligible outcomes with database IDs."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Prioritized object-action launch events map to native ecommerce names with item fields. Diagnostic view_cart, remove_from_cart and shipping/payment events cover the remaining steps."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "CMP choices, denied defaults, per-tool permission gates, withdrawal, retention and verification cover the proposed European setup."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Defers design and inference to ab-testing and confines implementation to exposure, outcome, variant and QA."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Corrects labels to actual events with 12 outbound, 7 searches and 6/4/2 video events, checks configuration and avoids duplicates."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Numeric app value or validated decimal data attribute preserves zero, rejects malformed input, and tests both locale displays and missing data."
+  }
+}

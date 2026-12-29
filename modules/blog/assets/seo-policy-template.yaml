@@ -1,0 +1,37 @@
+# 按项目现有配置调整；这是检查配置，不是插件配置或执行脚本。
+version: "1"
+site_base_url: null
+language: null
+audience: null
+target_state: "draft"
+metadata_source: null # 现有 CMS 字段、内容 frontmatter 或站点模板
+checklist: "modules/blog/references/seo-checklist.md"
+required_rules:
+  content_package: ["S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08"]
+  cms_saved: ["S11", "S12", "S13"]
+  public_page: ["S14", "S15", "S16"]
+conditional_rules:
+  images: "S09"
+  social_author_fields: "S10"
+  structured_data: "S17"
+images:
+  required: false
+  featured_dimensions: null
+  inline_dimensions: null
+  file_size_budget_kb: null
+social:
+  required: false
+preview_guidance:
+  title_characters: null # 可按语言/项目设置提示值；不是排名门槛
+  description_characters: null
+acceptance:
+  require_evidence: true
+  applicable_required_failures_allowed: 0
+  unverified_is_pass: false
+  defer_public_checks_for_drafts: true
+  publish_to_run_checks: false
+numeric_report:
+  enabled: false
+  rubric: null
+  threshold: null
+optional_plugin: null

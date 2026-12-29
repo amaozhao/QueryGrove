@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Context and scoping requests precede a staged issue/impact/evidence/fix/priority matrix, with technical, on-page, content, link and rendered-schema checks and an executive summary."
+  },
+  "2": {
+    "marks": "FPFPPPPPP",
+    "note": "Filters by ranking URL and checks intent, title, H1, competitors, overlaps, index, author proof and links. Preserving useful slugs does not check whether the URL itself aligns with the target keyword."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Incident triage covers old-to-new 301s, loops and soft 404s, production robots and canonicals, metadata, lost links, XML submission, Page Indexing and weeks of monitoring."
+  },
+  "4": {
+    "marks": "PPPPPPPPPP",
+    "note": "Prioritizes filter and session crawl waste, true duplicates, linked pagination, category depth, copied manufacturer/variant text, stock transitions and rendered Product/Offer evidence."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Cohort and URL inventory checks aging, competing intent, hub and reciprocal links, author evidence and snippets, with prioritized repairs and a five-post pilot."
+  },
+  "6": {
+    "marks": "PPPPPPPPP",
+    "note": "Checks branch eligibility, contact consistency, listing fields, unique local work and pages, indexed canonicals, mobile calls and rendered Plumber markup in priority order."
+  },
+  "7": {
+    "marks": "PPPPPPPPP",
+    "note": "Distinguishes total load from poor LCP, gives all three inclusive good thresholds and ranking caveat, then mobile field and waterfall diagnostics with bottleneck-specific fixes."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes FAQPage to schema and accurately flags Google's May 7, 2026 retirement in place of the rubric's outdated optional benefit."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Splits top-five pricing snippets from 8–20 content work, checks page overlap and top three, uses the pricing pattern and two-sentence lead, then waits 3–4 weeks with a two-round stop."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Permits one preferred German URL where duplicate, retains reciprocal alternates, separate French and page-two canonicals, and verifies selected URLs without guarantees."
+  },
+  "11": {
+    "marks": "PPPPPPF",
+    "note": "One hidden home base, phone correction first, neutral review copy and explicit address requirement. Mentions varying distance and no guarantee, but never explains how proximity to the searcher limits rankings across the two cities."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Brief copy uses the supplied Bristol shop, bikes, hours and conditional repairs with no promotional additions or audit prerequisite."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Updates only the moved listing, requests IDs and page evidence, leaves schema unknown pending rendered inspection, rejects discontinued Q&A seeding and verifies routes and completed bookings."
+  }
+}

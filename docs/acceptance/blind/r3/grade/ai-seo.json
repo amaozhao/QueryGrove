@@ -1,0 +1,62 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks project context, samples three engines, tests robots and extractability, then prioritizes all pillars. Correctly uses GEO Table 1 +27% sources and +31% stats instead of conflicting rubric examples."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Separates search, training, user fetches and Gemini controls, with an explicit public-site policy, path validation and provider documentation."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Covers comparisons first at the historical 33%, lists, definitive guides and newer engine-specific rates, with extractable examples, markup and Table 1. The supplied guide does not substantiate a fixed 15% guide share."
+  },
+  "4": {
+    "marks": "FPPPFPPP",
+    "note": "Covers Google eligibility, fan-out, authority, answer-first examples, markup and monitoring, but omits the required heading hierarchy check and guidance."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "Six engines plus AI Mode, a prompt worksheet, missing evidence by pillar, access and robots tests, extraction and markup checks, relevant backlinks and ordered fixes."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Identifies an organic decline, routes to seo-audit with comparative evidence requests and treats AI as conditional only."
+  },
+  "7": {
+    "marks": "FPPPPPPP",
+    "note": "Explains the 224/323 exclusions, ladder, competitor risk, offsite proof and measured guide pilot. Prompt tracking and self-reports satisfy assertion 7, but sales interviews omit the overall requirement to review recorded sales calls."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Prioritizes a standalone spoken answer and corrected text, then how-to title, subquestion chapters, recap, description and CTR/retention for discovery."
+  },
+  "9": {
+    "marks": "PPPPPP",
+    "note": "Proposes is-agentic alongside HTML, firewall, robot, sitemap, llms, markup and Markdown checks. Dates the practitioner Reddit shift and reallocates using observed engine samples."
+  },
+  "10": {
+    "marks": "P",
+    "note": "Rejects the 60-page bet using dated Peec changes, keeps buyer comparisons, prioritizes official sources and calls for 3–5 runs per engine with monthly denominators."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Warns of practitioner-observed dip, benchmarks both HR segments, checks site: fan-outs to prioritize profile alignment, then stages rollout with pause criteria."
+  },
+  "12": {
+    "marks": "PPPPPPP",
+    "note": "Contrasts dated Ahrefs post and Pulse trends by engine, checks crawler noindex, discounts engagement and recommends original site publication with adapted excerpts."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Preserves 480 planned runs by topic and engine, calculates repeat gaps, inspects cited winners and technical access, fixes existing pages and reruns unchanged prompts."
+  },
+  "14": {
+    "marks": "PPPPPP",
+    "note": "Covers Brave crawl hint and referral checks, both Claude fetch agents, Bing AI Performance, interpreted grounding queries and missing click/citation attribution."
+  },
+  "15": {
+    "marks": "PPPPPPP",
+    "note": "Closely applies fact-consistency's distinctive 10–20 facts, seven mismatch classes, dated quote ledger, billing and legal owners, bot list and yes/no probes and approval sequence."
+  }
+}

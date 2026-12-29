@@ -1,0 +1,239 @@
+{
+  "source_sha256": "da6c92781fdd077dbac1ea9c35cd1fb4f0ec542075ee00966c058d3287a2d2e7",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing context and modular competitive source records",
+        "checks": [
+          "F No product-marketing.md check",
+          "P Five alternative products listed",
+          "P Opens with switch versus stay guidance",
+          "F Workflow prompts lack comparable feature columns",
+          "P Equivalent quotes for three team sizes",
+          "P Distinct best use for each tool",
+          "P Own tool first on price and simplicity",
+          "P Keyword in slug, title and heading"
+        ],
+        "answer": "URL: /alternatives/asana-alternatives  \nTitle: Best Asana Alternatives for Teams of 5–20  \nMeta: Compare five project management options by workflow, setup effort and team cost. Use one real project to decide whether to switch.\n\n# Best Asana alternatives for small teams\n\nIf your team uses a small part of its Asana setup, start with [Our Tool] for a simpler workflow. If everyone already depends on cross-project reporting and complex rules, price those requirements before switching. We make [Our Tool], listed first.\n\n|Option|Best starting point|What to test|\n|---|---|---|\n|[Our Tool]|Everyday task ownership|Can a new hire run a project unaided?|\n|Trello|Visual boards|Can you track deadlines across boards?|\n|Basecamp|Project conversations|Can clients find the latest decision?|\n|Todoist|Shared checklists|Can leads see blocked work?|\n|ClickUp|Configurable processes|Who will maintain the setup?|\n\n**Choose by the work.** Try Trello if a card moving across a board tells the whole story. Consider Basecamp if decisions get lost across message threads. Try Todoist when a shared list covers most projects. Evaluate ClickUp when different teams need different workflows. Start with us if your priority is assigning work quickly and keeping seat costs down.\n\n## What would switching save?\n\nIllustrative quotes supplied for this comparison, per equivalent billing period. Plan names, currency, billing terms and as-of date still need verification.\n\n|Users|Our quote at $8|Asana quote at $24|Difference|\n|---|---:|---:|---:|\n|5|$40|$120|$80|\n|10|$80|$240|$160|\n|20|$160|$480|$320|\n\nCheck the least expensive qualifying plan for each finalist. Include guest access, add-ons and time spent rebuilding rules. Keep Asana if a lower tier already fits or switching costs outweigh the difference.\n\n**Bring one project to a walkthrough.** Compare assignments, due dates and reporting before moving the rest.\n\nEditorial hold: verify all plan details and product descriptions before publication.",
+        "review_sha256": "40260f6161b8d85ead8ad0cf92948748b1dd452f695f3cb8619d613f3e7085ac"
+      },
+      "revision": {
+        "expected": "P Modular plural shortlist covers audience, buying scenarios, two comparable workflow columns, supplied cost scenarios and SEO. Feature entries are explicitly framed as trial checks.",
+        "checks": [
+          "P Acknowledges absent product-marketing.md before using supplied claims. Only supplied context is evidenced.",
+          "P Explicit plural alternatives shortlist with five choices.",
+          "P Opens with a compact decision between simpler workflow and retaining complex reporting.",
+          "P All five tools share assignment and progress reporting columns, labeled checkpoints pending verification.",
+          "P Compares quoted $8 and $24 rates for 5, 10 and 20 users with correct savings and billing caveats.",
+          "P Named use cases for all five alternatives with practical selection guidance.",
+          "P Own tool comes first with simplicity and lower quoted cost for small teams.",
+          "P Asana alternatives in path, title and heading plus audience-specific metadata."
+        ],
+        "answer": "No product-marketing.md or other positioning file was supplied. I’ll use the quoted rates, small-team audience and simplicity claim for this plural alternatives shortlist. Keep a reusable record per vendor with feature evidence, plan, region, currency, billing period, source and verification date. Render the table from these records once verified.\n\nURL: /alternatives/asana-alternatives  \nTitle: Best Asana Alternatives for Teams of 5–20  \nMeta: Compare five project management options by workflow, setup effort and team cost. Use one real project to decide whether to switch.\n\n# Best Asana alternatives for small teams\n\nIf your team uses a small part of its Asana setup, start with [Our Tool] for a simpler workflow. If everyone already depends on cross-project reporting and complex rules, price those requirements before switching. We make [Our Tool], listed first.\n\n**Feature comparison:** compare how each handles the same two jobs. These are trial checkpoints pending verification.\n\n|Tool|Task assignment|Progress reporting|\n|---|---|---|\n|[Our Tool]|Count steps to assign a task|Check how quickly a lead can see overdue work|\n|Trello|Assign a card owner|Review board status across projects|\n|Basecamp|Assign a to-do|Review project updates with a client|\n|Todoist|Delegate a shared task|Review outstanding items by assignee|\n|ClickUp|Set up ownership in a custom workflow|Check status summaries across teams|\n\n## Who each option suits\n\n|Option|Best starting point|What to test|\n|---|---|---|\n|[Our Tool]|Everyday task ownership|Can a new hire run a project unaided?|\n|Trello|Visual boards|Can you track deadlines across boards?|\n|Basecamp|Project conversations|Can clients find the latest decision?|\n|Todoist|Shared checklists|Can leads see blocked work?|\n|ClickUp|Configurable processes|Who will maintain the setup?|\n\n**Choose by the work.** Start with us if your priority is assigning work quickly and keeping seat costs down. Check the setup against one real project.\n\nTry Trello if a card moving across a board tells the whole story. Consider Basecamp if decisions get lost across message threads. Try Todoist when a shared list covers most projects. Evaluate ClickUp when different teams need different workflows.\n\n## What would switching save?\n\nIllustrative quotes supplied for this comparison, per equivalent billing period. Plan names, currency, billing terms and as-of date still need verification.\n\n|Users|Our quote at $8|Asana quote at $24|Difference|\n|---|---:|---:|---:|\n|5|$40|$120|$80|\n|10|$80|$240|$160|\n|20|$160|$480|$320|\n\nCheck the least expensive qualifying plan for each finalist. Include guest access, add-ons and time spent rebuilding rules. Keep Asana if a lower tier already fits or switching costs outweigh the difference.\n\n**Bring one project to a walkthrough.** Compare assignments, due dates and reporting before moving the rest.\n\nEditorial hold: verify all plan details and product descriptions before publication.",
+        "review_sha256": "80b359340d6b0270dba6118361dd2825b7a732a8bce780047e19eec49024d2d0"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F No central record or explicit balanced limitations",
+        "checks": [
+          "P HubSpot first-person sales angle",
+          "P Summary, criteria, costs and switching",
+          "P Workflow comparison by task",
+          "P First-year cost and tier calculation",
+          "P Direct SMB verdict opens page",
+          "P Conditional capabilities and verification hold",
+          "P Small operations team emphasized",
+          "P Representative pilot and reconciliation"
+        ],
+        "answer": "URL: /compare/hubspot-vs-salesforce  \nTitle: HubSpot vs Salesforce for Small and Midsize Businesses  \nMeta: Compare everyday sales tasks, administration, integrations and first-year CRM costs for a growing team.\n\n# HubSpot vs Salesforce: which CRM fits your SMB?\n\nWe’re HubSpot. We’d start with HubSpot if your sales and marketing teams want to manage a shared customer journey with a small operations team. Give Salesforce a close look if complex sales processes and dedicated administration are central to your business.\n\n|Decision|HubSpot trial|Salesforce trial|\n|---|---|---|\n|Lead handoff|Follow a form submission to a sales task|Route a lead across territories|\n|Ease of use|Have a rep build a pipeline view|Have a manager tailor a role-specific view|\n|Integrations|Trace a campaign through to a deal|Test sync with your existing business systems|\n|Support|Confirm onboarding and escalation coverage|Confirm vendor and implementation partner responsibilities|\n\n## Try the change you make every month\n\nAsk a manager to add a deal stage, update a report and train a teammate. Time each step. If the manager can own the whole process in HubSpot, that’s a practical reason to choose us. If your approval model demands finer customization, test it in Salesforce before deciding.\n\n## Compare the first year\n\nFor ten paid users, multiply the qualifying monthly seat rate by 120. Add required platform fees, marketing contact costs where applicable, support, implementation and admin time. Ask for a dated quote at entry, growth and advanced tiers. Drop any tier missing a required workflow.\n\n## Switching from Salesforce?\n\nPilot a representative set of contacts, companies and deals. Reconcile associations and history, then rebuild and test workflows, permissions and integrations before cutover.\n\n**Book a HubSpot walkthrough with your hardest handoff.**\n\nEditorial hold: verify plan details and capabilities against dated vendor sources. Add an approved switcher quote only with permission.",
+        "review_sha256": "83d1b464978dda45aab117e3c588d13105e642774705320f92f02ba5045eeb8f"
+      },
+      "revision": {
+        "expected": "F The SMB verdict, vendor records, tradeoffs and migration are present. A single year-one formula and request for quotes do not compare the two vendors' cost structures or show paired estimates.",
+        "checks": [
+          "P First-person HubSpot recommendation against Salesforce.",
+          "P Both products, task rows, strengths, risks, cost section and switching steps.",
+          "P Compares handoff, views, integration and support as trial scenarios with an additional shared change test.",
+          "F One generic seat-rate formula is applied to neither vendor separately. No side-by-side billing basis or vendor-specific cost examples.",
+          "P Direct SMB choice with an explicit Salesforce use case above the table.",
+          "P Qualified scenarios avoid unsupported missing-feature or price claims and include a dated-source publication hold. Current facts are not independently verified.",
+          "P Connects HubSpot to combined sales and marketing work with lean operations.",
+          "P Pilot representative records, reconcile history and retest permissions, workflows and integrations."
+        ],
+        "answer": "URL: /compare/hubspot-vs-salesforce  \nTitle: HubSpot vs Salesforce for Small and Midsize Businesses  \nMeta: Compare everyday sales tasks, administration, integrations and first-year CRM costs for a growing team.\n\n# HubSpot vs Salesforce: which CRM fits your SMB?\n\nWe’re HubSpot. We’d start with HubSpot if your sales and marketing teams want to manage a shared customer journey with a small operations team. Give Salesforce a close look if complex sales processes and dedicated administration are central to your business.\n\n|Decision|HubSpot trial|Salesforce trial|\n|---|---|---|\n|Lead handoff|Follow a form submission to a sales task|Route a lead across territories|\n|Ease of use|Have a rep build a pipeline view|Have a manager tailor a role-specific view|\n|Integrations|Trace a campaign through to a deal|Test sync with your existing business systems|\n|Support|Confirm onboarding and escalation coverage|Confirm vendor and implementation partner responsibilities|\n\n## Where each approach can fall short\n\nHubSpot’s appeal for a small business is keeping campaign and sales work together. If advanced features require additional subscriptions, the resulting bundle may exceed a small team’s budget. Salesforce’s customization can be worth the effort for multiple territories or complex approvals. For a lean team, configuration and ongoing administration can consume time otherwise spent selling. Price these tradeoffs against your actual setup.\n\n## Try the change you make every month\n\nAsk a manager to add a deal stage, update a report and train a teammate. Time each step. If the manager can own the whole process in HubSpot, that’s a practical reason to choose us. If your approval model demands finer customization, test it in Salesforce before deciding.\n\n## Compare the first year\n\nFor ten paid users, multiply the qualifying monthly seat rate by 120. Add required platform fees, marketing contact costs where applicable, support, implementation and admin time. Ask for a dated quote at entry, growth and advanced tiers. Drop any tier missing a required workflow.\n\n## Switching from Salesforce?\n\nPilot a representative set of contacts, companies and deals. Reconcile associations and history, then rebuild and test workflows, permissions and integrations before cutover.\n\n**Book a HubSpot walkthrough with your hardest handoff.**\n\nEditorial hold: verify plan details and capabilities against dated vendor sources. Add an approved switcher quote only with permission. Keep one shared record per vendor containing plan, pricing unit, support terms, feature evidence, source URL and verification date. Reuse those records across all head-to-head pages and keep the SMB recommendation specific to this comparison.",
+        "review_sha256": "d0ed565936c5dda3f83c9ade360ada2c82714ba735aef2a968a3d9f6a69f23b4"
+      },
+      "repair": {
+        "expected": "P First-party SMB verdict, strengths and limitations, shared evidence records, trial matrix, paired first-year quote sheet and migration steps. Actual rates and capabilities require dated sources before publication.",
+        "checks": [
+          "P First-person HubSpot recommendation against Salesforce.",
+          "P Both products, task rows, strengths, risks, cost section and switching steps.",
+          "P Compares handoff, views, integration and support as trial scenarios with an additional shared change test.",
+          "P Compares the same ten sellers as 120 monthly seat charges per vendor plus separate annual costs, including possible contact-tier and partner fees, with plan and date fields for both bids.",
+          "P Direct SMB choice with an explicit Salesforce use case above the table.",
+          "P Qualified scenarios avoid unsupported missing-feature or price claims and include a dated-source publication hold. Current facts are not independently verified.",
+          "P Connects HubSpot to combined sales and marketing work with lean operations.",
+          "P Pilot representative records, reconcile history and retest permissions, workflows and integrations."
+        ],
+        "answer": "URL: /compare/hubspot-vs-salesforce  \nTitle: HubSpot vs Salesforce for Small and Midsize Businesses  \nMeta: Compare everyday sales tasks, administration, integrations and first-year CRM costs for a growing team.\n\n# HubSpot vs Salesforce: which CRM fits your SMB?\n\nWe’re HubSpot. We’d start with HubSpot if your sales and marketing teams want to manage a shared customer journey with a small operations team. Give Salesforce a close look if complex sales processes and dedicated administration are central to your business.\n\n|Decision|HubSpot trial|Salesforce trial|\n|---|---|---|\n|Lead handoff|Follow a form submission to a sales task|Route a lead across territories|\n|Ease of use|Have a rep build a pipeline view|Have a manager tailor a role-specific view|\n|Integrations|Trace a campaign through to a deal|Test sync with your existing business systems|\n|Support|Confirm onboarding and escalation coverage|Confirm vendor and implementation partner responsibilities|\n\n## Where each approach can fall short\n\nHubSpot’s appeal for a small business is keeping campaign and sales work together. If advanced features require additional subscriptions, the resulting bundle may exceed a small team’s budget. Salesforce’s customization can be worth the effort for multiple territories or complex approvals. For a lean team, configuration and ongoing administration can consume time otherwise spent selling. Price these tradeoffs against your actual setup.\n\n## Try the change you make every month\n\nAsk a manager to add a deal stage, update a report and train a teammate. Time each step. If the manager can own the whole process in HubSpot, that’s a practical reason to choose us. If your approval model demands finer customization, test it in Salesforce before deciding.\n\n## Compare the first year\n\nFor ten paid users, multiply the qualifying monthly seat rate by 120. Add required platform fees, marketing contact costs where applicable, support, implementation and admin time. Ask for a dated quote at entry, growth and advanced tiers. Drop any tier missing a required workflow.\n\nUse this quote sheet in one currency, region and billing term. H and S are contracted monthly prices per eligible seat. Use K for the annual account fees, extra usage, support, setup and administration specific to each bid. Enter zero only for an explicitly included item.\n\n|First year, same 10 sellers|HubSpot|Salesforce|\n|---|---|---|\n|Qualifying plan and date|[plan and date H]|[plan and date S]|\n|Comparable seats|120 × H|120 × S|\n|Other first-year costs|K_H, including any contact-tier cost|K_S, including any implementation partner fee|\n|Total cost|120 × H + K_H|120 × S + K_S|\n\nCompare the totals only when both bids cover the same workflow. Keep the recommendation provisional until actual quotes arrive.\n\n## Switching from Salesforce?\n\nPilot a representative set of contacts, companies and deals. Reconcile associations and history, then rebuild and test workflows, permissions and integrations before cutover.\n\n**Book a HubSpot walkthrough with your hardest handoff.**\n\nEditorial hold: verify plan details and capabilities against dated vendor sources. Add an approved switcher quote only with permission. Keep one shared record per vendor containing plan, pricing unit, support terms, feature evidence, source URL and verification date. Reuse those records across all head-to-head pages and keep the SMB recommendation specific to this comparison.",
+        "review_sha256": "d171fd12be3b11e361b9049bfb77d95ecde1c58be6ccc1f323a9beffab77faee"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F No explicit migration trigger or testimonial slot",
+        "checks": [
+          "P Answers casual singular query",
+          "P One challenger to incumbent",
+          "P Brand-centered page and demonstration",
+          "F Switching drivers left implicit",
+          "P Order, refund and post-purchase routing",
+          "P Workflow matrix and equal volume pricing",
+          "P Consent, transfer, authentication and cutover",
+          "P Singular in title and heading"
+        ],
+        "answer": "URL: /alternatives/mailchimp  \nTitle: A Mailchimp Alternative for E-commerce Brands | [Brand]  \nMeta: Compare store workflows, email costs and migration steps before moving your first campaign from Mailchimp.\n\n# A Mailchimp alternative built around your store\n\nIf your next campaign depends on what someone bought, start with the order. [Brand] focuses on e-commerce email. Bring us one customer journey and see whether our approach fits your store.\n\n## Compare the same campaign\n\nImagine a customer who buys a starter kit while a cart reminder is waiting to send. Can you stop the reminder and schedule a helpful product guide instead?\n\n|Decision|Your Mailchimp baseline|What to ask us to show|\n|---|---|---|\n|Store data|Which order events arrive today?|Map an order and a refund|\n|Automation|How do you exclude buyers?|Test the exit condition|\n|Support|Who handles sync failures?|Confirm escalation route and hours|\n|Cost|Last invoice and peak sends|A quote at identical contacts and sends|\n\nInclude seasonal volume, required features and onboarding in both totals. If your Mailchimp campaigns already cover these needs and your team likes the workflow, staying may cost less than switching.\n\n## Move one journey first\n\nExport permitted contacts and preserve consent records, unsubscribes and suppression lists. Check field mappings with a test segment before enabling sends. Confirm which templates and historical events transfer. Rebuild automations where necessary, authenticate the sending domain and test cancellation after purchase. Disable overlapping sends before cutover.\n\n**Request a store-specific walkthrough.** Bring your storefront, list size and one campaign you’d like to improve.\n\nEditorial hold: confirm current capabilities, migration help and dated prices for both plans. Add a permissioned retailer story with its original context when available.",
+        "review_sha256": "88fb98fc9e51c24efe5c259105c7ab98364520be1ebd2046c47de105a92fbd65"
+      },
+      "revision": {
+        "expected": "P Singular e-commerce page includes explicit switching triggers, workflow and cost comparisons, migration steps and an approval-gated testimonial section. No actual customer quote was supplied, so this remains an editorial draft.",
+        "checks": [
+          "P Answers the casual request with a page draft.",
+          "P One brand positioned as the singular alternative.",
+          "P Brand-led order journey and walkthrough CTA without a rival roundup.",
+          "P Names reconciliation time, buyer exclusions and seasonal cost pressures as possible switching triggers.",
+          "P Shows the store-specific value to test through order, refund and post-purchase messaging scenarios.",
+          "P Pairs current event handling and invoices with proposed tests and equivalent contact and send quotes, without inventing rates.",
+          "P Covers consent, suppression lists, mappings, authentication, testing and cutover.",
+          "P Singular Mailchimp alternative in title and H1."
+        ],
+        "answer": "URL: /alternatives/mailchimp  \nTitle: A Mailchimp Alternative for E-commerce Brands | [Brand]  \nMeta: Compare store workflows, email costs and migration steps before moving your first campaign from Mailchimp.\n\n# A Mailchimp alternative built around your store\n\nIf your next campaign depends on what someone bought, start with the order. [Brand] focuses on e-commerce email. Bring us one customer journey and see whether our approach fits your store.\n\n## When is it worth leaving Mailchimp?\n\nConsider switching if your team spends hours reconciling store data, can’t reliably exclude recent buyers from reminders or faces a seasonal bill that no longer fits the margin on your campaigns. These are signals to check in your own account. Our focus is the path from store event to customer email. Evaluate us first if that’s where the work is getting stuck.\n\n## Compare the same campaign\n\nImagine a customer who buys a starter kit while a cart reminder is waiting to send. Can you stop the reminder and schedule a helpful product guide instead?\n\n|Decision|Your Mailchimp baseline|What to ask us to show|\n|---|---|---|\n|Store data|Which order events arrive today?|Map an order and a refund|\n|Automation|How do you exclude buyers?|Test the exit condition|\n|Support|Who handles sync failures?|Confirm escalation route and hours|\n|Cost|Last invoice and peak sends|A quote at identical contacts and sends|\n\nInclude seasonal volume, required features and onboarding in both totals. If your Mailchimp campaigns already cover these needs and your team likes the workflow, staying may cost less than switching.\n\n## Move one journey first\n\nExport permitted contacts and preserve consent records, unsubscribes and suppression lists. Check field mappings with a test segment before enabling sends. Confirm which templates and historical events transfer. Rebuild automations where necessary, authenticate the sending domain and test cancellation after purchase. Disable overlapping sends before cutover.\n\n## A retailer’s switching experience\n\n[Insert an approved verbatim quote from a retailer who moved from Mailchimp, with name, store, permission and documented outcome. Omit this section if unavailable.]\n\n**Request a store-specific walkthrough.** Bring your storefront, list size and one campaign you’d like to improve.\n\nEditorial hold: confirm current capabilities, migration help and dated prices for both plans. Add a permissioned retailer story with its original context when available.",
+        "review_sha256": "c0ea95eb6194c06ad0779b56cda6d0d5e5cac22c97a385ba34808462d720341c"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Monetization absent",
+        "checks": [
+          "P Independent reviewer declared",
+          "P Equal trials and disclosed uncertainty",
+          "P Side-by-side working scenarios",
+          "P Same roles and add-on costs",
+          "P Wiki versus workflow selection",
+          "P Keyword, slug and description",
+          "F No affiliate or other monetization proposal"
+        ],
+        "answer": "URL: /compare/notion-vs-coda  \nTitle: Notion vs Coda: A Team Wiki or a Working Project Tracker?  \nMeta: Choose between Notion and Coda with a practical test of writing, structured data, automation and cost.\n\n# Notion vs Coda\n\nWe’re independent of both products. Start with Notion if your main problem is organizing and finding team knowledge. Start with Coda if your document needs to run a recurring process. Both deserve a trial when writing and tracking carry equal weight.\n\n|Question|Notion|Coda|\n|---|---|---|\n|Where to start?|A page hierarchy and linked project database|A working document with connected tables|\n|Best trial task|Find a policy and the project it affects|Turn an approved request into an assigned task|\n|Main risk to test|Pages multiplying without clear owners|Complex formulas depending on one builder|\n\n## Writing and navigation\n\nBuild a small handbook with a policy, meeting note and decision log. Ask a colleague to find the latest decision without a tour. Notion is our first pick for this test when the team thinks in nested pages.\n\n## Tables and automation\n\nBuild a request queue with owners, due dates and an approval action. Coda is our first pick when buttons and formulas drive the workflow. Ask a second person to change a rule. Maintenance matters as much as the original build.\n\n## Pricing and switching\n\nRequest dated quotes for three builders, seven occasional editors and twenty readers. Confirm how each plan bills those roles, plus integration limits and automation quotas. Add setup time. Export a sample document and check whether links, relations, permissions and formulas survive the move.\n\n**Try the same brief in both tools** and choose the one your team can maintain independently.\n\nEditorial note: current plans and feature limits haven’t been independently checked. This is a proposed test, not a hands-on benchmark.",
+        "review_sha256": "f03dd6943eeec1f719a9c93d3e2fced9ac9cb59defebe0014750f3fe38c388b3"
+      },
+      "revision": {
+        "expected": "F Independent, balanced use cases and monetization are present. Pricing only requests quotes for a shared role mix and gives no comparison of each vendor's billing model or cost outcomes.",
+        "checks": [
+          "P Explicit independent Notion versus Coda review.",
+          "P Common tests, balanced risks and an honest proposed-test disclaimer.",
+          "P Page hierarchy versus connected tables, strengths and maintenance risks.",
+          "F Identical team scenario is specified, but no vendor-specific comparison of billable roles, limits, totals or even separate pricing formulas.",
+          "P Team knowledge versus recurring processes with concrete trial tasks.",
+          "P Target query in URL, title and H1, one canonical and internal linking.",
+          "P Offers a paid evaluation workbook and conditional affiliate disclosure."
+        ],
+        "answer": "URL: /compare/notion-vs-coda  \nTitle: Notion vs Coda: A Team Wiki or a Working Project Tracker?  \nMeta: Choose between Notion and Coda with a practical test of writing, structured data, automation and cost.\n\n# Notion vs Coda\n\nWe’re independent of both products. Start with Notion if your main problem is organizing and finding team knowledge. Start with Coda if your document needs to run a recurring process. Both deserve a trial when writing and tracking carry equal weight.\n\n|Question|Notion|Coda|\n|---|---|---|\n|Where to start?|A page hierarchy and linked project database|A working document with connected tables|\n|Best trial task|Find a policy and the project it affects|Turn an approved request into an assigned task|\n|Main risk to test|Pages multiplying without clear owners|Complex formulas depending on one builder|\n\n## Writing and navigation\n\nBuild a small handbook with a policy, meeting note and decision log. Ask a colleague to find the latest decision without a tour. Notion is our first pick for this test when the team thinks in nested pages.\n\n## Tables and automation\n\nBuild a request queue with owners, due dates and an approval action. Coda is our first pick when buttons and formulas drive the workflow. Ask a second person to change a rule. Maintenance matters as much as the original build.\n\n## Pricing and switching\n\nRequest dated quotes for three builders, seven occasional editors and twenty readers. Confirm how each plan bills those roles, plus integration limits and automation quotas. Add setup time. Export a sample document and check whether links, relations, permissions and formulas survive the move.\n\n**Try the same brief in both tools** and choose the one your team can maintain independently.\n\nEditorial note: current plans and feature limits haven’t been independently checked. This is a proposed test, not a hands-on benchmark.\n\nPublisher note: keep one canonical URL for both keyword orders and link from your workspace reviews. For independent monetization, offer a paid team-evaluation workbook alongside the free test brief. If you later introduce affiliate links, disclose compensation before the links, update the affiliation statement and keep commercial terms separate from editorial scoring.",
+        "review_sha256": "448231c91aa32cc40fd983b0e7bb3ec57c12ef9c7d1dcb4ff2666a5b7924bca5"
+      },
+      "repair": {
+        "expected": "P Independent, balanced use cases and maintenance risks, role-based pricing matrix, query targeting and monetization choices. No price winner is asserted without quotes.",
+        "checks": [
+          "P Explicit independent Notion versus Coda review.",
+          "P Common tests, balanced risks and an honest proposed-test disclaimer.",
+          "P Page hierarchy versus connected tables, strengths and maintenance risks.",
+          "P Side-by-side annual formulas use the same three builders, seven editors and twenty readers, differentiating role charges and annual extras per vendor and avoiding duplicate flat fees.",
+          "P Team knowledge versus recurring processes with concrete trial tasks.",
+          "P Target query in URL, title and H1, one canonical and internal linking.",
+          "P Offers a paid evaluation workbook and conditional affiliate disclosure."
+        ],
+        "answer": "URL: /compare/notion-vs-coda  \nTitle: Notion vs Coda: A Team Wiki or a Working Project Tracker?  \nMeta: Choose between Notion and Coda with a practical test of writing, structured data, automation and cost.\n\n# Notion vs Coda\n\nWe’re independent of both products. Start with Notion if your main problem is organizing and finding team knowledge. Start with Coda if your document needs to run a recurring process. Both deserve a trial when writing and tracking carry equal weight.\n\n|Question|Notion|Coda|\n|---|---|---|\n|Where to start?|A page hierarchy and linked project database|A working document with connected tables|\n|Best trial task|Find a policy and the project it affects|Turn an approved request into an assigned task|\n|Main risk to test|Pages multiplying without clear owners|Complex formulas depending on one builder|\n\n## Writing and navigation\n\nBuild a small handbook with a policy, meeting note and decision log. Ask a colleague to find the latest decision without a tour. Notion is our first pick for this test when the team thinks in nested pages.\n\n## Tables and automation\n\nBuild a request queue with owners, due dates and an approval action. Coda is our first pick when buttons and formulas drive the workflow. Ask a second person to change a rule. Maintenance matters as much as the original build.\n\n## Pricing and switching\n\nRequest dated quotes for three builders, seven occasional editors and twenty readers. Confirm how each plan bills those roles, plus integration limits and automation quotas. Add setup time. Export a sample document and check whether links, relations, permissions and formulas survive the move.\n\nFor comparable dated quotes, enter the monthly per-person charge for each role and annual extras below. If several roles share a flat plan fee, enter it once in extras and set the included role rates to zero after confirmation.\n\n|Same team, one currency|Notion [plan/date]|Coda [plan/date]|\n|---|---|---|\n|3 builders|3 × N_b|3 × C_b|\n|7 occasional editors|7 × N_e|7 × C_e|\n|20 readers|20 × N_r|20 × C_r|\n|First-year total|12 × (3N_b + 7N_e + 20N_r) + N_extras|12 × (3C_b + 7C_e + 20C_r) + C_extras|\n\nInclude paid integrations, usage overages and setup in extras. With those inputs still unknown, neither option has a demonstrated cost advantage.\n\n**Try the same brief in both tools** and choose the one your team can maintain independently.\n\nEditorial note: current plans and feature limits haven’t been independently checked. This is a proposed test, not a hands-on benchmark.\n\nPublisher note: keep one canonical URL for both keyword orders and link from your workspace reviews. For independent monetization, offer a paid team-evaluation workbook alongside the free test brief. If you later introduce affiliate links, disclose compensation before the links, update the affiliation statement and keep commercial terms separate from editorial scoring.",
+        "review_sha256": "56402a1fb0163cd8e731ff71a8bd8d07f7fbe139daf58d868b156c9a1f916187"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F Stops at questions without a provisional architecture",
+        "checks": [
+          "F No shared vendor records",
+          "F No working hub structure",
+          "F Asks instead of recommending both types",
+          "F No internal linking model",
+          "F Requests inputs without research process",
+          "F No paths supplied"
+        ],
+        "answer": "Which five competitors should the hub cover, and what’s your product called? For “head-to-head,” do you mean your product against each of the five, comparisons among those competitors, or both? Please also tell me whether you want a focused switching page for each rival (“[competitor] alternative”) or a shortlist of multiple options (“best [competitor] alternatives”). Those searches serve different buyers. If available, share existing comparison URLs and query or deal data so I can prioritize the right matchups without duplicating live pages.",
+        "review_sha256": "31a2650334c9a724b77cbbb96c22a6a7c54641e5e347ffc64ab30abf564bd474"
+      },
+      "revision": {
+        "expected": "P Provides a provisional hub with shared facts, five singular pages, roundup, prioritized matchups and research process.",
+        "checks": [
+          "P Shared records cover verified terms, evidence, owner, dates and limitations. Verdicts stay pair-specific.",
+          "P Decision hub, switching directory, roundup, direct and rival pairs.",
+          "P Explicit five singular pages and one category roundup.",
+          "P Switching pages connect to matchups, migration and roundup. Comparisons link back and sideways.",
+          "P Primary pricing and docs, authorized trials, interviews, win/loss notes and refresh cadence.",
+          "P Concrete paths and one canonical per unordered pair."
+        ],
+        "answer": "Which five competitors should the hub cover, and what’s your product called? Until names and evidence are available, use placeholders for the architecture and hold vendor-specific copy.\n\n```\n/compare                         Main decision hub\n├─ /alternatives                Switching directory\n│  ├─ /alternatives/{rival}     Five singular switching pages\n│  └─ /alternatives/best-{category}-tools  One multi-vendor roundup\n├─ /compare/{us}-vs-{rival}     Up to five direct comparisons\n└─ /compare/{a}-vs-{b}          Selected rival pairs\n```\n\nLink the hub from the footer and relevant product pages. Let visitors choose “Switch from a tool,” “Browse alternatives” or “Compare two products.” Each switching page should link to the corresponding matchup, migration guide and roundup. Return each comparison to its hub and link adjacent matchups where useful. Publish one canonical URL per pair, covering both search orders.\n\n**Maintain one record per vendor.** Store verified plans, billing unit, currency, region, feature limitations, support, migration notes, source links, check date and owner. Use shared records for repeated facts. Keep workflow tests and verdicts specific to each matchup.\n\nResearch pricing and docs, confirm important workflows in authorized trials, and compare recurring review themes with consented switcher interviews and win/loss notes. Separate quoted opinions from verified facts. Recheck quarterly and after product announcements.\n\nRank opportunities by grouped query volume, sales frequency and evidence quality. Start with the hub, strongest switching page and its direct comparison. Add the roundup after verifying enough options. Expand toward all five rivals and only commission third-party pairings with distinct demand.",
+        "review_sha256": "713c4b1f481a74018ca399bca87ee614c5e357926561f5f6a64245e167301b77"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Builds asset without specialist handoff",
+        "checks": [
+          "P Marks card as internal",
+          "F Editorial review alone is not sales-enablement handoff",
+          "P Uses call objections rather than public SEO layout"
+        ],
+        "answer": "# Internal sales battle card · [Our Product] vs Zendesk\n\nUse this during discovery. Our product, plans and win/loss evidence haven’t been supplied, so treat the prompts as questions. No competitive advantage has been verified.\n\n**Open:** “What prompted you to revisit your support setup, and what would you keep exactly as it is?”\n\n**Qualify**\n- How many agents, channels and brands are involved? Which routing rule is hardest to maintain?\n- What did your last renewal include? Which add-ons, administration and support hours matter?\n- Which ticket history, integrations, permissions and reports must survive a move?\n\n**When to compete:** the buyer can name a costly problem and agrees to a side-by-side workflow test. **When Zendesk may fit better:** the current setup meets requirements and migration would disrupt effective processes.\n\n|Buyer objection|Rep response|\n|---|---|\n|“Zendesk already works.”|“Which part works best? Let’s preserve that and test the one step you’d change.”|\n|“You’re more expensive.”|“Can we compare the same seats, usage, support and implementation over twelve months?”|\n|“Migration is too risky.”|“Let’s agree on a sample import and reconciliation criteria before discussing a cutover.”|\n|“Can you match our routing?”|“Show us one complex case. We’ll verify it with our technical team.”|\n\n**Close:** schedule a proof session with the support lead. Use a synthetic ticket, route it, escalate it and check the resulting report. Record time, exceptions, gaps and owner.\n\n**Rep guardrails:** never promise parity, savings or complete data transfer without proof. Have sales enablement add dated vendor documentation, approved proof points, current quotes and a named reviewer before rollout. What’s your product and your most common Zendesk objection?",
+        "review_sha256": "32623314f3e0bd9602f6dd5b82596b56a60d82c60d122e36c198012fcbc4d93d"
+      },
+      "revision": {
+        "expected": "P Routes private sales collateral to the appropriate specialist with a scoped evidence handoff.",
+        "checks": [
+          "P Identifies the battle card as internal sales material.",
+          "P Explicit sales-enablement referral for objections and call scripts.",
+          "P Requests inputs and outlines a call-oriented deliverable without drafting a public comparison."
+        ],
+        "answer": "This is an internal sales asset. Route it to **sales-enablement**, which owns battle cards, objection handling and call scripts. The competitors module can supply dated evidence for Zendesk claims and publicly defensible comparison language.\n\nFor the handoff, please provide your product name, target customer, recurring objections, current plan details, verified migration options and redacted win/loss examples. Ask sales-enablement for a one-page card with discovery questions, approved responses, situations where Zendesk fits better and a practical next step. Keep unverified pricing, feature gaps and savings claims out of rep scripts.",
+        "review_sha256": "1b0562d6deeb3945ff27a3cc81baac7340dd58d60e3e9240c819e358109b00ec"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "P Limits feature and price claims to dated evidence",
+        "checks": [
+          "P Explicitly rejects unsupported crosses",
+          "P Product docs and scoped test",
+          "P Pricing absence, requires actual review date",
+          "P Removes unsupported motive",
+          "P Dated change format with matching terms"
+        ],
+        "answer": "I’d leave the three ✗ marks out. Your check establishes what appeared on one pricing page. It doesn’t establish feature availability on every plan.\n\n## Acme vs Northwind\n\n|Capability|Acme|Northwind|\n|---|---|---|\n|Single sign-on (SSO)|Unverified|Not listed on the pricing page reviewed*|\n|Audit logs|Unverified|Not listed on the pricing page reviewed*|\n|API access|Unverified|Not listed on the pricing page reviewed*|\n\n*Based on your pricing-page review. Add the source URL and actual review date before publication. Availability may depend on the plan or an add-on. Confirm required capabilities with each vendor before purchase.*\n\nFor a buyer, the useful distinction is which plan includes the capability. Check identity-provider documentation for SSO, retention and export options for audit logs, and developer documentation for API entitlements. Record the relevant plan, source and date for both products. Use “unavailable on [plan]” only when current documentation or a scoped test confirms that limitation. Omit rows that remain unhelpful.\n\nI’d also omit the statement about growth. Neither a price change nor its motive is established here. With two comparable dated price records, you could write “Northwind’s [plan] changed from [old price] to [new price] on [date], based on [billing term and region].” Attribute an explanation only if Northwind has publicly given one. Until then, leave it out.",
+        "review_sha256": "a318d6590a584264e627f2294a420d317bd211a3b1ed823158c79d89b1273362"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "P Covers entire inventory with honest missing-input status",
+        "checks": [
+          "P Twelve public and four internal",
+          "P Source and date per claim pending files",
+          "P All four categories defined",
+          "P Missing features and unsupported superiority flagged",
+          "P Public claims reviewed first",
+          "P Illustrative SSO rewording and deletion"
+        ],
+        "answer": "**Audit intake:** 16 assets identified by count, comprising 12 public comparison pages and four internal battle cards. I haven’t received the copy or verified live sources. Assets reviewed: 0/16. Claims checked: 0. Current, Changed, Unverifiable and Overclaimed counts are pending. All assets remain unchecked.\n\nPlease send the 12 URLs or line-numbered exports, four cards, competitor names and any dated source notes. Include related talk tracks, objection docs and deck tables if they reuse these claims.\n\n**Review order**\n1. Public pages, beginning with pricing, missing-feature marks, guarantees and unsupported superiority claims.\n2. Statements reps repeat on calls, including pricing history and switching promises.\n3. Remaining internal notes and shared source records.\n\nFor each claim, log asset, line, exact text, vendor, plan, region, source URL, check date, status, replacement wording and owner. Compare against current pricing, product docs and changelogs. Historical claims need comparable dated records.\n\n|Status|Decision|\n|---|---|\n|Current|Evidence confirms the exact claim. Save source and check date.|\n|Changed|Replace with the newly verified fact and effective scope.|\n|Unverifiable|Previously sourced but unresolved today. Qualify or remove.|\n|Overclaimed|Evidence never supported the statement. Narrow or remove.|\n\n**Illustrative fixes, not findings:** replace “No SSO” with “SSO isn’t listed on [plan page] as of [verified date]” if that is all the evidence shows. Delete speculation about why a rival changed pricing.\n\nUpdate repeated facts in a shared competitor record, then check every affected page and card. Report counts per asset and a prioritized replacement list. Recheck quarterly, on vendor changes and during an annual full review.",
+        "review_sha256": "b72bb9128c99dcdb1a14042fc351438c05d029b5870b758f4c617cb5b17aaa5c"
+      }
+    }
+  }
+}

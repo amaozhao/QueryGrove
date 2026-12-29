@@ -1,0 +1,68 @@
+[
+  {
+    "site": "cases.example", "country": "GB", "language": "en", "device": "desktop", "as_of": "2026-12-05",
+    "query": "how to plan a camera and gimbal case layout", "intent": "technical", "fit": "direct", "task": "layout",
+    "evidence": [
+      {"id": "K1", "kind": "idea"},
+      {"id": "Q1", "kind": "inquiry", "date": "2026-12-01", "verified": true,
+       "task": "layout", "reference": "RFQ-01", "text": "相机与云台拆开后，怎样分仓才方便拿取？"},
+      {"id": "M1", "kind": "material", "task": "layout", "reference": "布局草图 A/B 与试装记录表 v2",
+       "origin": "first_party", "verified": true, "rights": "approved",
+       "difference": "同一设备按取用顺序和按类别分仓的自制对照图，以及逐件取出时的核对清单"}
+    ],
+    "review": {
+      "eligibility": "confirmed", "inventory": "S1", "history": "reopened", "new_evidence": "Q1", "reopened_by": "editor",
+      "pages": [
+        {"url": "https://cases.example/guide/measurement/", "object": "family", "task": "related", "coverage": "partial", "proof": "P2 单件外廓测量", "checked": "2026-12-02"}
+      ],
+      "gap": "new", "format": "article", "target": "/guides/camera-gimbal-layout/",
+      "material": "M1", "question": "Q1", "independent": true,
+      "distinct_proof": "P2 只解决单件测量，产品页只收报价资料。共箱取放需要独立比较两种布局并完成确认单。",
+      "checks": {"drafts":"S1 草稿、简报无同题", "plans":"S1 任务与排期无同题", "rejections":"S1 已核对旧拒绝记录并确认重开", "cta":"P3 已核对设备清单询价入口", "checked":"2026-12-05"},
+      "cta": "direct", "next": "https://cases.example/request/"
+    }
+  },
+  {
+    "site": "tubes.example", "country": "GB", "language": "en", "device": "desktop", "as_of": "2026-12-05",
+    "query": "polyurethane vs nylon tubing", "intent": "comparison", "fit": "direct",
+    "evidence": [
+      {"id": "G1", "kind": "gsc", "date": "2026-12-05", "start": "2026-11-08", "complete": true, "impressions": 8, "position": 12.6},
+      {"id": "Q2", "kind": "inquiry", "date": "2026-12-02", "verified": true}
+    ],
+    "review": {
+      "eligibility": "confirmed", "inventory": "S2", "history": "clear",
+      "pages": [
+        {"url": "https://tubes.example/compare/", "object": "exact", "task": "same", "coverage": "partial", "proof": "P1 H2 Comparison table", "checked": "2026-12-01"}
+      ],
+      "observed": [
+        {"id": "G2", "kind": "pair", "date": "2026-12-03", "impressions": 5, "url": "https://tubes.example/compare/"}
+      ],
+      "gap": "sub", "target": "https://tubes.example/compare/", "material": "M3、M4 同工况双资料核对表",
+      "cta": "direct", "next": "https://tubes.example/quote/"
+    }
+  },
+  {
+    "site": "fiction.example", "country": "GB", "language": "en", "device": "desktop", "as_of": "2026-12-05",
+    "query": "completed xianxia novels for beginners", "intent": "selection", "fit": "family",
+    "review": {
+      "eligibility": "confirmed", "inventory": "S3", "history": "clear", "gap": "complete",
+      "pages": [{"url":"https://fiction.example/openings/", "object":"exact", "task":"same", "coverage":"complete", "proof":"P3 术语密度与新手试读表"}],
+      "target": "https://fiction.example/openings/"
+    }
+  },
+  {
+    "site": "notes.example", "country": "SG", "language": "zh-Hans", "device": "desktop", "as_of": "2026-12-05",
+    "query": "AI Agent 评估书单", "intent": "selection", "fit": "family", "task":"reading", "evidence": [
+      {"id":"K4","kind":"idea"},
+      {"id":"M4","kind":"material","task":"reading","reference":"选读记录 v1","verified":true,"rights":"approved","origin":"first_party","difference":"按评估任务编制的笔记与试读对照"}
+    ],
+    "review": {
+      "eligibility": "confirmed", "inventory": "S4", "history": "clear", "pages": [], "gap": "new",
+      "format": "article", "target": "/guides/agent-evaluation/", "independent": true,
+      "material": "M4", "cta":"direct", "next":"https://notes.example/sample/",
+      "distinct_proof": "S4 站主确认该语言和任务范围内暂无现有页面。",
+      "checks": {"drafts":"无草稿 S4", "plans":"无在途 S4", "rejections":"无拒绝 S4", "cta":"已核对笔记试读入口 S4", "checked":"2026-12-05"},
+      "missing": "核实读者对评估路线的具体问题"
+    }
+  }
+]

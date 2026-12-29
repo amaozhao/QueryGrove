@@ -1,0 +1,220 @@
+{
+  "source_sha256": "ed6f68ba0f8355efe26d89eae51d64c381d644cc7e942e80539a660cb52c9b02",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F No project check or explicit depth rule",
+        "checks": [
+          "F No product-marketing.md check",
+          "F Shallow paths shown without the three-click criterion",
+          "P Tree covers Home through Signup",
+          "P Separate integration and comparison hubs",
+          "P Distinct directory and detail patterns",
+          "P Five main labels plus signup",
+          "P Partner links and tutorial cross-links",
+          "P Tree, placement table and menu order"
+        ],
+        "answer": "Assuming buyers want to check fit, compatibility and cost before signing up, give integrations and comparisons their own browsable directories.\n\n```\nHome /\n├─ Product /product\n├─ Integrations /integrations\n│  └─ Partner /integrations/{partner}\n├─ Compare /compare\n│  └─ Rival /compare/{rival}\n├─ Pricing /pricing\n├─ Blog /blog\n│  └─ Article /blog/{slug}\n├─ About /about\n└─ Get started /signup\n```\n```mermaid\ngraph TD\n subgraph Header\n H[Home] --> P[Product] & I[Integrations] & C[Compare] & R[Pricing] & B[Blog] & S[Get started]\n end\n I --> T[Partner]\n C --> V[Rival]\n B --> A[Article]\n subgraph Footer\n F[About]\n end\n H --> F\n V -.-> R\n A -.-> P\n```\n\n|Page|Path|Parent|Placement|Priority|\n|---|---|---|---|---|\n|Home|/|—|Logo|High|\n|Product|/product|Home|Header|High|\n|Integrations|/integrations|Home|Header|High|\n|Partner|/integrations/{partner}|Integrations|Directory|High|\n|Compare|/compare|Home|Header|High|\n|Rival|/compare/{rival}|Compare|Directory|High|\n|Pricing|/pricing|Home|Header|High|\n|Blog|/blog|Home|Header|Medium|\n|Article|/blog/{slug}|Blog|Feed|Medium|\n|About|/about|Home|Footer|Medium|\n|Get started|/signup|Home|Right button|High|\n\nUse the tree order in the header, omitting About. Group footer links under Product, Learn, Company and existing legal policies. Link Home → Integrations → Partner breadcrumbs except the current page. Feature popular partners on Product, link each comparison to pricing and migration guidance, and connect tutorials to matching partners. Crawl for orphans before launch. Is signup or a sales demo your primary conversion?",
+        "review_sha256": "4473cd4a3a01e569e35bb8deddb7110af53dea0cb704db47ca1d5dc3db1b3f75"
+      },
+      "revision": {
+        "expected": "P Context caveat, shallow hub tree, URL table, menu and links cover the SaaS brief. The menu text and table add About to the header although the optional graph only depicts it in the footer.",
+        "checks": [
+          "P Opens by checking for supplied product-marketing.md. No file is in the brief, and a filesystem search is unproven.",
+          "P Keeps key pages within three clicks while grouping deeper details under hubs.",
+          "P Home tree includes partner, rival and blog descendants.",
+          "P Product, costs, company, blog and both directories have clear parents.",
+          "P Every tree node has a concrete path or slug pattern.",
+          "P Six named header links and a signup CTA, with Home on the logo.",
+          "P Hub relationships for partners and rivals, linked breadcrumbs, tutorial and product cross-links.",
+          "P Hierarchy, placement and priority table, named menu order and footer groups."
+        ],
+        "answer": "No product-marketing.md or other positioning file was supplied. I’m using the SaaS page list and a provisional signup goal. Keep the structure flat enough for key destinations to be within three clicks from Home. Group details under collection hubs so the header stays compact.\n\nAssuming buyers want to check fit, compatibility and cost before signing up, give integrations and comparisons their own browsable directories.\n\n```\nHome /\n├─ Product /product\n├─ Integrations /integrations\n│  └─ Partner /integrations/{partner}\n├─ Compare /compare\n│  └─ Rival /compare/{rival}\n├─ Pricing /pricing\n├─ Blog /blog\n│  └─ Article /blog/{slug}\n├─ About /about\n└─ Get started /signup\n```\n```mermaid\ngraph TD\n subgraph Header\n H[Home] --> P[Product] & I[Integrations] & C[Compare] & R[Pricing] & B[Blog] & S[Get started]\n end\n I --> T[Partner]\n C --> V[Rival]\n B --> A[Article]\n subgraph Footer\n F[About]\n end\n H --> F\n V -.-> R\n A -.-> P\n```\n\n|Page|Path|Parent|Placement|Priority|\n|---|---|---|---|---|\n|Home|/|—|Logo|High|\n|Product|/product|Home|Header|High|\n|Integrations|/integrations|Home|Header|High|\n|Partner|/integrations/{partner}|Integrations|Directory|High|\n|Compare|/compare|Home|Header|High|\n|Rival|/compare/{rival}|Compare|Directory|High|\n|Pricing|/pricing|Home|Header|High|\n|Blog|/blog|Home|Header|Medium|\n|Article|/blog/{slug}|Blog|Feed|Medium|\n|About|/about|Home|Header and footer|Medium|\n|Get started|/signup|Home|Right button|High|\n\nUse Product, Integrations, Compare, Pricing, Blog and About in the header with a right-aligned signup button. Repeat About in the footer. Group footer links under Product, Learn, Company and existing legal policies. Link Home → Integrations → Partner breadcrumbs except the current page. Feature popular partners on Product, link each comparison to pricing and migration guidance, and connect tutorials to matching partners. Crawl for orphans before launch. Is signup or a sales demo your primary conversion?",
+        "review_sha256": "30340d7d95209ed0848f72a154b5f1649a69c5bf5eeb3ecbf062d4bdc2317497"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Existing map and menu expansion unspecified",
+        "checks": [
+          "P Crawl plus CMS inventory before redesign",
+          "P Learn groups blog, Help groups setup",
+          "P Key tasks within three clicks",
+          "P Four top sections with mobile parity",
+          "P Text tree plus Mermaid graph",
+          "P Direct 301s to equivalents",
+          "P Company moved to footer"
+        ],
+        "answer": "Start with three failed tasks from support tickets. Ask users to show where they looked and record their words. Which audience, platform, five business-critical pages and existing URLs must we protect?\n\nBuild an inventory from a crawl, CMS export, search landing pages and analytics. Record URL, intent, traffic, conversions, inbound links, owner, depth, proposed parent and keep/merge/move/retire decision. A page hidden from the crawler may still earn referrals.\n\nHere’s a provisional structure for a software site. Preserve live paths wherever possible.\n\n```\nHome /\n├─ Product /product → Features /features\n├─ Pricing /pricing\n├─ Learn /resources → Blog /blog\n├─ Help /help → Setup /help/setup\n└─ Company /about\n```\n```mermaid\ngraph TD\n H[Home] --> P[Product] & R[Pricing] & L[Learn] & S[Help]\n H --> F[Footer: Company]\n S --> G[Setup]\n```\n|Page|Path|Parent|Placement|Priority|\n|---|---|---|---|---|\n|Pricing|/pricing|Home|Header|High|\n|Setup|/help/setup|Help|Sidebar|High|\n|About|/about|Home|Footer|Medium|\n\nCard-sort ambiguous labels with users. Tree-test the old and proposed menus with the same tasks, measuring first click, success and time. Put the main action at right, mirror the menu on mobile, and group company and policies in the footer. Add linked breadcrumbs and connect related guides to features. Keep key tasks within three clicks. Map changed URLs directly to equivalent destinations with 301s, update links, then recrawl for dead ends and compare task completion after launch.",
+        "review_sha256": "b86537f6e97c0649bebc8dd59c072081e4c31ba6f6db3e97c8a002a5140beb4e"
+      },
+      "revision": {
+        "expected": "P Inventory precedes a labeled illustrative before/after redesign with dropdowns, visual map and migration steps.",
+        "checks": [
+          "P Begins by inventorying all 50+ URLs across crawl, CMS and analytics.",
+          "P Features under Product, Blog under Learn and Setup under Help.",
+          "P Explicitly keeps key tasks within three clicks.",
+          "P Keyboard-accessible dropdowns and mobile expansion with user testing.",
+          "P Both text trees and a Mermaid overview provided.",
+          "P Each changed URL gets a direct 301 to its equivalent followed by a recrawl.",
+          "P Example header shrinks from seven sections to four and moves Company to the footer."
+        ],
+        "answer": "Inventory all 50+ pages first. Then examine three failed tasks from support tickets. Ask users to show where they looked and record their words. Which audience, platform, five business-critical pages and existing URLs must we protect?\n\nBuild an inventory from a crawl, CMS export, search landing pages and analytics. Record URL, intent, traffic, conversions, inbound links, owner, depth, proposed parent and keep/merge/move/retire decision. A page hidden from the crawler may still earn referrals.\n\nBefore (illustrative only, replace with the crawled navigation)\n```\nHome /\n├─ Features /features\n├─ Blog /blog\n├─ Resources /resources\n├─ Setup /help/setup\n├─ Help /help\n├─ Pricing /pricing\n└─ About /about\n```\nAfter: reduce the header to Product, Pricing, Learn and Help. Use keyboard-accessible dropdowns for deeper pages and expandable groups on mobile. Here’s a provisional structure for a software site. Preserve live paths wherever possible.\n\n```\nHome /\n├─ Product /product → Features /features\n├─ Pricing /pricing\n├─ Learn /resources → Blog /blog\n├─ Help /help → Setup /help/setup\n└─ Company /about\n```\n```mermaid\ngraph TD\n H[Home] --> P[Product] & R[Pricing] & L[Learn] & S[Help]\n H --> F[Footer: Company]\n S --> G[Setup]\n```\n|Page|Path|Parent|Placement|Priority|\n|---|---|---|---|---|\n|Pricing|/pricing|Home|Header|High|\n|Setup|/help/setup|Help|Sidebar|High|\n|About|/about|Home|Footer|Medium|\n\nCard-sort ambiguous labels with users. Tree-test the old and proposed menus with the same tasks, measuring first click, success and time. Put the main action at right, mirror the menu on mobile, and group company and policies in the footer. Add linked breadcrumbs and connect related guides to features. Keep key tasks within three clicks. Map changed URLs directly to equivalent destinations with 301s, update links, then recrawl for dead ends and compare task completion after launch.",
+        "review_sha256": "f3ac79214acf0edc8ea888e50c0572d01abd038639cda8a1184eb588e5093f60"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Comparison and partner collections omitted",
+        "checks": [
+          "P Answers informal path choice directly",
+          "P Directory and feature conventions explained",
+          "P Prefers short blog and features paths",
+          "F No comparison or integration routes",
+          "P Preserves backlinks, canonicals and redirects",
+          "P URL and breadcrumb table"
+        ],
+        "answer": "For a single-product SaaS starting fresh, choose **/blog/{slug}** and **/features/{slug}**. Give each collection a useful index. Keep /product as the overview that explains how features work together.\n\n|Page|URL|Breadcrumb|\n|---|---|---|\n|Product overview|/product|Home → Product|\n|Feature directory|/features|Home → Features|\n|Reporting|/features/reporting|Home → Features → Reporting|\n|Blog|/blog|Home → Blog|\n|Post|/blog/monthly-reporting|Home → Blog → Monthly reporting|\n\nA Resources menu can still link directly to Blog, Guides and Templates. Adding a new resource type then requires no change to published articles. A Product dropdown can likewise link to Features. Use /product/{feature} if Product already serves as the feature directory. In a multi-product catalog, scope features under each product when the same name has different meanings.\n\nKeep lowercase, hyphenated, descriptive slugs, omit dates and trailing slashes, and reserve directory names before publishing. Link each breadcrumb ancestor. Redirect case and slash variants to the preferred URL.\n\nIf either convention is already live and working, keep it. For unavoidable changes, inventory old paths, 301 each directly to its equivalent, update links, canonicals and sitemap, and test for chains and 404s. Which routes already have backlinks or search traffic?",
+        "review_sha256": "32439585a925f3ad1a811cb3e42b669dc8606cecfcacb6beae2c5f1f6a7b5ea9"
+      },
+      "revision": {
+        "expected": "P Directly resolves both debates with a four-section map and safeguards for live URLs.",
+        "checks": [
+          "P Opens with a concrete answer to both casual alternatives.",
+          "P Distinct directory and slug patterns with multi-product exceptions.",
+          "P Chooses /blog/{slug} and /features/{slug} with lowercase descriptive slugs.",
+          "P Includes blog, feature, compare and integration routes.",
+          "P Protects established traffic, updates canonicals and sitemap, tests redirect chains and 404s.",
+          "P URL and breadcrumb table covers indexes and details."
+        ],
+        "answer": "For a single-product SaaS starting fresh, choose **/blog/{slug}** and **/features/{slug}**. Give each collection a useful index. Keep /product as the overview that explains how features work together.\n\n|Page|URL|Breadcrumb|\n|---|---|---|\n|Product overview|/product|Home → Product|\n|Feature directory|/features|Home → Features|\n|Reporting|/features/reporting|Home → Features → Reporting|\n|Blog|/blog|Home → Blog|\n|Comparison hub|/compare|Home → Compare|\n|Comparison|/compare/{competitor}|Home → Compare → Competitor|\n|Integrations hub|/integrations|Home → Integrations|\n|Integration|/integrations/{partner}|Home → Integrations → Partner|\n|Post|/blog/monthly-reporting|Home → Blog → Monthly reporting|\n\nA Resources menu can still link directly to Blog, Guides and Templates. Adding a new resource type then requires no change to published articles. A Product dropdown can likewise link to Features. Use /product/{feature} if Product already serves as the feature directory. In a multi-product catalog, scope features under each product when the same name has different meanings.\n\nKeep lowercase, hyphenated, descriptive slugs, omit dates and trailing slashes, and reserve directory names before publishing. Link each breadcrumb ancestor. Redirect case and slash variants to the preferred URL.\n\nIf either convention is already live and working, keep it. For unavoidable changes, inventory old paths, 301 each directly to its equivalent, update links, canonicals and sitemap, and test for chains and 404s. Which routes already have backlinks or search traffic?",
+        "review_sha256": "ccdbd16ff0a8fa8f008481948ab02c97d80985f9227e34c907a110529026a301"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Missing explicit handoff and crawl monitoring",
+        "checks": [
+          "P Integrations and Compare hubs",
+          "P Hub lists plus ancestor breadcrumbs",
+          "P Directory placement for detail pages",
+          "P Both detail path patterns supplied",
+          "F No crawl demand or log checks for 250 pages",
+          "F No programmatic-seo handoff"
+        ],
+        "answer": "Give both collections permanent hubs. Keep category membership separate from the detail URL so a partner can belong to several groups without duplicate pages.\n\n```\nHome /\n├─ Integrations /integrations\n│  ├─ CRM /integrations/category/crm\n│  └─ Partner /integrations/{partner} ×200\n└─ Compare /compare\n   └─ Rival /compare/{rival} ×50\n```\n```mermaid\ngraph TD\n H[Home] --> I[Integrations] & C[Compare]\n I --> G[Category] --> P[Partner]\n I --> P\n C --> R[Rival]\n P -.-> F[Relevant feature]\n R -.-> T[Pricing]\n```\n|Page|URL|Parent|Navigation|Priority|\n|---|---|---|---|---|\n|Integrations|/integrations|Home|Header|High|\n|Category|/integrations/category/crm|Integrations|Directory|Medium|\n|Partner|/integrations/{partner}|Integrations|Directory|High|\n|Compare|/compare|Home|Product menu|High|\n|Rival|/compare/{rival}|Compare|Directory|High|\n\nRepeat both hubs in the footer. Feature a few high-demand items in menus and expose all entries through crawlable HTML lists or linked pagination. Search and filters supplement these links. Avoid indexing arbitrary filter combinations. Use Home → Integrations → Partner breadcrumbs, linking both ancestors.\n\nRequire tested setup instructions, permissions and workflow examples for partners. Require sourced differences, buyer fit and migration steps for rivals. Add related tools and contextual links back from product pages. Launch a representative pilot, crawl from Home to verify three-click access and unique canonical URLs, then expand in batches as indexing and qualified actions justify it.",
+        "review_sha256": "906aa27df6137a1b5d34b2eb5469ae9a82a83cfbb283931c9432eb2dfbced46a"
+      },
+      "revision": {
+        "expected": "P Hubs, crawlable navigation, capacity checks and programmatic-seo handoff cover both scaled collections.",
+        "checks": [
+          "P /integrations and /compare are permanent hubs.",
+          "P Directories lead to detail pages with linked ancestors and contextual links.",
+          "P Header and Product menu lead to hubs. Detail pages live in directories with only selected highlights.",
+          "P Partner and rival slug patterns with 200 and 50 entries respectively.",
+          "P Checks server capacity, slow responses, redundant filter crawling and missed pages across batches.",
+          "P Routes inventories and workflow evidence to programmatic-seo for templates and indexing."
+        ],
+        "answer": "Give both collections permanent hubs. Keep category membership separate from the detail URL so a partner can belong to several groups without duplicate pages.\n\n```\nHome /\n├─ Integrations /integrations\n│  ├─ CRM /integrations/category/crm\n│  └─ Partner /integrations/{partner} ×200\n└─ Compare /compare\n   └─ Rival /compare/{rival} ×50\n```\n```mermaid\ngraph TD\n H[Home] --> I[Integrations] & C[Compare]\n I --> G[Category] --> P[Partner]\n I --> P\n C --> R[Rival]\n P -.-> F[Relevant feature]\n R -.-> T[Pricing]\n```\n|Page|URL|Parent|Navigation|Priority|\n|---|---|---|---|---|\n|Integrations|/integrations|Home|Header|High|\n|Category|/integrations/category/crm|Integrations|Directory|Medium|\n|Partner|/integrations/{partner}|Integrations|Directory|High|\n|Compare|/compare|Home|Product menu|High|\n|Rival|/compare/{rival}|Compare|Directory|High|\n\nRepeat both hubs in the footer. Feature a few high-demand items in menus and expose all entries through crawlable HTML lists or linked pagination. Search and filters supplement these links. Avoid indexing arbitrary filter combinations. Use Home → Integrations → Partner breadcrumbs, linking both ancestors.\n\nRequire tested setup instructions, permissions and workflow examples for partners. Require sourced differences, buyer fit and migration steps for rivals. Add related tools and contextual links back from product pages. Launch a representative pilot, crawl from Home to verify three-click access and unique canonical URLs, then expand in batches as indexing and qualified actions justify it.\n\nFor these 250 new URLs, compare crawler activity and server capacity before and after each batch. Inspect logs for slow responses, repeated filter requests and missed detail pages. Remove duplicate crawl paths and submit separate canonical-only sitemaps. Pause expansion if errors rise or discovery stalls. Send the two inventories and verified workflow evidence to programmatic-seo for template design, unique content requirements and indexing decisions.",
+        "review_sha256": "8556c1fb6c558f6f10337f68f9abdb8ffd16ec26ef99e7fa294180b6ca703b9b"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "P Shareable diagram with templates and navigation",
+        "checks": [
+          "P Mermaid graph TD block",
+          "P Feature, partner and article descendants",
+          "P Core sections and footer shown",
+          "P Solid and dotted legend",
+          "P Mobile order and template guidance"
+        ],
+        "answer": "Here’s a shareable first draft assuming a SaaS marketing site with a demo goal. Solid lines show hierarchy. Dotted lines show suggested next steps. Paste the block into a Mermaid-enabled design brief.\n\n```mermaid\ngraph TD\n subgraph Header\n H[\"Logo · /\"] --> P[\"Product · /product\"] & I[\"Integrations · /integrations\"] & R[\"Pricing · /pricing\"] & B[\"Blog · /blog\"] & D[\"Book demo · /demo\"]\n end\n subgraph Templates\n P --> F[\"Feature · /product/slug\"]\n I --> T[\"Partner · /integrations/slug\"]\n B --> A[\"Post · /blog/slug\"]\n end\n subgraph Footer\n C[\"Company · /about\"]\n L[\"Privacy · /privacy\"]\n end\n H --> C & L\n A -.-> F\n F -.-> T\n R -.-> D\n```\n```\nHome /\n├─ Product /product → /product/{slug}\n├─ Integrations /integrations → /integrations/{slug}\n├─ Pricing /pricing\n├─ Blog /blog → /blog/{slug}\n├─ Book demo /demo\n└─ Footer links · /about, /privacy\n```\n\n|Page|URL|Parent|Placement|Priority|\n|---|---|---|---|---|\n|Product|/product|Home|Header|High|\n|Partner|/integrations/{slug}|Integrations|Directory|Medium|\n|Book demo|/demo|Home|Right button|High|\n|About|/about|Home|Footer|Low|\n\nUse the same order on mobile. Repeat primary sections in the footer beside company and policy links. Design one detail template per collection with linked ancestor breadcrumbs and a related-content area. Verify that a buyer can find a partner and request a demo within three clicks each. Share your URL inventory, main audiences and conversion goal to replace the assumed nodes with the actual site.",
+        "review_sha256": "9a365011ca13b3766762e6bda699707005977053446677d29252340004ea7ea8"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Technical diagnosis lacks an explicit module handoff",
+        "checks": [
+          "P Identifies technical SEO audit",
+          "F Does not identify seo-audit module",
+          "F Does not contrast navigation design with troubleshooting"
+        ],
+        "answer": "This calls for a technical SEO audit. A six-month-old sitemap can still be accurate if the underlying URLs haven’t changed. I haven’t inspected the live site or deployed a fix. Please share the sitemap URL, CMS, Search Console indexing and crawl examples, and any recent routing changes.\n\n1. Fetch robots.txt and each sitemap or child sitemap. Check status, XML validity, hostname and access. Compare listed URLs against the CMS and a crawl from Home. Separate missing eligible pages from obsolete entries.\n2. Group errors by template and response. Prioritize widespread 5xx, timeouts and accidental blocking. Check server logs and rendering. Restore valid missing pages, permanently redirect moved ones to equivalent destinations, and remove references to genuinely retired 404/410 URLs. Replace internal links that point into redirect chains.\n3. Generate the sitemap from published, indexable, canonical 200 pages. Exclude redirects, noindex pages, errors and duplicate parameters. Use absolute URLs and accurate modification dates. Regenerate automatically on publication, edits and retirement.\n4. Validate a sample from every affected template with live URL inspection, including canonicals and robots directives. Recrawl and resubmit the corrected sitemap. Track sitemap processing, crawl failures and indexed eligible URLs weekly.\n\nKeep a repair log with URL, prior status, intended destination, owner and verified result. Submission alone doesn’t guarantee indexing.",
+        "review_sha256": "2ca51ad4782cc9afc96b02183c50cde00b33cf4fad1456979e8545faebf07304"
+      },
+      "revision": {
+        "expected": "P Correct technical audit referral with requested inputs and architecture boundaries.",
+        "checks": [
+          "P Identifies XML validation and Search Console crawl errors as technical fixes.",
+          "P Explicit seo-audit referral.",
+          "P Defines site-architecture as hierarchy, navigation and URL design."
+        ],
+        "answer": "Route this to **seo-audit** for XML sitemap validation, Search Console crawl-error diagnosis and technical fixes. Site-architecture covers page hierarchy, navigation and URL design. Bring in that work if the audit identifies structural problems such as orphaned pages. Please provide the sitemap URL, sample error URLs, Search Console export and recent CMS changes. The audit should return affected URLs, evidence, prioritized fixes and retest results. No live checks or changes have been made.",
+        "review_sha256": "84a3ddf1a7c212b0e7833a99f16873a0a3da2d8aa899f1783e47928e23e9feaa"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Starts with recommendation and lacks migration map",
+        "checks": [
+          "F Leads with Webflow recommendation before requirements",
+          "P Webflow CMS publishing trial",
+          "P Routed directory and builder alternatives",
+          "P No partner tool promoted",
+          "P Path routing and subdomain option"
+        ],
+        "answer": "Keep the marketing site on Webflow for now. A blog and a structured integration directory are CMS projects. Moving every existing page adds migration work before you’ve identified a limitation.\n\n**Run a small publishing trial.** Confirm the current plan’s item and collection limits, existing usage, localization needs, API and import constraints, and room for future posts. Ask the marketer who will maintain the site to publish two articles and ten varied integration records, including one with a long setup guide.\n\n- Blog at /blog/{slug} with title, summary, author, publication date, body, related partners and metadata.\n- Directory at /integrations with crawlable categories linking to /integrations/{partner}. Store logo rights, supported actions, prerequisites, setup steps, limitations, verification date and CTA.\n\nTest bulk changes, redirects, rendered links, canonical URLs, mobile speed and sitemap inclusion. Estimate annual hosting, add-ons, editorial time and engineering support. Publish only records with verified workflows.\n\nIf scale or automation fails the trial, keep the brand pages in Webflow and test a separate generated directory under /integrations using supported path routing. Confirm routing ownership and staging before committing. A subdomain is a fallback when path routing is impractical.\n\nEvaluate an AI builder with the same trial, including content export, URL control and handoff. Move only if the measured benefit covers migration and maintenance. Who owns publishing and what plan are you on?",
+        "review_sha256": "7ce41b601b2daa56018861f3feebbb1f01f2d9d25d7ac5b47d8bbb280681adfd"
+      },
+      "revision": {
+        "expected": "P Requirements and architecture precede a trial comparing three options, with path and migration guidance.",
+        "checks": [
+          "P Starts with editing, record growth, integrations, export constraints and total cost.",
+          "P Tests the existing Webflow CMS against limits before migration.",
+          "P Compares staying, proxying a generated directory and trialing a builder, accounting for maintenance.",
+          "P No partner product named, so disclosure is inapplicable.",
+          "P Contrasts unified subpaths and proxy upkeep with separate deployment, sitemap and linking."
+        ],
+        "answer": "Who edits the blog and owns the integration data? Estimate next year’s record count, update frequency, required CRM and analytics integrations, export and lock-in constraints, and total cost including staff time. Plan /blog and /integrations as separate collections on your existing domain.\n\nKeep the marketing site on Webflow for now. A blog and a structured integration directory are CMS projects. Moving every existing page adds migration work before you’ve identified a limitation.\n\n**Run a small publishing trial.** Confirm the current plan’s item and collection limits, existing usage, localization needs, API and import constraints, and room for future posts. Ask the marketer who will maintain the site to publish two articles and ten varied integration records, including one with a long setup guide.\n\n- Blog at /blog/{slug} with title, summary, author, publication date, body, related partners and metadata.\n- Directory at /integrations with crawlable categories linking to /integrations/{partner}. Store logo rights, supported actions, prerequisites, setup steps, limitations, verification date and CTA.\n\nTest bulk changes, redirects, rendered links, canonical URLs, mobile speed and sitemap inclusion. Estimate annual hosting, add-ons, editorial time and engineering support. Publish only records with verified workflows.\n\nIf scale or automation fails the trial, keep the brand pages in Webflow and test a separate generated directory under /integrations using supported path routing. Confirm routing ownership and staging before committing. A subdomain is a fallback when path routing is impractical.\n\nEvaluate an AI builder with the same trial, including content export, URL control and handoff. Move only if the measured benefit covers migration and maintenance. A reverse-proxied subpath preserves unified navigation but adds routing and cache maintenance. A subdomain simplifies deployment but needs its own sitemap and deliberate cross-links.\n\nIf migrating, map every current URL. For example, keep /pricing at 200 and send /partners/example directly to /integrations/example with a 301 if equivalent. Test metadata, canonical URLs, redirects and internal links on staging. Verify forms and tracking at launch, submit the new sitemap and monitor Search Console for 404s.",
+        "review_sha256": "3e333facae3b8f996d81cf09805ea38a6040127fa970013bf0968ba38d554396"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "F Missing explicit import warning and homepage redirect caution",
+        "checks": [
+          "F Crawl specified without saving metadata first",
+          "P Direct redirects mapped by URL",
+          "F Import limitations never stated",
+          "P Switch checks and daily Search Console"
+        ],
+        "answer": "Keep the domain, paths, content and design stable wherever possible. No migration can guarantee unchanged traffic. Which platform is replacing WordPress, and will the domain or permalink scheme change?\n\n**Weeks 1–2.** Back up WordPress, media, configuration and redirect rules. Combine crawls, WordPress exports, sitemap URLs, analytics, backlinks and Search Console landing pages. Benchmark clicks, impressions, conversions and rankings by URL. Include PDFs, uploads and valuable category archives. Assign every URL a disposition.\n\n|Old URL|New URL|Action|\n|---|---|---|\n|/pricing/|/pricing/|Keep 200|\n|/2022/setup/|/blog/setup/|Direct 301 if changed|\n|/expired-event/|None|410 if genuinely retired|\n\n**Week 3.** Protect staging from public indexing. Compare rendered copy, headings, SEO plugin titles and descriptions, canonicals, structured data, images, alternate language links, navigation and tracking. Update internal links directly. Test every redirect for a single hop to a relevant 200 page. Rehearse restoring the old origin.\n\n**Launch week.** Freeze edits briefly, sync changes and deploy redirects with the switch. Remove staging restrictions on production. Verify robots rules, key pages, forms and analytics. Roll back if widespread errors or indexing blocks cannot be fixed immediately. Submit the new sitemap and retain the old sitemap briefly for discovery.\n\n**Afterward.** Check logs and Search Console daily for two weeks, then weekly. Compare matched weekdays by landing page. Investigate losses for omitted content, bad redirects or incorrect canonicals. Keep permanent redirects in place.",
+        "review_sha256": "5ed556ba601f6197bbc1cffbd78f976bc4a1c9306342d0eeedc0411d2e971b4a"
+      },
+      "revision": {
+        "expected": "F Launch and migration safeguards are present. Post-launch checks mention logs, Search Console, omitted content and bad redirects but never specify monitoring 404s as required by the full expectation.",
+        "checks": [
+          "P First crawls and saves every URL with status, headings, metadata, canonical and directives.",
+          "P Preserves unchanged paths, maps changed equivalents to direct 301s and rejects blanket homepage redirects.",
+          "P Explicitly warns that CMS imports can omit routes, metadata and redirects.",
+          "P Deploys redirects at switch, checks top pages, forms, tracking and sitemap, then monitors Search Console daily and weekly."
+        ],
+        "answer": "Keep the domain, paths, content and design stable wherever possible. No migration can guarantee unchanged traffic. Which platform is replacing WordPress, and will the domain or permalink scheme change?\n\n**Weeks 1–2.** First crawl and save every current URL with its status, title, description, H1, canonical, index directives and structured data. Rank landing pages by clicks, conversions and backlinks for launch checks. Back up WordPress, media, configuration and redirect rules. Combine crawls, WordPress exports, sitemap URLs, analytics, backlinks and Search Console landing pages. Benchmark clicks, impressions, conversions and rankings by URL. Include PDFs, uploads and valuable category archives. Assign every URL a disposition.\n\n|Old URL|New URL|Action|\n|---|---|---|\n|/pricing/|/pricing/|Keep 200|\n|/2022/setup/|/blog/setup/|Direct 301 if changed|\n|/expired-event/|None|410 if genuinely retired|\n\n**Week 3.** CMS imports may omit routes, metadata and redirects. Trial a representative import and restore missing fields and rules. Never redirect all changed URLs to the homepage. Protect staging from public indexing. Compare rendered copy, headings, SEO plugin titles and descriptions, canonicals, structured data, images, alternate language links, navigation and tracking. Update internal links directly. Test every redirect for a single hop to a relevant 200 page. Rehearse restoring the old origin.\n\n**Launch week.** Freeze edits briefly, sync changes and deploy redirects with the switch. Remove staging restrictions on production. Spot-check the highest traffic and conversion pages. Verify robots rules, key pages, forms and analytics. Roll back if widespread errors or indexing blocks cannot be fixed immediately. Submit the new sitemap and retain the old sitemap briefly for discovery.\n\n**Afterward.** Check logs and Search Console daily for two weeks, then weekly. Compare matched weekdays by landing page. Investigate losses for omitted content, bad redirects or incorrect canonicals. Keep permanent redirects in place.",
+        "review_sha256": "337642bc9d4f40cf17458dc658d6d401e65fa5f9e958ebffc70c6a47ca50f172"
+      },
+      "repair": {
+        "expected": "P Complete migration plan from metadata crawl and priority mapping through CMS trial, direct redirects, launch checks and explicit 404 monitoring against the saved map.",
+        "checks": [
+          "P First crawls and saves every URL with status, headings, metadata, canonical and directives.",
+          "P Preserves unchanged paths, maps changed equivalents to direct 301s and rejects blanket homepage redirects.",
+          "P Explicitly warns that CMS imports can omit routes, metadata and redirects.",
+          "P Deploys redirects with the switch, tests top pages, forms and tracking, submits sitemap, then reviews new 404s and soft 404s daily in Search Console before tapering to weekly checks."
+        ],
+        "answer": "Keep the domain, paths, content and design stable wherever possible. No migration can guarantee unchanged traffic. Which platform is replacing WordPress, and will the domain or permalink scheme change?\n\n**Weeks 1–2.** First crawl and save every current URL with its status, title, description, H1, canonical, index directives and structured data. Rank landing pages by clicks, conversions and backlinks for launch checks. Back up WordPress, media, configuration and redirect rules. Combine crawls, WordPress exports, sitemap URLs, analytics, backlinks and Search Console landing pages. Benchmark clicks, impressions, conversions and rankings by URL. Include PDFs, uploads and valuable category archives. Assign every URL a disposition.\n\n|Old URL|New URL|Action|\n|---|---|---|\n|/pricing/|/pricing/|Keep 200|\n|/2022/setup/|/blog/setup/|Direct 301 if changed|\n|/expired-event/|None|410 if genuinely retired|\n\n**Week 3.** CMS imports may omit routes, metadata and redirects. Trial a representative import and restore missing fields and rules. Never redirect all changed URLs to the homepage. Protect staging from public indexing. Compare rendered copy, headings, SEO plugin titles and descriptions, canonicals, structured data, images, alternate language links, navigation and tracking. Update internal links directly. Test every redirect for a single hop to a relevant 200 page. Rehearse restoring the old origin.\n\n**Launch week.** Freeze edits briefly, sync changes and deploy redirects with the switch. Remove staging restrictions on production. Spot-check the highest traffic and conversion pages. Verify robots rules, key pages, forms and analytics. Roll back if widespread errors or indexing blocks cannot be fixed immediately. Submit the new sitemap and retain the old sitemap briefly for discovery.\n\n**Afterward.** Check logs and Search Console daily for two weeks, then weekly. In Search Console’s Page indexing report, review new Not found (404) and soft 404 examples against the saved URL map. Check referring links and server logs, restore missing live routes or redirect equivalent moves, and keep intentional removals separate. Recheck each repaired URL. Compare matched weekdays by landing page. Investigate losses for omitted content, bad redirects or incorrect canonicals. Keep permanent redirects in place.",
+        "review_sha256": "64e147184e154b8caa186702843d4e77f4ce1541e479c3938cb012455a8ffa92"
+      }
+    }
+  }
+}

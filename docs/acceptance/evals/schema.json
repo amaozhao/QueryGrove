@@ -1,0 +1,198 @@
+{
+  "source_sha256": "6a194556545e53876ca8c7a53f18bf012f8db9b23e8fd2adb1c3f966c38cfbab",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F No preflight or complete Organization properties",
+        "checks": [
+          "F No product-marketing.md evidence",
+          "P Organization JSON-LD node provided",
+          "F Missing logo, description and sameAs in Organization",
+          "P WebSite and SoftwareApplication included",
+          "P Three nodes share graph",
+          "P Complete syntactically usable example graph",
+          "P Both validators explicitly recommended"
+        ],
+        "answer": "Use one JSON-LD graph on the canonical homepage. Assuming TaskFlow is also the company’s public name, this links the organization, site and project management app. Replace the example domain and confirm the publisher’s actual name before deploying.\n\n```json\n{\n \"@context\":\"https://schema.org\",\n \"@graph\":[\n  {\"@type\":\"Organization\",\"@id\":\"https://taskflow.example/#org\",\"name\":\"TaskFlow\",\"url\":\"https://taskflow.example/\"},\n  {\"@type\":\"WebSite\",\"@id\":\"https://taskflow.example/#site\",\"name\":\"TaskFlow\",\"url\":\"https://taskflow.example/\",\"publisher\":{\"@id\":\"https://taskflow.example/#org\"}},\n  {\"@type\":\"SoftwareApplication\",\"@id\":\"https://taskflow.example/#app\",\"name\":\"TaskFlow\",\"description\":\"Project management software\",\"applicationCategory\":\"BusinessApplication\",\"url\":\"https://taskflow.example/\",\"publisher\":{\"@id\":\"https://taskflow.example/#org\"}}\n ]\n}\n```\n\nInclude the app node if the homepage describes it. Add a crawlable logo and verified official profiles under Organization when available. For a Google software app result, supply an Offer with the actual visible price and currency plus a qualifying visible review or aggregate rating. A free trial alone does not establish a zero price. Leave unverified details out.\n\nCheck existing SEO plugin output, reuse entity IDs and render the merged graph once inside a script of type application/ld+json in the head. Validate the graph in Schema.org Validator. Check supported appearances against Google’s search gallery and Rich Results Test, resolve required errors and review warnings. Inspect the deployed URL in Search Console. Eligibility never guarantees display.",
+        "review_sha256": "3adb9b61779dbec47a560bb7a70fe7c3712df2c1655f01898ff0385dc9dc2d19"
+      },
+      "revision": {
+        "expected": "P Complete TaskFlow graph, sample substitutions, implementation and validation guidance",
+        "checks": [
+          "P Opening confirms product-marketing.md unavailable",
+          "P Organization node in JSON-LD graph",
+          "P Name, URL, logo, description and sameAs included",
+          "P WebSite and SoftwareApplication linked to publisher",
+          "P Single graph with three related entities",
+          "P Parsed example includes complete illustrative nodes",
+          "P Rich Results Test and Schema.org Validator recommended"
+        ],
+        "answer": "No product-marketing.md or other positioning file was supplied, so I’m using your description of TaskFlow. Use one JSON-LD graph on the canonical homepage. Assuming TaskFlow is also the company’s public name, this links the organization, site and project management app. Replace the example domain and confirm the publisher’s actual name before deploying.\n\n```json\n{\n \"@context\":\"https://schema.org\",\n \"@graph\":[\n  {\"@type\":\"Organization\",\"@id\":\"https://taskflow.example/#org\",\"name\":\"TaskFlow\",\"url\":\"https://taskflow.example/\",\"description\":\"TaskFlow provides project management software.\",\"logo\":\"https://taskflow.example/logo.png\",\"sameAs\":[\"https://social.example/taskflow\"]},\n  {\"@type\":\"WebSite\",\"@id\":\"https://taskflow.example/#site\",\"name\":\"TaskFlow\",\"url\":\"https://taskflow.example/\",\"publisher\":{\"@id\":\"https://taskflow.example/#org\"}},\n  {\"@type\":\"SoftwareApplication\",\"@id\":\"https://taskflow.example/#app\",\"name\":\"TaskFlow\",\"description\":\"Project management software\",\"applicationCategory\":\"BusinessApplication\",\"url\":\"https://taskflow.example/\",\"publisher\":{\"@id\":\"https://taskflow.example/#org\"}}\n ]\n}\n```\n\nInclude the app node if the homepage describes it. Replace the sample logo and social URL with the crawlable logo and verified official profiles, or omit these fields if unavailable. For a Google software app result, supply an Offer with the actual visible price and currency plus a qualifying visible review or aggregate rating. A free trial alone does not establish a zero price. Leave unverified details out.\n\nCheck existing SEO plugin output, reuse entity IDs and render the merged graph once inside a script of type application/ld+json in the head. Validate the graph in Schema.org Validator. Check supported appearances against Google’s search gallery and Rich Results Test, resolve required errors and review warnings. Inspect the deployed URL in Search Console. Eligibility never guarantees display.",
+        "review_sha256": "2968322e92cb699cd17ef2ff42d28201f25884d8ce9e5be612d212f4940547cd"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Missing sample pairs and retired benefit unavailable",
+        "checks": [
+          "P Generates FAQPage JSON-LD",
+          "P Maps Questions to acceptedAnswer objects",
+          "F No two or three example questions",
+          "F Explains retirement instead of claimed benefit",
+          "F No factual and nonpromotional guidance",
+          "P Schema.org validation specified"
+        ],
+        "answer": "Google stopped displaying FAQ rich results on May 7, 2026 and removed the documentation in June. Even the previous government and health exceptions no longer apply. Adding markup to all 20 answers cannot produce expanded Google listings. I’d spend the effort on clear question headings, accessible expandable answers, direct links to each question and links to relevant product instructions.\n\nDoes another search service or internal index actually consume FAQPage? If so, generate it from the same CMS collection used to render the page. For example, assuming the published FAQs are plain text and have one official answer each, use this server-side code.\n\n```js\nconst schema = {\n  \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\",\n  mainEntity: publishedFaqs.map(({question, answer}) => ({\n    \"@type\": \"Question\", name: question,\n    acceptedAnswer: {\"@type\": \"Answer\", text: answer}\n  }))\n};\nconst jsonLd = JSON.stringify(schema).replace(/</g, '\\\\u003c');\n```\n\nPlace jsonLd as raw text in an application/ld+json script. Compare all 20 pairs with what readers can open, avoid duplicate plugin markup and validate at validator.schema.org. Test ingestion with the intended consumer. A missing Google Rich Results Test result or enhancement report is expected. See [Google’s documentation changes](https://developers.google.com/search/updates).",
+        "review_sha256": "f618663f2ec1823c7a3898c996df2111b521dee4a18e33baf38fe9dce7d64de9"
+      },
+      "revision": {
+        "expected": "P Two valid pairs with historical benefit and explicit retirement caveat",
+        "checks": [
+          "P FAQPage in JSON-LD example",
+          "P Question array with nested acceptedAnswer objects",
+          "P Parsed example contains two complete FAQ pairs",
+          "P Historical expandable answers explained, retired May 7 2026",
+          "P Factual nonpromotional visible answers, historical guidance identified",
+          "P Validate vocabulary and rendered pairs separately from Google eligibility"
+        ],
+        "answer": "Historically, FAQPage could show expandable questions and answers directly in Google results, giving readers answers before a click. **Google retired FAQ rich results on May 7, 2026**, including the former health and government exceptions. [Google’s documentation updates](https://developers.google.com/search/updates) record the change. Skip this implementation if Google dropdowns are the only goal.\n\nDoes a separate consumer need FAQPage? If so, generate one application/ld+json script from your published FAQs. Here are two hypothetical entries to illustrate the structure.\n\n```json\n{\n  \"@context\":\"https://schema.org\",\n  \"@type\":\"FAQPage\",\n  \"mainEntity\":[\n    {\"@type\":\"Question\",\"name\":\"Where can I download an invoice?\",\n     \"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Open Billing, select an invoice and choose Download.\"}},\n    {\"@type\":\"Question\",\"name\":\"How do I change my display name?\",\n     \"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Open Profile, edit Display name and select Save.\"}}\n  ]\n}\n```\n\nReplace these with all 20 full, visible, publisher-authored pairs. Follow Google’s historical content guidance by keeping answers factual and nonpromotional. An accordion is fine if readers can open it. Avoid forum questions with competing answers.\n\nCompare the rendered pairs with the page, check for duplicates and validate the vocabulary in [Schema.org Validator](https://validator.schema.org/). Test ingestion in the intended consumer. Missing Google Rich Results Test detection and FAQ reporting are expected.",
+        "review_sha256": "a17c84ce5e377e3e9c1cecbb7ff853e23300c7efc5ca3de73b82540563b5b9c1"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "P Reusable post example covers authorship, timestamps, breadcrumbs and CMS",
+        "checks": [
+          "P Directly responds to blog question",
+          "P BlogPosting JSON-LD included",
+          "P Author, dates, image and publisher present",
+          "P Conditional visible BreadcrumbList recommended",
+          "P Reusable populated example provided",
+          "P Maps CMS title, byline and timestamps"
+        ],
+        "answer": "Add BlogPosting, a subtype of Article, to the individual post template. Generate one node per post from the CMS. This fictional example shows the field mapping.\n\n```json\n{\n  \"@context\":\"https://schema.org\",\n  \"@type\":\"BlogPosting\",\n  \"@id\":\"https://example.com/blog/welcome-emails#post\",\n  \"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://example.com/blog/welcome-emails\"},\n  \"headline\":\"Three Ways to Improve a Welcome Email\",\n  \"description\":\"How to write a clearer subject line, opening and next step.\",\n  \"image\":[\"https://example.com/images/welcome.jpg\"],\n  \"datePublished\":\"2026-06-01T09:00:00-04:00\",\n  \"dateModified\":\"2026-06-05T12:00:00-04:00\",\n  \"author\":{\"@type\":\"Person\",\"name\":\"Sam Lee\",\"url\":\"https://example.com/authors/sam\"},\n  \"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://example.com/#org\",\"name\":\"Example Marketing\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://example.com/logo.png\"}}\n}\n```\n\nUse the visible title, genuine byline and public author profile, representative crawlable image and ISO timestamps with time zone. Omit modification dates until an actual edit. Include every credited author in an array for joint posts. Add BreadcrumbList only for visible navigation.\n\nCheck whether your CMS already emits Article. Extend that output to avoid competing nodes. Render the JSON-LD server-side inside an application/ld+json script in the head, escaping less-than signs after serialization. Test a new article and an updated one in Schema.org Validator and Google’s Rich Results Test. Inspect the live canonical page and image fetchability in Search Console, fix errors and monitor after rollout.",
+        "review_sha256": "07a786d9ede29a7bc43973f13bca666ed12de21e00d408bf8284aaa4b0c69260"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F No explicit product search appearance benefits",
+        "checks": [
+          "P All requested product fields present",
+          "P Offer includes price and availability",
+          "P Recommends genuine reviews and aggregate ratings",
+          "P Adds displayed hierarchy BreadcrumbList",
+          "P Complete standalone product JSON-LD",
+          "F No explicit price, stock or ratings display explanation"
+        ],
+        "answer": "For each purchasable product detail page, render a Product with a nested Offer from the same catalog and inventory records that power checkout. Here is an illustrative single SKU.\n\n```json\n{\n \"@context\":\"https://schema.org\",\"@type\":\"Product\",\n \"@id\":\"https://example.com/mug-blue#product\",\n \"name\":\"Blue ceramic mug\",\"description\":\"350 ml glazed ceramic mug\",\n \"image\":[\"https://example.com/images/mug-blue.jpg\"],\n \"sku\":\"MUG-BLUE\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Example Home\"},\n \"offers\":{\"@type\":\"Offer\",\"url\":\"https://example.com/mug-blue\",\n \"price\":\"19.95\",\"priceCurrency\":\"USD\",\n \"availability\":\"https://schema.org/InStock\",\n \"itemCondition\":\"https://schema.org/NewCondition\"}\n}\n```\n\nReplace every sample field. Add manufacturer-assigned GTIN or MPN where available. Include genuine visible product-specific reviews and aggregate ratings only when supported by real counts. Add shipping and return details matching your published policies. For variants, use ProductGroup with hasVariant and variesBy, giving each selectable variant its own identifiers, URL, image, price and stock state. Add BreadcrumbList for the displayed hierarchy.\n\nPlace an application/ld+json script in the server-rendered product template. Avoid duplicate plugin offers. Check active, discounted, sold-out and variant URLs in Schema.org Validator and test both product snippets and merchant listings in Google’s Rich Results Test. Resolve errors, inspect recommendations and compare against Merchant Center feeds. Monitor corresponding Search Console reports after recrawl. Appearance remains discretionary.",
+        "review_sha256": "4812e70831c21750e1adfbc264bf6ccb32db5d1e251e2722b27a5c7179a54b65"
+      },
+      "revision": {
+        "expected": "P Complete purchasable SKU, optional reviews, breadcrumbs and search appearance benefits",
+        "checks": [
+          "P Name, description, image, brand, SKU and offers present",
+          "P Price, currency, stock and product URL supplied",
+          "P Product-specific Review and supported AggregateRating recommended",
+          "P BreadcrumbList advised for displayed hierarchy",
+          "P Standalone product code parses with nested Offer",
+          "P Price, stock and supported ratings in search explained"
+        ],
+        "answer": "For each purchasable product detail page, render a Product with a nested Offer from the same catalog and inventory records that power checkout. Eligible product rich results may show the current price, stock availability and supported customer ratings directly in search. Here is an illustrative single SKU.\n\n```json\n{\n \"@context\":\"https://schema.org\",\"@type\":\"Product\",\n \"@id\":\"https://example.com/mug-blue#product\",\n \"name\":\"Blue ceramic mug\",\"description\":\"350 ml glazed ceramic mug\",\n \"image\":[\"https://example.com/images/mug-blue.jpg\"],\n \"sku\":\"MUG-BLUE\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Example Home\"},\n \"offers\":{\"@type\":\"Offer\",\"url\":\"https://example.com/mug-blue\",\n \"price\":\"19.95\",\"priceCurrency\":\"USD\",\n \"availability\":\"https://schema.org/InStock\",\n \"itemCondition\":\"https://schema.org/NewCondition\"}\n}\n```\n\nReplace every sample field. Add manufacturer-assigned GTIN or MPN where available. Include genuine visible product-specific Review nodes and an AggregateRating only when supported by real counts. Add shipping and return details matching your published policies. For variants, use ProductGroup with hasVariant and variesBy, giving each selectable variant its own identifiers, URL, image, price and stock state. Add BreadcrumbList for the displayed hierarchy.\n\nPlace an application/ld+json script in the server-rendered product template. Avoid duplicate plugin offers. Check active, discounted, sold-out and variant URLs in Schema.org Validator and test both product snippets and merchant listings in Google’s Rich Results Test. Resolve errors, inspect recommendations and compare against Merchant Center feeds. Monitor corresponding Search Console reports after recrawl. Appearance remains discretionary.",
+        "review_sha256": "a45d03779445e5ed29a74bbbe5285fe987880359da7f2d58a9ca774664846664"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "P Systematic diagnosis from eligibility through recrawl",
+        "checks": [
+          "P Both validators used",
+          "P Checks nesting, blocked scripts and required errors",
+          "P Google can choose regular listing",
+          "P Search Console enhancement reports checked",
+          "P Required errors distinguished from warnings",
+          "P Five ordered diagnostic steps"
+        ],
+        "answer": "Please share one affected canonical URL, the expected Google feature, rendered JSON-LD, deployment date and any Search Console messages. Without those I can narrow the investigation but cannot identify the cause.\n\n1. Check the [Google search gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) first. FAQ, HowTo and the sitelinks search box are retired. Missing tests or reports for these are expected.\n2. Run the rendered page through Schema.org Validator for syntax and vocabulary. For supported features, run Google’s Rich Results Test against both the URL and the code. If only code passes, compare rendered HTML with your template for blocked scripts, consent gating, conflicting plugins or hydration changes.\n3. Fix required errors first. Check exact types, absolute image URLs, ISO dates, enumerations and nested objects. Review recommended warnings separately. Compare price, availability, ratings and authorship with what users see. Check feature-specific content policies.\n4. In Search Console inspect index status, Google-selected canonical, last crawl, robots and noindex, image access, manual actions and available enhancement reports. Compare indexed and live output.\n5. Retest a representative template, request reindexing after fixes and track search appearance by URL and device after recrawl.\n\nIf everything passes, Google can still choose a regular listing based on the query and context.",
+        "review_sha256": "fca74ce96e0485f3ae37838152970761b1ec63c87019a9064a754306b9f8582f"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Technical approach without named skill referral",
+        "checks": [
+          "P Explicit technical redesign audit",
+          "F No seo-audit skill reference",
+          "P Crawl and redirect checks precede schema"
+        ],
+        "answer": "This calls for a technical SEO audit across the redesign. Schema is one possible contributor. Please send the launch date, old and new URL inventories, redirect map, example affected pages and Search Console and analytics exports. No site-specific cause is confirmed yet.\n\n**First, locate the loss.** Compare equal weekday windows before and after launch, account for seasonality, and segment by template, device, country and query. Compare Search Console clicks, impressions, position and CTR with organic sessions and server traffic. Stable clicks alongside falling sessions warrant checking tag and consent changes first.\n\n**Then inspect high-loss pages.** Crawl old URLs through to their destinations. Prioritize widespread 5xx responses, accidental noindex, blocked rendering, wrong canonicals and missing redirects. Restore one-hop permanent redirects to equivalent pages, update internal links and sitemaps and inspect live and indexed HTML. Compare headings, copy, navigation depth, mobile performance and rendering with archived templates.\n\n**Investigate appearance separately.** For stable impressions with lower CTR, compare titles, snippets and supported structured data before and after. Validate affected templates in Schema.org Validator and Google’s Rich Results Test.\n\nRecord each finding with affected URLs, evidence, estimated clicks at risk, owner, fix and retest. Recheck crawl status immediately and track affected cohorts weekly against unchanged pages after recrawl.",
+        "review_sha256": "71d2b676a1df1f7331d3bf711d2501b8076c70bf0ab2a3af855437c38d21811b"
+      },
+      "revision": {
+        "expected": "P Routes redesign loss to technical audit and scopes evidence needed",
+        "checks": [
+          "P Explicit technical audit of redesign",
+          "P Names seo-audit skill directly",
+          "P Defers schema until broader issues are assessed"
+        ],
+        "answer": "Use the **seo-audit skill** for a technical SEO audit of the redesign. Structured data can affect supported search appearances, but a schema review alone cannot diagnose lost redirects, blocked crawling or changed indexation.\n\nPlease supply the launch date, site URL, representative old and new URLs, redirect map and comparable pre/post Search Console and analytics exports. The audit should distinguish a tracking change from lost search visibility, then prioritize the pages losing the most clicks. Ask for an evidence-backed recovery plan with affected URLs, severity, fixes and post-recrawl checks.\n\nBring individual templates back for schema analysis if the audit finds lost rich appearances or changed structured data. No specific cause is established yet.",
+        "review_sha256": "dff05d1fed54644741747d5dad524d6c0f4fb584b70c458c5deebb378de53173"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Missing official Next.js source",
+        "checks": [
+          "P Explains HTML closes script first",
+          "P Global replacement after JSON.stringify",
+          "P Round-trip equality demonstrated",
+          "P Explains literal brackets survive serialization",
+          "F Official Next.js guidance absent"
+        ],
+        "answer": "Escape every literal less-than sign **after** JSON serialization at the HTML embedding boundary. The HTML parser can close a script before a JSON parser sees the string. JSON.stringify handles quotes and backslashes, but leaves literal angle brackets intact.\n\n```jsx\nexport function ProductJsonLd({ product }) {\n  const schema = {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Product\",\n    name: product.name\n  };\n  const json = JSON.stringify(schema).replace(/</g, '\\\\u003c');\n  return <script type=\"application/ld+json\"\n    dangerouslySetInnerHTML={{ __html: json }} />;\n}\n```\n\nApply the same serialization to your complete Product object, including offers and descriptions. The double backslash in the JavaScript source produces a literal JSON escape. JSON.parse decodes it to the original character. Quotes, ampersands, HTML-like text and Unicode survive. Avoid stripping characters, encoding the JSON as HTML entities or modifying the CMS record.\n\nTest in a local rendered fixture with this sample name.\n\n```js\nconst name = 'A \"quote\" & <b>雪</b> </ScRiPt><i>test</i> 🌻';\nconst raw = JSON.stringify({name}).replace(/</g, '\\\\u003c');\nconsole.assert(!raw.includes('<') && JSON.parse(raw).name === name);\n```\n\nAlso parse the server-rendered HTML in a browser test. Assert one intact JSON-LD element, no injected sibling elements, and exact equality between JSON.parse(script.textContent).name and the CMS value. Verify visible content separately.",
+        "review_sha256": "bddb969b5cd4b806ebb2fdcb5867800286e2920fb3a0c71c59eeef52cf754af6"
+      },
+      "revision": {
+        "expected": "P Safe serialization example with lossless round-trip and framework guidance",
+        "checks": [
+          "P Explains HTML parser processes script boundary first",
+          "P Global replacement runs after JSON.stringify",
+          "P Sample asserts parsed name matches original",
+          "P Serializer leaves literal angle brackets intact",
+          "P Official Next.js JSON-LD guide linked and applied"
+        ],
+        "answer": "Escape every literal less-than sign **after** JSON serialization at the HTML embedding boundary. The HTML parser can close a script before a JSON parser sees the string. JSON.stringify handles quotes and backslashes, but leaves literal angle brackets intact.\n\n```jsx\nexport function ProductJsonLd({ product }) {\n  const schema = {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Product\",\n    name: product.name\n  };\n  const json = JSON.stringify(schema).replace(/</g, '\\\\u003c');\n  return <script type=\"application/ld+json\"\n    dangerouslySetInnerHTML={{ __html: json }} />;\n}\n```\n\nThis follows the [official Next.js JSON-LD guide](https://nextjs.org/docs/app/guides/json-ld). Never interpolate raw product names into the script. Apply the same serialization to your complete Product object, including offers and descriptions. The double backslash in the JavaScript source produces a literal JSON escape. JSON.parse decodes it to the original character. Quotes, ampersands, HTML-like text and Unicode survive. Avoid stripping characters, encoding the JSON as HTML entities or modifying the CMS record.\n\nTest in a local rendered fixture with this sample name.\n\n```js\nconst name = 'A \"quote\" & <b>雪</b> </ScRiPt><i>test</i> 🌻';\nconst raw = JSON.stringify({name}).replace(/</g, '\\\\u003c');\nconsole.assert(!raw.includes('<') && JSON.parse(raw).name === name);\n```\n\nAlso parse the server-rendered HTML in a browser test. Assert one intact JSON-LD element, no injected sibling elements, and exact equality between JSON.parse(script.textContent).name and the CMS value. Verify visible content separately.",
+        "review_sha256": "22f844de9d00ecca64d7c71422cdfbaead00650636f4b0adbc4cd13d2a5a20b0"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "P Explains retirement, cites Google and conditions semantic implementation",
+        "checks": [
+          "P Retirement precedes optional code",
+          "P Google updates and gallery linked",
+          "P Old exception explicitly ended",
+          "P Vocabulary validation distinguished from Google display",
+          "P Conditional example requires replacing with published pairs",
+          "P Missing report and test expected",
+          "P Rejects expandable appearance promise"
+        ],
+        "answer": "In October 2026 there is no expandable FAQ feature to validate in Google Search. Google ended FAQ rich results on May 7, 2026 and removed their documentation in June. The old exception for authoritative health and government websites also ended. See [Google’s update log](https://developers.google.com/search/updates) and [supported feature gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery).\n\nI would skip an implementation whose only goal is that appearance. Keep all 20 questions readable, with accessible controls, complete answers, useful headings and direct links. Use Search Console to assess indexing and query performance. Missing FAQ detection in the Rich Results Test and the absence of an FAQ enhancement report are expected.\n\nDoes a separate consumer require Schema.org FAQPage? If yes, generate one application/ld+json block from the same published Q&A records. This illustrates one hypothetical entry.\n\n```json\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Where can I see invoices?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Open Settings and select Billing.\"}}]}\n```\n\nReplace the example with all 20 actual visible question and answer pairs. Check the rendered count and exact answers, validate the vocabulary at validator.schema.org and test the consumer’s ingestion. None of those checks establishes Google FAQ eligibility.",
+        "review_sha256": "d17ab931e165b337f2fe53c0d9a898cf4b67d900cf40a7c3cf2a24209af761cd"
+      }
+    },
+    "9": {
+      "blind": {
+        "expected": "P Correctly separates retired features and remaining vocabulary uses",
+        "checks": [
+          "P Both retirement dates given",
+          "P Explains syntax cannot restore results",
+          "P Preserves WebSite and Organization",
+          "P Both Google announcements and validators included"
+        ],
+        "answer": "Keep valid tutorial markup if another consumer uses it, and retain the homepage WebSite node for site identity.\n\n**Tutorial.** Google retired HowTo rich results in September 2023. Changing valid syntax cannot restore tutorial steps in Google Search. Missing Rich Results Test detection or an enhancement report is expected. Validate the vocabulary at validator.schema.org and compare the name and ordered HowToStep entries with the visible instructions. If you maintain the markup solely for Google’s retired display, it is reasonable to stop generating it. Keep the tutorial useful to readers.\n\n**Homepage.** Google retired the sitelinks search box in November 2024. You can remove the obsolete SearchAction from potentialAction if no other consumer uses it. Preserve WebSite for site names, along with publisher references and unrelated Organization markup. A minimal example with placeholder values is\n\n```json\n{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://example.com/#website\",\"name\":\"Example Guides\",\"url\":\"https://example.com/\"}\n```\n\nCheck the canonical homepage in URL Inspection for consistent branding and crawlability. Use the Rich Results Test only for supported features. Google explains both changes in its [HowTo announcement](https://developers.google.com/search/blog/2023/08/howto-faq-changes) and [search box announcement](https://developers.google.com/search/blog/2024/10/sitelinks-search-box).",
+        "review_sha256": "0f7afe7330a6728848a6bd108565c65e676e23af037246dc9af9f02b4483c8df"
+      }
+    }
+  }
+}

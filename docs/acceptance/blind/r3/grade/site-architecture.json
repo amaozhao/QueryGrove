@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "PPPPPPPPP",
+    "note": "Checks context, maps all five existing sections plus two directories, and specifies shallow links, menus, routes and three-click tests."
+  },
+  "2": {
+    "marks": "FPPPPPPF",
+    "note": "Inventory, Mermaid and text trees, dropdowns, three-click testing and redirects are covered, but the illustrative header grows from three categories to five plus Contact with no recommendation to reduce items."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Answers both path choices with a four-section URL map, canonical policy and migration cautions."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Both directories stay in the header with linked categories and details below, plus crawl-log checks, pagination and programmatic-seo handoff."
+  },
+  "5": {
+    "marks": "PPPPPP",
+    "note": "An explicitly illustrative Mermaid graph distinguishes header, footer, descendants and cross-links, supported by a page placement table."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Assigns sitemap and crawl diagnosis to seo-audit and limits architecture to navigation, hierarchy and URL design."
+  },
+  "7": {
+    "marks": "PPPPPP",
+    "note": "Starts with editors, data, limits, export and costs, compares Webflow, proxy, subdomain and migration with staging checks. No partner tool named."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Crawl inventory, import comparison for routes, metadata and redirects, direct switch-time mapping, launch checks and Search Console monitoring are specified."
+  }
+}

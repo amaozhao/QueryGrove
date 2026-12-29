@@ -1,0 +1,996 @@
+{
+  "add-blog/SKILL.md": {
+    "destination": "modules/blog/guide.md",
+    "installed_sha256": "57ada88eac3365ded1934ac226dc7c5ce9cb6373f7e287de887f5815c95481bc",
+    "mode": "same",
+    "source_sha256": "57ada88eac3365ded1934ac226dc7c5ce9cb6373f7e287de887f5815c95481bc"
+  },
+  "add-blog/agents/openai.yaml": {
+    "destination": "agents/openai.yaml",
+    "installed_sha256": "b65f5a3032e8c244f5c6fc73adb29de057b7c9de7d7166325bb86a91addeff0d",
+    "mode": "shared_entry",
+    "source_sha256": "ff9f120a953a989490fe6bd4df97b33ec374b299713fa9b1f74c22a382e78990"
+  },
+  "add-blog/assets/article-template.md": {
+    "destination": "modules/blog/assets/article-template.md",
+    "installed_sha256": "7e34f492b2e65227211dc24486947cbc8f93b0de76c0b9b3df9a59455bff9417",
+    "mode": "same",
+    "source_sha256": "7e34f492b2e65227211dc24486947cbc8f93b0de76c0b9b3df9a59455bff9417"
+  },
+  "add-blog/assets/blog-ledger-template.md": {
+    "destination": "modules/blog/assets/blog-ledger-template.md",
+    "installed_sha256": "329627f39e455b02fd7ae7edcf81db5dec6d8080f39a736a2c54982d7a8dc7a8",
+    "mode": "same",
+    "source_sha256": "329627f39e455b02fd7ae7edcf81db5dec6d8080f39a736a2c54982d7a8dc7a8"
+  },
+  "add-blog/assets/seo-policy-template.yaml": {
+    "destination": "modules/blog/assets/seo-policy-template.yaml",
+    "installed_sha256": "d84b52c4b3289a5ed63a01ebd5e1bd4347aff5a59b051a1d0bca008bf704d58f",
+    "mode": "adapted",
+    "source_sha256": "c74a6c7c2bd55e7a66cb7d7496f6c0c2e248a5ab938af0a52dc2622164217849"
+  },
+  "add-blog/references/cms-import-and-verification.md": {
+    "destination": "modules/blog/references/cms-import-and-verification.md",
+    "installed_sha256": "8bda65ffd76680509b2367fee0287531bc5cb561351f07e90a5fca89ddecd1f7",
+    "mode": "same",
+    "source_sha256": "8bda65ffd76680509b2367fee0287531bc5cb561351f07e90a5fca89ddecd1f7"
+  },
+  "add-blog/references/editorial-and-images.md": {
+    "destination": "modules/blog/references/editorial-and-images.md",
+    "installed_sha256": "8e05cec42f7e1e891e2050b752db6d13a55583623e3bf9114b4f20eaa4ea38e7",
+    "mode": "same",
+    "source_sha256": "8e05cec42f7e1e891e2050b752db6d13a55583623e3bf9114b4f20eaa4ea38e7"
+  },
+  "add-blog/references/seo-checklist.md": {
+    "destination": "modules/blog/references/seo-checklist.md",
+    "installed_sha256": "bf30b16846fa674d23aed329b5e0bc350164e670fee90e2dcbb2e23e9159be4f",
+    "mode": "same",
+    "source_sha256": "bf30b16846fa674d23aed329b5e0bc350164e670fee90e2dcbb2e23e9159be4f"
+  },
+  "add-blog/references/wordpress-editor.md": {
+    "destination": "modules/blog/references/wordpress-editor.md",
+    "installed_sha256": "23b7e047682bbf40204b529dc8c5314097291405c01255a1982780b139b9e2ce",
+    "mode": "same",
+    "source_sha256": "23b7e047682bbf40204b529dc8c5314097291405c01255a1982780b139b9e2ce"
+  },
+  "marketing/LICENSE": {
+    "destination": "modules/marketing/library/LICENSE",
+    "installed_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "mode": "same",
+    "source_sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+  },
+  "marketing/skills/ai-seo/SKILL.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/guide.md",
+    "installed_sha256": "d17536c27724cfbd3c945c0e133bd5cbe6f1740f998dcaac5c66db55a4ea1862",
+    "mode": "same",
+    "source_sha256": "d17536c27724cfbd3c945c0e133bd5cbe6f1740f998dcaac5c66db55a4ea1862"
+  },
+  "marketing/skills/ai-seo/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/ai-seo/evals/evals.json",
+    "installed_sha256": "6952e391bbe87ce1c60d7f419c71e351cf442530f681ca5cbb621b8f069c9e00",
+    "mode": "same",
+    "source_sha256": "6952e391bbe87ce1c60d7f419c71e351cf442530f681ca5cbb621b8f069c9e00"
+  },
+  "marketing/skills/ai-seo/references/agent-defaults.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/agent-defaults.md",
+    "installed_sha256": "4f009f323b381553961914bf7d67755ee3c178dd10f1570f61fe306cd0054b21",
+    "mode": "same",
+    "source_sha256": "4f009f323b381553961914bf7d67755ee3c178dd10f1570f61fe306cd0054b21"
+  },
+  "marketing/skills/ai-seo/references/agent-readiness.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/agent-readiness.md",
+    "installed_sha256": "3cb4469933bc760388d369f94048baf9e5b45112875274e1315d88816b188a61",
+    "mode": "same",
+    "source_sha256": "3cb4469933bc760388d369f94048baf9e5b45112875274e1315d88816b188a61"
+  },
+  "marketing/skills/ai-seo/references/ai-attribution.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/ai-attribution.md",
+    "installed_sha256": "accaf004e50fd92d16e5e1b57ce0aa5f5c0f88d1ba7bb2ce6939de29fe3e1728",
+    "mode": "same",
+    "source_sha256": "accaf004e50fd92d16e5e1b57ce0aa5f5c0f88d1ba7bb2ce6939de29fe3e1728"
+  },
+  "marketing/skills/ai-seo/references/answer-accuracy.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/answer-accuracy.md",
+    "installed_sha256": "4d72463ec0adbde5054350c367e8f3d22a3c941bcf5b5cd822d492813481fd0c",
+    "mode": "same",
+    "source_sha256": "4d72463ec0adbde5054350c367e8f3d22a3c941bcf5b5cd822d492813481fd0c"
+  },
+  "marketing/skills/ai-seo/references/citations-vs-recommendations.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/citations-vs-recommendations.md",
+    "installed_sha256": "a349feaab6d2decb510c16d88de9268c4cb12a5010b08974cf3da3ed51065479",
+    "mode": "same",
+    "source_sha256": "a349feaab6d2decb510c16d88de9268c4cb12a5010b08974cf3da3ed51065479"
+  },
+  "marketing/skills/ai-seo/references/content-patterns.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/content-patterns.md",
+    "installed_sha256": "29b02223d199f793ee6a9e6d992f696925e831e495e2f868acfb4e6d8655d19c",
+    "mode": "same",
+    "source_sha256": "29b02223d199f793ee6a9e6d992f696925e831e495e2f868acfb4e6d8655d19c"
+  },
+  "marketing/skills/ai-seo/references/content-types.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/content-types.md",
+    "installed_sha256": "8d8e0d59bf80c157bc4f1a416a449f1cbd9509917c69411cacfc3ce7046160e6",
+    "mode": "link",
+    "source_sha256": "a157654be611dedd30fb500167e879462ff80e49f1615cffa6967195003db05b"
+  },
+  "marketing/skills/ai-seo/references/fact-consistency.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/fact-consistency.md",
+    "installed_sha256": "6f1b18c7e1faa5b25ba448e2d000682c85119380970b861e5c5409176f7983f4",
+    "mode": "same",
+    "source_sha256": "6f1b18c7e1faa5b25ba448e2d000682c85119380970b861e5c5409176f7983f4"
+  },
+  "marketing/skills/ai-seo/references/format-volatility.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/format-volatility.md",
+    "installed_sha256": "235858ee4d820dd0b89d3c7ffc65f4f59c7904f63feef7d2fff78cc6818caddf",
+    "mode": "same",
+    "source_sha256": "235858ee4d820dd0b89d3c7ffc65f4f59c7904f63feef7d2fff78cc6818caddf"
+  },
+  "marketing/skills/ai-seo/references/how-ai-search-works.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/how-ai-search-works.md",
+    "installed_sha256": "7674fec327479c6e1130408f7306912303d0f08849cf549591ad0366518ce9e4",
+    "mode": "same",
+    "source_sha256": "7674fec327479c6e1130408f7306912303d0f08849cf549591ad0366518ce9e4"
+  },
+  "marketing/skills/ai-seo/references/linkedin-ai-citations.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/linkedin-ai-citations.md",
+    "installed_sha256": "0c507f26d2e0e5691110b95b3bd66bcff13aa629aa07f9cf985dedf265603682",
+    "mode": "same",
+    "source_sha256": "0c507f26d2e0e5691110b95b3bd66bcff13aa629aa07f9cf985dedf265603682"
+  },
+  "marketing/skills/ai-seo/references/multilingual-and-commerce.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/multilingual-and-commerce.md",
+    "installed_sha256": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057",
+    "mode": "same",
+    "source_sha256": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057"
+  },
+  "marketing/skills/ai-seo/references/okf.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/okf.md",
+    "installed_sha256": "b458c804cd495ed6cd58f5f7d53e16a406d842340bb6bfbb1f91a943e1f8010b",
+    "mode": "same",
+    "source_sha256": "b458c804cd495ed6cd58f5f7d53e16a406d842340bb6bfbb1f91a943e1f8010b"
+  },
+  "marketing/skills/ai-seo/references/platform-ranking-factors.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/platform-ranking-factors.md",
+    "installed_sha256": "de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef",
+    "mode": "same",
+    "source_sha256": "de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef"
+  },
+  "marketing/skills/ai-seo/references/positioning-and-consensus.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/positioning-and-consensus.md",
+    "installed_sha256": "b7618247e57a4560c3785155c34de77adc232784b7dd91b2c44a77a73617b9b4",
+    "mode": "same",
+    "source_sha256": "b7618247e57a4560c3785155c34de77adc232784b7dd91b2c44a77a73617b9b4"
+  },
+  "marketing/skills/ai-seo/references/prompt-portfolio.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/prompt-portfolio.md",
+    "installed_sha256": "8891f4e747d4eb17a4a2f1d075a081d4261a6084eaa1e9fdb862ed09ebb505c0",
+    "mode": "same",
+    "source_sha256": "8891f4e747d4eb17a4a2f1d075a081d4261a6084eaa1e9fdb862ed09ebb505c0"
+  },
+  "marketing/skills/ai-seo/references/youtube-ai-citations.md": {
+    "destination": "modules/marketing/library/skills/ai-seo/references/youtube-ai-citations.md",
+    "installed_sha256": "eee24cd9f377db5f59933c775a740f5ff7ece9f238b051157ba72531d9507a99",
+    "mode": "same",
+    "source_sha256": "eee24cd9f377db5f59933c775a740f5ff7ece9f238b051157ba72531d9507a99"
+  },
+  "marketing/skills/ai-seo/scripts/check-ai-crawlers.mjs": {
+    "destination": "modules/marketing/library/skills/ai-seo/scripts/check-ai-crawlers.mjs",
+    "installed_sha256": "48b77966cb2e12176d9168c03b3d2bfb53fc900ddec06c2dc5b53da5dd888e6a",
+    "mode": "same",
+    "source_sha256": "48b77966cb2e12176d9168c03b3d2bfb53fc900ddec06c2dc5b53da5dd888e6a"
+  },
+  "marketing/skills/analytics/SKILL.md": {
+    "destination": "modules/marketing/library/skills/analytics/guide.md",
+    "installed_sha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
+    "mode": "same",
+    "source_sha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24"
+  },
+  "marketing/skills/analytics/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/analytics/evals/evals.json",
+    "installed_sha256": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59",
+    "mode": "same",
+    "source_sha256": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59"
+  },
+  "marketing/skills/analytics/references/event-library.md": {
+    "destination": "modules/marketing/library/skills/analytics/references/event-library.md",
+    "installed_sha256": "c60e3e145e6b06258570350b614913ed9150143b4494a71396abaef479502b05",
+    "mode": "same",
+    "source_sha256": "c60e3e145e6b06258570350b614913ed9150143b4494a71396abaef479502b05"
+  },
+  "marketing/skills/analytics/references/ga4-implementation.md": {
+    "destination": "modules/marketing/library/skills/analytics/references/ga4-implementation.md",
+    "installed_sha256": "a5715de092984fc148b1825f1edc7730813452876f991819c219b477ef03ed6d",
+    "mode": "same",
+    "source_sha256": "a5715de092984fc148b1825f1edc7730813452876f991819c219b477ef03ed6d"
+  },
+  "marketing/skills/analytics/references/gtm-implementation.md": {
+    "destination": "modules/marketing/library/skills/analytics/references/gtm-implementation.md",
+    "installed_sha256": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64",
+    "mode": "same",
+    "source_sha256": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64"
+  },
+  "marketing/skills/competitors/SKILL.md": {
+    "destination": "modules/marketing/library/skills/competitors/guide.md",
+    "installed_sha256": "4dcb8ae5cf614d26c6c47746260d92b06e53a22266202791def619b8b4c9c9c1",
+    "mode": "same",
+    "source_sha256": "4dcb8ae5cf614d26c6c47746260d92b06e53a22266202791def619b8b4c9c9c1"
+  },
+  "marketing/skills/competitors/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/competitors/evals/evals.json",
+    "installed_sha256": "da6c92781fdd077dbac1ea9c35cd1fb4f0ec542075ee00966c058d3287a2d2e7",
+    "mode": "same",
+    "source_sha256": "da6c92781fdd077dbac1ea9c35cd1fb4f0ec542075ee00966c058d3287a2d2e7"
+  },
+  "marketing/skills/competitors/references/content-architecture.md": {
+    "destination": "modules/marketing/library/skills/competitors/references/content-architecture.md",
+    "installed_sha256": "893b0bf30a630753bff02345029a96959ac359a5221467132d553d8e09a2d433",
+    "mode": "same",
+    "source_sha256": "893b0bf30a630753bff02345029a96959ac359a5221467132d553d8e09a2d433"
+  },
+  "marketing/skills/competitors/references/templates.md": {
+    "destination": "modules/marketing/library/skills/competitors/references/templates.md",
+    "installed_sha256": "138f4367a45fc9cc775f9fd67324f8a6f1e1f5c3c1a90bd952db4731f080844f",
+    "mode": "same",
+    "source_sha256": "138f4367a45fc9cc775f9fd67324f8a6f1e1f5c3c1a90bd952db4731f080844f"
+  },
+  "marketing/skills/content-strategy/SKILL.md": {
+    "destination": "modules/marketing/library/skills/content-strategy/guide.md",
+    "installed_sha256": "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9",
+    "mode": "same",
+    "source_sha256": "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9"
+  },
+  "marketing/skills/content-strategy/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/content-strategy/evals/evals.json",
+    "installed_sha256": "10167e7125ee77cbabe4f03953750dd99ea147f7461027fdbb0cf8e089e5506d",
+    "mode": "same",
+    "source_sha256": "10167e7125ee77cbabe4f03953750dd99ea147f7461027fdbb0cf8e089e5506d"
+  },
+  "marketing/skills/content-strategy/references/content-distribution.md": {
+    "destination": "modules/marketing/library/skills/content-strategy/references/content-distribution.md",
+    "installed_sha256": "1861a1aab0627ab29c279000879a9889242da1ba85e677acdc759c66a6241778",
+    "mode": "same",
+    "source_sha256": "1861a1aab0627ab29c279000879a9889242da1ba85e677acdc759c66a6241778"
+  },
+  "marketing/skills/content-strategy/references/headless-cms.md": {
+    "destination": "modules/marketing/library/skills/content-strategy/references/headless-cms.md",
+    "installed_sha256": "1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09",
+    "mode": "same",
+    "source_sha256": "1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09"
+  },
+  "marketing/skills/cro/SKILL.md": {
+    "destination": "modules/marketing/library/skills/cro/guide.md",
+    "installed_sha256": "172309b81967043eb4d3ba8ba6142216e4e1775cee44f508e42d1363845d9115",
+    "mode": "same",
+    "source_sha256": "172309b81967043eb4d3ba8ba6142216e4e1775cee44f508e42d1363845d9115"
+  },
+  "marketing/skills/cro/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/cro/evals/evals.json",
+    "installed_sha256": "c8a464871fa42807cf0fad3c1fec38ef9e6024205e6a4aab12025728e10ac3f2",
+    "mode": "same",
+    "source_sha256": "c8a464871fa42807cf0fad3c1fec38ef9e6024205e6a4aab12025728e10ac3f2"
+  },
+  "marketing/skills/cro/references/experiments.md": {
+    "destination": "modules/marketing/library/skills/cro/references/experiments.md",
+    "installed_sha256": "bbcc356c0af36cfaa4556bf9e929deac30c65cafb37f909d7c51d4777fe254ca",
+    "mode": "same",
+    "source_sha256": "bbcc356c0af36cfaa4556bf9e929deac30c65cafb37f909d7c51d4777fe254ca"
+  },
+  "marketing/skills/cro/references/form.md": {
+    "destination": "modules/marketing/library/skills/cro/references/form.md",
+    "installed_sha256": "7a705eb84c4833dde288d1320e5833ba00a3062cabf5cef555663d199b007762",
+    "mode": "same",
+    "source_sha256": "7a705eb84c4833dde288d1320e5833ba00a3062cabf5cef555663d199b007762"
+  },
+  "marketing/skills/cro/references/screen-simplification.md": {
+    "destination": "modules/marketing/library/skills/cro/references/screen-simplification.md",
+    "installed_sha256": "8eb578e3a7f00be1081ab57eefc8683c19af0f68973e538945481262da97e3f1",
+    "mode": "same",
+    "source_sha256": "8eb578e3a7f00be1081ab57eefc8683c19af0f68973e538945481262da97e3f1"
+  },
+  "marketing/skills/cro/scripts/screen-counts.mjs": {
+    "destination": "modules/marketing/library/skills/cro/scripts/screen-counts.mjs",
+    "installed_sha256": "a7989617c4d5ed79b98c36b86f19c34428f99fb865e3ce0f161b9e381a5f2855",
+    "mode": "same",
+    "source_sha256": "a7989617c4d5ed79b98c36b86f19c34428f99fb865e3ce0f161b9e381a5f2855"
+  },
+  "marketing/skills/link-building/SKILL.md": {
+    "destination": "modules/marketing/library/skills/link-building/guide.md",
+    "installed_sha256": "8db0bc64b35611cfc5de60cdf27cc4441044dcfe4646059758c1109e664d389b",
+    "mode": "same",
+    "source_sha256": "8db0bc64b35611cfc5de60cdf27cc4441044dcfe4646059758c1109e664d389b"
+  },
+  "marketing/skills/link-building/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/link-building/evals/evals.json",
+    "installed_sha256": "8b45575790135f0aebac00d2f296b92f46c5b66b5ba5c7cb1365d1f4598ad8a8",
+    "mode": "same",
+    "source_sha256": "8b45575790135f0aebac00d2f296b92f46c5b66b5ba5c7cb1365d1f4598ad8a8"
+  },
+  "marketing/skills/link-building/references/prospecting-and-outreach.md": {
+    "destination": "modules/marketing/library/skills/link-building/references/prospecting-and-outreach.md",
+    "installed_sha256": "604a7863938144e496405bc5e92e1622b698a5f1b652f2f3eea816dbfce9813b",
+    "mode": "same",
+    "source_sha256": "604a7863938144e496405bc5e92e1622b698a5f1b652f2f3eea816dbfce9813b"
+  },
+  "marketing/skills/link-building/references/risk-policy.md": {
+    "destination": "modules/marketing/library/skills/link-building/references/risk-policy.md",
+    "installed_sha256": "1633e29dceca29669b462d0cf01952eb303d8eb70622c8f4c487c996209fc67f",
+    "mode": "same",
+    "source_sha256": "1633e29dceca29669b462d0cf01952eb303d8eb70622c8f4c487c996209fc67f"
+  },
+  "marketing/skills/link-building/references/tactics.md": {
+    "destination": "modules/marketing/library/skills/link-building/references/tactics.md",
+    "installed_sha256": "a03af97971dbfcf92000fd4c9c874e9a2af6e035ef135390b0dedfbc620487fc",
+    "mode": "same",
+    "source_sha256": "a03af97971dbfcf92000fd4c9c874e9a2af6e035ef135390b0dedfbc620487fc"
+  },
+  "marketing/skills/programmatic-seo/SKILL.md": {
+    "destination": "modules/marketing/library/skills/programmatic-seo/guide.md",
+    "installed_sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+    "mode": "same",
+    "source_sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00"
+  },
+  "marketing/skills/programmatic-seo/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/programmatic-seo/evals/evals.json",
+    "installed_sha256": "d336e380eee0217b0be6e472703434b9e6ac4a424957c6b4a080440646c8e285",
+    "mode": "same",
+    "source_sha256": "d336e380eee0217b0be6e472703434b9e6ac4a424957c6b4a080440646c8e285"
+  },
+  "marketing/skills/programmatic-seo/references/implementation-platforms.md": {
+    "destination": "modules/marketing/library/skills/programmatic-seo/references/implementation-platforms.md",
+    "installed_sha256": "27d86221387e0880768164d4d03513c85a594d11d12c7a6dd93ac17881c131e2",
+    "mode": "same",
+    "source_sha256": "27d86221387e0880768164d4d03513c85a594d11d12c7a6dd93ac17881c131e2"
+  },
+  "marketing/skills/programmatic-seo/references/playbooks.md": {
+    "destination": "modules/marketing/library/skills/programmatic-seo/references/playbooks.md",
+    "installed_sha256": "2b2acd3a0c0e5d60b1fb5b71a173aee7ca28de659a7e8ede3effe8525564eb0e",
+    "mode": "same",
+    "source_sha256": "2b2acd3a0c0e5d60b1fb5b71a173aee7ca28de659a7e8ede3effe8525564eb0e"
+  },
+  "marketing/skills/schema/SKILL.md": {
+    "destination": "modules/marketing/library/skills/schema/guide.md",
+    "installed_sha256": "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84",
+    "mode": "same",
+    "source_sha256": "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84"
+  },
+  "marketing/skills/schema/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/schema/evals/evals.json",
+    "installed_sha256": "6a194556545e53876ca8c7a53f18bf012f8db9b23e8fd2adb1c3f966c38cfbab",
+    "mode": "same",
+    "source_sha256": "6a194556545e53876ca8c7a53f18bf012f8db9b23e8fd2adb1c3f966c38cfbab"
+  },
+  "marketing/skills/schema/references/schema-examples.md": {
+    "destination": "modules/marketing/library/skills/schema/references/schema-examples.md",
+    "installed_sha256": "9b093bce816fac8494c8ccfd588eeb0c00e1308fe99bb46388ff222664ed94be",
+    "mode": "same",
+    "source_sha256": "9b093bce816fac8494c8ccfd588eeb0c00e1308fe99bb46388ff222664ed94be"
+  },
+  "marketing/skills/seo-audit/SKILL.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/guide.md",
+    "installed_sha256": "050b9f238dc28061f76dc6645cd43b628f3adbc9de53983d6cc1d55a9692fcde",
+    "mode": "same",
+    "source_sha256": "050b9f238dc28061f76dc6645cd43b628f3adbc9de53983d6cc1d55a9692fcde"
+  },
+  "marketing/skills/seo-audit/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/seo-audit/evals/evals.json",
+    "installed_sha256": "1524e98916ab53abb894fb80827a8d0e1815041adca2ee2023b89916d68f22b2",
+    "mode": "same",
+    "source_sha256": "1524e98916ab53abb894fb80827a8d0e1815041adca2ee2023b89916d68f22b2"
+  },
+  "marketing/skills/seo-audit/references/ai-writing-detection.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/ai-writing-detection.md",
+    "installed_sha256": "f1e273f56ce7e2215ff218bf903680ddcec0fd026ab90c3ebfb3439ed0edfaa4",
+    "mode": "same",
+    "source_sha256": "f1e273f56ce7e2215ff218bf903680ddcec0fd026ab90c3ebfb3439ed0edfaa4"
+  },
+  "marketing/skills/seo-audit/references/international-seo.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/international-seo.md",
+    "installed_sha256": "0f5a081ecbf134030ccc0157a66f3dd0474b651c4f0a4422e5739605ddc1d432",
+    "mode": "same",
+    "source_sha256": "0f5a081ecbf134030ccc0157a66f3dd0474b651c4f0a4422e5739605ddc1d432"
+  },
+  "marketing/skills/seo-audit/references/local-seo-pages-and-measurement.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/local-seo-pages-and-measurement.md",
+    "installed_sha256": "20607ef91c4b8b37346f42130a6f51ed4ce64dc2731b6e1328b5b14f16917fe3",
+    "mode": "same",
+    "source_sha256": "20607ef91c4b8b37346f42130a6f51ed4ce64dc2731b6e1328b5b14f16917fe3"
+  },
+  "marketing/skills/seo-audit/references/local-seo-profile-and-citations.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/local-seo-profile-and-citations.md",
+    "installed_sha256": "83b1b63eb6083e7aab1f56c4928335ea2a235e837861a9e9e8043b6af162a1f3",
+    "mode": "same",
+    "source_sha256": "83b1b63eb6083e7aab1f56c4928335ea2a235e837861a9e9e8043b6af162a1f3"
+  },
+  "marketing/skills/seo-audit/references/local-seo.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/local-seo.md",
+    "installed_sha256": "d2666d9c225bc36f9737ce612894abbe7e263b5974e2db7c1efc50f6010bb376",
+    "mode": "same",
+    "source_sha256": "d2666d9c225bc36f9737ce612894abbe7e263b5974e2db7c1efc50f6010bb376"
+  },
+  "marketing/skills/seo-audit/references/on-page-and-content.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/on-page-and-content.md",
+    "installed_sha256": "29b7b3acf21ccf5099b075755b7768dedff3a02646a155b0e128f325c442d202",
+    "mode": "same",
+    "source_sha256": "29b7b3acf21ccf5099b075755b7768dedff3a02646a155b0e128f325c442d202"
+  },
+  "marketing/skills/seo-audit/references/rankings-push.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/rankings-push.md",
+    "installed_sha256": "1b131c2f93a32d2c990aa7d4e7df8f445d292bfedba3822d6abcfcfdfe203ec8",
+    "mode": "same",
+    "source_sha256": "1b131c2f93a32d2c990aa7d4e7df8f445d292bfedba3822d6abcfcfdfe203ec8"
+  },
+  "marketing/skills/seo-audit/references/technical-seo.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/technical-seo.md",
+    "installed_sha256": "28ab288571e889a4f6de00cda6d8e70050b7ddfc27eb4400b67513229206b16b",
+    "mode": "same",
+    "source_sha256": "28ab288571e889a4f6de00cda6d8e70050b7ddfc27eb4400b67513229206b16b"
+  },
+  "marketing/skills/seo-audit/references/title-tags.md": {
+    "destination": "modules/marketing/library/skills/seo-audit/references/title-tags.md",
+    "installed_sha256": "c40b3c6af3600ca15670db8eb81000c7ca6fa25265a6550ccc630f53db3fcf51",
+    "mode": "same",
+    "source_sha256": "c40b3c6af3600ca15670db8eb81000c7ca6fa25265a6550ccc630f53db3fcf51"
+  },
+  "marketing/skills/site-architecture/SKILL.md": {
+    "destination": "modules/marketing/library/skills/site-architecture/guide.md",
+    "installed_sha256": "0c71871aea12689012b4d85aaaf24a4752d3f0e985603c4992d5c0bf0fce57ea",
+    "mode": "same",
+    "source_sha256": "0c71871aea12689012b4d85aaaf24a4752d3f0e985603c4992d5c0bf0fce57ea"
+  },
+  "marketing/skills/site-architecture/evals/evals.json": {
+    "destination": "modules/marketing/library/skills/site-architecture/evals/evals.json",
+    "installed_sha256": "ed6f68ba0f8355efe26d89eae51d64c381d644cc7e942e80539a660cb52c9b02",
+    "mode": "same",
+    "source_sha256": "ed6f68ba0f8355efe26d89eae51d64c381d644cc7e942e80539a660cb52c9b02"
+  },
+  "marketing/skills/site-architecture/references/mermaid-templates.md": {
+    "destination": "modules/marketing/library/skills/site-architecture/references/mermaid-templates.md",
+    "installed_sha256": "362190c7d3f419d5f445170f1fb17beecc163937d2068922893b7a69eeb25f0f",
+    "mode": "same",
+    "source_sha256": "362190c7d3f419d5f445170f1fb17beecc163937d2068922893b7a69eeb25f0f"
+  },
+  "marketing/skills/site-architecture/references/navigation-patterns.md": {
+    "destination": "modules/marketing/library/skills/site-architecture/references/navigation-patterns.md",
+    "installed_sha256": "2efa772709b753e33d5018c007147ca30aaa95a04b04dc0df6227ea5a053078b",
+    "mode": "same",
+    "source_sha256": "2efa772709b753e33d5018c007147ca30aaa95a04b04dc0df6227ea5a053078b"
+  },
+  "marketing/skills/site-architecture/references/platforms-and-migration.md": {
+    "destination": "modules/marketing/library/skills/site-architecture/references/platforms-and-migration.md",
+    "installed_sha256": "391f12c5994e1e577db75cd6044e038a276f14eda1c2ebc7f6a92293fbc59448",
+    "mode": "same",
+    "source_sha256": "391f12c5994e1e577db75cd6044e038a276f14eda1c2ebc7f6a92293fbc59448"
+  },
+  "marketing/skills/site-architecture/references/site-type-templates.md": {
+    "destination": "modules/marketing/library/skills/site-architecture/references/site-type-templates.md",
+    "installed_sha256": "3c3cd7ce5e31c502dc071baf82bb58cb30f5edf4a2fd8ca052fbc8f3777db140",
+    "mode": "same",
+    "source_sha256": "3c3cd7ce5e31c502dc071baf82bb58cb30f5edf4a2fd8ca052fbc8f3777db140"
+  },
+  "marketing/tools/clis/ahrefs.js": {
+    "destination": "modules/marketing/library/tools/clis/ahrefs.js",
+    "installed_sha256": "4ca2ecf7396678222f99ecffc2026d7e35236ad826d8be0e91ad66103f37b111",
+    "mode": "same",
+    "source_sha256": "4ca2ecf7396678222f99ecffc2026d7e35236ad826d8be0e91ad66103f37b111"
+  },
+  "marketing/tools/clis/dataforseo.js": {
+    "destination": "modules/marketing/library/tools/clis/dataforseo.js",
+    "installed_sha256": "953ac41583c8e42fb4fa4ea72aa5b16a9156a6344e2439504d139533373b8172",
+    "mode": "same",
+    "source_sha256": "953ac41583c8e42fb4fa4ea72aa5b16a9156a6344e2439504d139533373b8172"
+  },
+  "marketing/tools/clis/exa.js": {
+    "destination": "modules/marketing/library/tools/clis/exa.js",
+    "installed_sha256": "8982ed61c66de95c6761269cf4ca151e8c1cf92cce31c4c1f767967f665b8060",
+    "mode": "same",
+    "source_sha256": "8982ed61c66de95c6761269cf4ca151e8c1cf92cce31c4c1f767967f665b8060"
+  },
+  "marketing/tools/clis/firecrawl.js": {
+    "destination": "modules/marketing/library/tools/clis/firecrawl.js",
+    "installed_sha256": "0a398ce97095de330d1cc00e46e4d0e59fab26ed1e24200bd3761f90c9b2f453",
+    "mode": "same",
+    "source_sha256": "0a398ce97095de330d1cc00e46e4d0e59fab26ed1e24200bd3761f90c9b2f453"
+  },
+  "marketing/tools/clis/hunter.js": {
+    "destination": "modules/marketing/library/tools/clis/hunter.js",
+    "installed_sha256": "298ec52413170c5f1b4b6ba59aeb6b5d7c3e719356ae30d7391c4b85655f2fb5",
+    "mode": "same",
+    "source_sha256": "298ec52413170c5f1b4b6ba59aeb6b5d7c3e719356ae30d7391c4b85655f2fb5"
+  },
+  "marketing/tools/clis/semrush.js": {
+    "destination": "modules/marketing/library/tools/clis/semrush.js",
+    "installed_sha256": "11e81b555794ccbcdebb54049917a3573cd18da18b1ac03256cd731daaaaf999",
+    "mode": "same",
+    "source_sha256": "11e81b555794ccbcdebb54049917a3573cd18da18b1ac03256cd731daaaaf999"
+  },
+  "marketing/tools/integrations/ahrefs.md": {
+    "destination": "modules/marketing/library/tools/integrations/ahrefs.md",
+    "installed_sha256": "3018f518eb87d8fe10611f42785d6e9d8bd3a3438ea8b024ce005f6c25f7ec0d",
+    "mode": "same",
+    "source_sha256": "3018f518eb87d8fe10611f42785d6e9d8bd3a3438ea8b024ce005f6c25f7ec0d"
+  },
+  "marketing/tools/integrations/dataforseo.md": {
+    "destination": "modules/marketing/library/tools/integrations/dataforseo.md",
+    "installed_sha256": "89ab0a8b685ecfd099da18f9720f41d57ba3c96ba15daebaa04be5e81203c2b5",
+    "mode": "same",
+    "source_sha256": "89ab0a8b685ecfd099da18f9720f41d57ba3c96ba15daebaa04be5e81203c2b5"
+  },
+  "marketing/tools/integrations/exa.md": {
+    "destination": "modules/marketing/library/tools/integrations/exa.md",
+    "installed_sha256": "9cf1d3ec82113a8840bcafb2cd6ee8a24c1794d2f6c7f8d98dca8652b4e31425",
+    "mode": "same",
+    "source_sha256": "9cf1d3ec82113a8840bcafb2cd6ee8a24c1794d2f6c7f8d98dca8652b4e31425"
+  },
+  "marketing/tools/integrations/firecrawl.md": {
+    "destination": "modules/marketing/library/tools/integrations/firecrawl.md",
+    "installed_sha256": "3da7424d5aa0f25e922088d4dfb19e38cdb66bc8cfeeb8caf6e1df769e660254",
+    "mode": "same",
+    "source_sha256": "3da7424d5aa0f25e922088d4dfb19e38cdb66bc8cfeeb8caf6e1df769e660254"
+  },
+  "marketing/tools/integrations/hunter.md": {
+    "destination": "modules/marketing/library/tools/integrations/hunter.md",
+    "installed_sha256": "afdcefd30d2f461c9a595ae03d98c57785fb4db6f03e4de221a590212797e46c",
+    "mode": "same",
+    "source_sha256": "afdcefd30d2f461c9a595ae03d98c57785fb4db6f03e4de221a590212797e46c"
+  },
+  "marketing/tools/integrations/semrush.md": {
+    "destination": "modules/marketing/library/tools/integrations/semrush.md",
+    "installed_sha256": "dcff7f089fe5076e819f613d832509c5632a8ca92f6357af21af9635273f9914",
+    "mode": "same",
+    "source_sha256": "dcff7f089fe5076e819f613d832509c5632a8ca92f6357af21af9635273f9914"
+  },
+  "optimize-site-page/SKILL.md": {
+    "destination": "modules/page/guide.md",
+    "installed_sha256": "4bd59028a707db9683c0849070e8057a6a7b8249648d707e5467ce48cc813af3",
+    "mode": "same",
+    "source_sha256": "4bd59028a707db9683c0849070e8057a6a7b8249648d707e5467ce48cc813af3"
+  },
+  "optimize-site-page/agents/openai.yaml": {
+    "destination": "agents/openai.yaml",
+    "installed_sha256": "b65f5a3032e8c244f5c6fc73adb29de057b7c9de7d7166325bb86a91addeff0d",
+    "mode": "shared_entry",
+    "source_sha256": "c8a0a02441cfd56c4ec40ccb015bde0ca63d269ff8fb1443d5378095d167240c"
+  },
+  "optimize-site-page/references/native-cms.md": {
+    "destination": "modules/page/references/native-cms.md",
+    "installed_sha256": "9b0b6218d7821604b713039b5da98472f8f6d1269ac43f6548cf0dfbbee89d5c",
+    "mode": "same",
+    "source_sha256": "9b0b6218d7821604b713039b5da98472f8f6d1269ac43f6548cf0dfbbee89d5c"
+  },
+  "self-driving-seo/LICENSE": {
+    "destination": "modules/audit/LICENSE",
+    "installed_sha256": "f8563c219b97a43b3b1aeeb19d3c5fdb226f06d4f565d2de1505fe0b9ae9d208",
+    "mode": "same",
+    "source_sha256": "f8563c219b97a43b3b1aeeb19d3c5fdb226f06d4f565d2de1505fe0b9ae9d208"
+  },
+  "self-driving-seo/SKILL.md": {
+    "destination": "modules/audit/guide.md",
+    "installed_sha256": "b3d32e0eb44d20c53e69339cdefd61c33e7b1f62347d922d2060d1843120623c",
+    "mode": "adapted",
+    "source_sha256": "c1fa97a69a019a3dd8a9f27179339321cb0884902750f50119afcccca22bf0b6"
+  },
+  "self-driving-seo/automations/daily-autofix-rolling-draft.md": {
+    "destination": "modules/audit/automations/daily-autofix-rolling-draft.md",
+    "installed_sha256": "0202baba6ec882cf3c694de54fd25350a7d74861f42b5c70e5a81b764a23c3d6",
+    "mode": "same",
+    "source_sha256": "0202baba6ec882cf3c694de54fd25350a7d74861f42b5c70e5a81b764a23c3d6"
+  },
+  "self-driving-seo/automations/weekly-four-track-scoreboard.md": {
+    "destination": "modules/audit/automations/weekly-four-track-scoreboard.md",
+    "installed_sha256": "423a0ec78131e8e98645e54fec1305082fd29ddb948c3c57f9a705413d6cf612",
+    "mode": "same",
+    "source_sha256": "423a0ec78131e8e98645e54fec1305082fd29ddb948c3c57f9a705413d6cf612"
+  },
+  "self-driving-seo/fixtures/watch_sample.json": {
+    "destination": "modules/audit/fixtures/watch_sample.json",
+    "installed_sha256": "b0eb30d606bb38202c5c099e1da9affcd2b629d0f7f145736d262aeace0d6e4a",
+    "mode": "same",
+    "source_sha256": "b0eb30d606bb38202c5c099e1da9affcd2b629d0f7f145736d262aeace0d6e4a"
+  },
+  "self-driving-seo/fixtures/weeks_sample.json": {
+    "destination": "modules/audit/fixtures/weeks_sample.json",
+    "installed_sha256": "9e255244930dee8c1a2667fc8aac4492b7bc35b7d90ae96da1f10a1e5876b083",
+    "mode": "same",
+    "source_sha256": "9e255244930dee8c1a2667fc8aac4492b7bc35b7d90ae96da1f10a1e5876b083"
+  },
+  "self-driving-seo/local/audit/LICENSE": {
+    "destination": "modules/audit/local/audit/LICENSE",
+    "installed_sha256": "6e873a2a8f9827b20822e5665b88115db025f02f8a6cbd1a8fb4495c2e8ce7c1",
+    "mode": "same",
+    "source_sha256": "6e873a2a8f9827b20822e5665b88115db025f02f8a6cbd1a8fb4495c2e8ce7c1"
+  },
+  "self-driving-seo/local/audit/assets/report.html": {
+    "destination": "modules/audit/local/audit/assets/report.html",
+    "installed_sha256": "2a97799baee98117e57c6923faebac0d0d6a1c82acdf63e98f42e231fd493820",
+    "mode": "same",
+    "source_sha256": "2a97799baee98117e57c6923faebac0d0d6a1c82acdf63e98f42e231fd493820"
+  },
+  "self-driving-seo/local/audit/guide.md": {
+    "destination": "modules/audit/local/audit/guide.md",
+    "installed_sha256": "c538bd5f266127bf3e1d29ba3b7a9a744511f38b26587e58c1ed2f19ef11c617",
+    "mode": "adapted",
+    "source_sha256": "ec258e6fd5b14c92291edcfbf40263c6b4539425de2ea271d62f927efbe4519d"
+  },
+  "self-driving-seo/local/audit/references/ai-readiness.md": {
+    "destination": "modules/audit/local/audit/references/ai-readiness.md",
+    "installed_sha256": "bc05432ba93f65dd39bea650be4e68fb67a5e5f89897cac13685f63dfa119cc6",
+    "mode": "same",
+    "source_sha256": "bc05432ba93f65dd39bea650be4e68fb67a5e5f89897cac13685f63dfa119cc6"
+  },
+  "self-driving-seo/local/audit/references/checks-access.md": {
+    "destination": "modules/audit/local/audit/references/checks-access.md",
+    "installed_sha256": "a642db7744a416c15ef67fc90154312fbba916fda80a5e8143f99be3c178b005",
+    "mode": "same",
+    "source_sha256": "a642db7744a416c15ef67fc90154312fbba916fda80a5e8143f99be3c178b005"
+  },
+  "self-driving-seo/local/audit/references/checks-ai.md": {
+    "destination": "modules/audit/local/audit/references/checks-ai.md",
+    "installed_sha256": "ddc709150de9e988209939083f8effbed83f28d3d7960ea57e91b5a6c27c4ccf",
+    "mode": "same",
+    "source_sha256": "ddc709150de9e988209939083f8effbed83f28d3d7960ea57e91b5a6c27c4ccf"
+  },
+  "self-driving-seo/local/audit/references/checks-experience.md": {
+    "destination": "modules/audit/local/audit/references/checks-experience.md",
+    "installed_sha256": "e797e23b75555b92284a71c4b800e213488d40890b0396762b59130b47171ff1",
+    "mode": "same",
+    "source_sha256": "e797e23b75555b92284a71c4b800e213488d40890b0396762b59130b47171ff1"
+  },
+  "self-driving-seo/local/audit/references/checks-pages.md": {
+    "destination": "modules/audit/local/audit/references/checks-pages.md",
+    "installed_sha256": "314cd71cc228767f1d23b423b6ddc45a9ad3f86b6ee0af4f5ee5b7eda152c7e0",
+    "mode": "same",
+    "source_sha256": "314cd71cc228767f1d23b423b6ddc45a9ad3f86b6ee0af4f5ee5b7eda152c7e0"
+  },
+  "self-driving-seo/local/audit/references/checks-trust-and-site-types.md": {
+    "destination": "modules/audit/local/audit/references/checks-trust-and-site-types.md",
+    "installed_sha256": "5b53449576f03af70660303e54af50d7c8c0fb4a988ecc0a9ab898e32676f4a6",
+    "mode": "same",
+    "source_sha256": "5b53449576f03af70660303e54af50d7c8c0fb4a988ecc0a9ab898e32676f4a6"
+  },
+  "self-driving-seo/local/audit/references/conversion/data-recipes.md": {
+    "destination": "modules/audit/local/audit/references/conversion/data-recipes.md",
+    "installed_sha256": "2767dea50eef9c947235b4daa6dfa90113f3952b43dfb8511b2221163f832e45",
+    "mode": "same",
+    "source_sha256": "2767dea50eef9c947235b4daa6dfa90113f3952b43dfb8511b2221163f832e45"
+  },
+  "self-driving-seo/local/audit/references/conversion/url-join-rules.md": {
+    "destination": "modules/audit/local/audit/references/conversion/url-join-rules.md",
+    "installed_sha256": "37f0b409167a46ef2a2803997afd564cb4f14987e086505c2d8dd0c5656b48cd",
+    "mode": "same",
+    "source_sha256": "37f0b409167a46ef2a2803997afd564cb4f14987e086505c2d8dd0c5656b48cd"
+  },
+  "self-driving-seo/local/audit/references/conversion/worked-example.md": {
+    "destination": "modules/audit/local/audit/references/conversion/worked-example.md",
+    "installed_sha256": "4e6efa32c83c5c67932f0e29bf89b13bc7214736d3bd2e556ef4026f8b6c11e8",
+    "mode": "same",
+    "source_sha256": "4e6efa32c83c5c67932f0e29bf89b13bc7214736d3bd2e556ef4026f8b6c11e8"
+  },
+  "self-driving-seo/local/audit/references/data-recipes.md": {
+    "destination": "modules/audit/local/audit/references/data-recipes.md",
+    "installed_sha256": "0590a646bad09b349f533fb1ce336018c8553b7a33225f31463b41ef8420a63f",
+    "mode": "adapted",
+    "source_sha256": "ca7bb51839e9b33f1627a60b64bf732b5b58ad011706d375482e1e534219eee7"
+  },
+  "self-driving-seo/local/audit/references/example-report.json": {
+    "destination": "modules/audit/local/audit/references/example-report.json",
+    "installed_sha256": "97b011a755a91e5d673a85589c7bb166523092fb288f238c047253360ffa162b",
+    "mode": "same",
+    "source_sha256": "97b011a755a91e5d673a85589c7bb166523092fb288f238c047253360ffa162b"
+  },
+  "self-driving-seo/local/audit/references/full-report.md": {
+    "destination": "modules/audit/local/audit/references/full-report.md",
+    "installed_sha256": "fb401d89e03f88f79eddb4870b43c344c3857933a3a245ef356e40956840b1ea",
+    "mode": "adapted",
+    "source_sha256": "e75f1dc2e5ebf6faa34e58c02533a3574d75afafa2743379b782b441d61568f8"
+  },
+  "self-driving-seo/local/audit/references/how-to-fetch.md": {
+    "destination": "modules/audit/local/audit/references/how-to-fetch.md",
+    "installed_sha256": "dd52b0391b0262f9b03eb3ee7c8be2548713b43098ac3d2ddea0bc29a594e5c4",
+    "mode": "same",
+    "source_sha256": "dd52b0391b0262f9b03eb3ee7c8be2548713b43098ac3d2ddea0bc29a594e5c4"
+  },
+  "self-driving-seo/local/audit/references/not-issues.md": {
+    "destination": "modules/audit/local/audit/references/not-issues.md",
+    "installed_sha256": "50fb1b37ddda3e75f9dca36070afafecf9d299f75f1010581ba2351d5b7154fc",
+    "mode": "same",
+    "source_sha256": "50fb1b37ddda3e75f9dca36070afafecf9d299f75f1010581ba2351d5b7154fc"
+  },
+  "self-driving-seo/local/audit/references/platforms.md": {
+    "destination": "modules/audit/local/audit/references/platforms.md",
+    "installed_sha256": "139701434e48003a4125bdbcfebe158169a54bc541e1c7490c2063e3d484846f",
+    "mode": "same",
+    "source_sha256": "139701434e48003a4125bdbcfebe158169a54bc541e1c7490c2063e3d484846f"
+  },
+  "self-driving-seo/local/audit/references/report-components.md": {
+    "destination": "modules/audit/local/audit/references/report-components.md",
+    "installed_sha256": "66079d246e107ac05dbbcacdadec9b1ddf05dc2bdba92cb8d6156f601351f74f",
+    "mode": "same",
+    "source_sha256": "66079d246e107ac05dbbcacdadec9b1ddf05dc2bdba92cb8d6156f601351f74f"
+  },
+  "self-driving-seo/local/audit/references/report-data.md": {
+    "destination": "modules/audit/local/audit/references/report-data.md",
+    "installed_sha256": "a2048c351d3f047844d7031089766791c53dd99a2e6008df98e85d1481cd504e",
+    "mode": "same",
+    "source_sha256": "a2048c351d3f047844d7031089766791c53dd99a2e6008df98e85d1481cd504e"
+  },
+  "self-driving-seo/local/audit/references/scoring.md": {
+    "destination": "modules/audit/local/audit/references/scoring.md",
+    "installed_sha256": "10b99a1aed78cfe580e8e335b7bca6b691875969296d54c60e4c0a53c07e549a",
+    "mode": "same",
+    "source_sha256": "10b99a1aed78cfe580e8e335b7bca6b691875969296d54c60e4c0a53c07e549a"
+  },
+  "self-driving-seo/local/audit/references/setup/brand-and-pages.md": {
+    "destination": "modules/audit/local/audit/references/setup/brand-and-pages.md",
+    "installed_sha256": "da87e634772117b0c359f9b0a66fb3d9794f1d1a3ffee46f2fcbb31987b27565",
+    "mode": "same",
+    "source_sha256": "da87e634772117b0c359f9b0a66fb3d9794f1d1a3ffee46f2fcbb31987b27565"
+  },
+  "self-driving-seo/local/audit/references/setup/data-recipes.md": {
+    "destination": "modules/audit/local/audit/references/setup/data-recipes.md",
+    "installed_sha256": "a680650377207f916c160f0b881b03a1c538dd60aaa648901681f044edef8391",
+    "mode": "same",
+    "source_sha256": "a680650377207f916c160f0b881b03a1c538dd60aaa648901681f044edef8391"
+  },
+  "self-driving-seo/local/audit/references/setup/worked-example.md": {
+    "destination": "modules/audit/local/audit/references/setup/worked-example.md",
+    "installed_sha256": "5a4551d5a542591a35e0b8c6e95e229cb66d6d9f6334e62319a41e57b85f3cee",
+    "mode": "same",
+    "source_sha256": "5a4551d5a542591a35e0b8c6e95e229cb66d6d9f6334e62319a41e57b85f3cee"
+  },
+  "self-driving-seo/local/audit/references/titles/data-recipes.md": {
+    "destination": "modules/audit/local/audit/references/titles/data-recipes.md",
+    "installed_sha256": "21129ec54327546cbfc152cff5df4b990bffa112b4a5ad149662f180c43d6055",
+    "mode": "same",
+    "source_sha256": "21129ec54327546cbfc152cff5df4b990bffa112b4a5ad149662f180c43d6055"
+  },
+  "self-driving-seo/local/audit/references/titles/title-patterns.md": {
+    "destination": "modules/audit/local/audit/references/titles/title-patterns.md",
+    "installed_sha256": "897946a01ad86ac87444f215fdde42657de09b97b10342b37335082e00665bfe",
+    "mode": "same",
+    "source_sha256": "897946a01ad86ac87444f215fdde42657de09b97b10342b37335082e00665bfe"
+  },
+  "self-driving-seo/local/audit/references/titles/worked-example.md": {
+    "destination": "modules/audit/local/audit/references/titles/worked-example.md",
+    "installed_sha256": "83d5fcde5e1d68d089693649a43086016df36db33e03d0882d1107b8d9d45ed2",
+    "mode": "same",
+    "source_sha256": "83d5fcde5e1d68d089693649a43086016df36db33e03d0882d1107b8d9d45ed2"
+  },
+  "self-driving-seo/local/audit/references/worked-example.md": {
+    "destination": "modules/audit/local/audit/references/worked-example.md",
+    "installed_sha256": "b86524e877764f43a02cffa358cf6a0f067d3f7051deef065acdba9cea01baa8",
+    "mode": "same",
+    "source_sha256": "b86524e877764f43a02cffa358cf6a0f067d3f7051deef065acdba9cea01baa8"
+  },
+  "self-driving-seo/local/audit/requirements.txt": {
+    "destination": "modules/audit/local/audit/requirements.txt",
+    "installed_sha256": "1bb94e8e1e5b9b003c107b1e7664f935e64c2bc994c96e52bf07c726805303c6",
+    "mode": "same",
+    "source_sha256": "1bb94e8e1e5b9b003c107b1e7664f935e64c2bc994c96e52bf07c726805303c6"
+  },
+  "self-driving-seo/local/audit/scripts/build_bundle.py": {
+    "destination": "modules/audit/local/audit/scripts/build_bundle.py",
+    "installed_sha256": "a389ec0668942acb4b0fd90ea454321f43f193d39ec295863d25a066f8d8611b",
+    "mode": "same",
+    "source_sha256": "a389ec0668942acb4b0fd90ea454321f43f193d39ec295863d25a066f8d8611b"
+  },
+  "self-driving-seo/local/audit/scripts/build_doc.py": {
+    "destination": "modules/audit/local/audit/scripts/build_doc.py",
+    "installed_sha256": "4861c83c7c5342cd5c4e8add62f540517b5e4ae8f173d5aa5936fec65ce4496e",
+    "mode": "same",
+    "source_sha256": "4861c83c7c5342cd5c4e8add62f540517b5e4ae8f173d5aa5936fec65ce4496e"
+  },
+  "self-driving-seo/local/audit/scripts/build_workbook.py": {
+    "destination": "modules/audit/local/audit/scripts/build_workbook.py",
+    "installed_sha256": "8f29c9c60a04fbc6a6ba3f6ebcaf545de7b2120c8bca2f9f0339e89eb167fec7",
+    "mode": "same",
+    "source_sha256": "8f29c9c60a04fbc6a6ba3f6ebcaf545de7b2120c8bca2f9f0339e89eb167fec7"
+  },
+  "self-driving-seo/local/audit/scripts/crawl.py": {
+    "destination": "modules/audit/local/audit/scripts/crawl.py",
+    "installed_sha256": "016804c6c3f5f77263fedfa1713a0fc3c081ddef12f8e93a775c849d7511f5c3",
+    "mode": "same",
+    "source_sha256": "016804c6c3f5f77263fedfa1713a0fc3c081ddef12f8e93a775c849d7511f5c3"
+  },
+  "self-driving-seo/local/audit/scripts/fix_prompt.py": {
+    "destination": "modules/audit/local/audit/scripts/fix_prompt.py",
+    "installed_sha256": "48bf95097e857ae796ad8f123a26e3f62f12a5be87b8afa061893ca6e107446a",
+    "mode": "same",
+    "source_sha256": "48bf95097e857ae796ad8f123a26e3f62f12a5be87b8afa061893ca6e107446a"
+  },
+  "self-driving-seo/local/audit/scripts/get_logo.py": {
+    "destination": "modules/audit/local/audit/scripts/get_logo.py",
+    "installed_sha256": "e230e0f247e42d65b5642d315fef10d4591a3dcf337fbec5b3b29f9da3291b2f",
+    "mode": "same",
+    "source_sha256": "e230e0f247e42d65b5642d315fef10d4591a3dcf337fbec5b3b29f9da3291b2f"
+  },
+  "self-driving-seo/local/audit/scripts/report_data.py": {
+    "destination": "modules/audit/local/audit/scripts/report_data.py",
+    "installed_sha256": "fe22ce469895859595d5f45a63e412f2256797df6cf2ce48a8518ce9e72cf46d",
+    "mode": "same",
+    "source_sha256": "fe22ce469895859595d5f45a63e412f2256797df6cf2ce48a8518ce9e72cf46d"
+  },
+  "self-driving-seo/local/audit/scripts/test_bundle.py": {
+    "destination": "modules/audit/local/audit/scripts/test_bundle.py",
+    "installed_sha256": "08c97f40aa1099a1f4d42b76441ba78eea5ea202af54a2206afcbe734816ff6a",
+    "mode": "same",
+    "source_sha256": "08c97f40aa1099a1f4d42b76441ba78eea5ea202af54a2206afcbe734816ff6a"
+  },
+  "self-driving-seo/local/audit/scripts/test_crawl.py": {
+    "destination": "modules/audit/local/audit/scripts/test_crawl.py",
+    "installed_sha256": "54558f6a84ae99453fb7b94f1826426c34f14f35d7be2190f965eabcb2eb98c5",
+    "mode": "same",
+    "source_sha256": "54558f6a84ae99453fb7b94f1826426c34f14f35d7be2190f965eabcb2eb98c5"
+  },
+  "self-driving-seo/local/audit/scripts/test_report.py": {
+    "destination": "modules/audit/local/audit/scripts/test_report.py",
+    "installed_sha256": "1badd28730220f508104ba65c7775fa693d5ba6448fc035bb8fd743585845262",
+    "mode": "same",
+    "source_sha256": "1badd28730220f508104ba65c7775fa693d5ba6448fc035bb8fd743585845262"
+  },
+  "self-driving-seo/local/gsc-requirements.txt": {
+    "destination": "modules/audit/local/gsc-requirements.txt",
+    "installed_sha256": "0037f178a5c11f5ce454530d9551763833334061a03e903f36d8fa91320ea28e",
+    "mode": "same",
+    "source_sha256": "0037f178a5c11f5ce454530d9551763833334061a03e903f36d8fa91320ea28e"
+  },
+  "self-driving-seo/local/search_report.py": {
+    "destination": "scripts/gsc.py",
+    "installed_sha256": "433810f53441e03414a2dbdaebb0e038b26c2804b16c7634bca174de4bcc4605",
+    "mode": "unified_gsc",
+    "source_sha256": "7560bdb7f395a56f647490369ec86a103c4388815587455605cd511a1031e670"
+  },
+  "self-driving-seo/local/test_package.py": {
+    "destination": "modules/audit/local/test_package.py",
+    "installed_sha256": "5fad0d9903e540941b3d9ec0d700acfd070c25c64f79a8a468648a4f2d5fa5e0",
+    "mode": "adapted",
+    "source_sha256": "a6a6d0d31381bca15920252806dea14a1c8f72884f0e5e9bfcb0173e23d238a2"
+  },
+  "self-driving-seo/local/test_search_report.py": {
+    "destination": "modules/audit/local/test_search_report.py",
+    "installed_sha256": "d501f7a99ea9b4769956446a184806f536ba09b88b2f6e92db7836a95436f9e5",
+    "mode": "adapted",
+    "source_sha256": "182e4414ede3844ee149f9121d0c2a3b48b3b11e3d3f8b1605649bdec035bb8a"
+  },
+  "self-driving-seo/local/test_seo_engine.py": {
+    "destination": "modules/audit/local/test_seo_engine.py",
+    "installed_sha256": "d7ff6f8868707b2994ce6572e103e8c19fd02be4e623196ea343e75895a847ce",
+    "mode": "same",
+    "source_sha256": "d7ff6f8868707b2994ce6572e103e8c19fd02be4e623196ea343e75895a847ce"
+  },
+  "self-driving-seo/references/four-tracks.md": {
+    "destination": "modules/audit/references/four-tracks.md",
+    "installed_sha256": "7cba6237a63ad05c9a8dc664dd243cca658293020c20548ead3d38b81cf60b05",
+    "mode": "same",
+    "source_sha256": "7cba6237a63ad05c9a8dc664dd243cca658293020c20548ead3d38b81cf60b05"
+  },
+  "self-driving-seo/references/keyword-desk-schema.json": {
+    "destination": "modules/audit/references/keyword-desk-schema.json",
+    "installed_sha256": "065af56d4828f0dd75e353e2e361f02068d3ebb15d123eb2617391db670cb676",
+    "mode": "same",
+    "source_sha256": "065af56d4828f0dd75e353e2e361f02068d3ebb15d123eb2617391db670cb676"
+  },
+  "self-driving-seo/scripts/__init__.py": {
+    "destination": "modules/audit/scripts/__init__.py",
+    "installed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": "same",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "self-driving-seo/scripts/gsc.py": {
+    "destination": "scripts/gsc.py",
+    "installed_sha256": "433810f53441e03414a2dbdaebb0e038b26c2804b16c7634bca174de4bcc4605",
+    "mode": "unified_gsc",
+    "source_sha256": "f44ac139a3400cd5cbea7ef401f5840f5c8c0828b841f319b05d7a8e214059c1"
+  },
+  "self-driving-seo/scripts/watch_guardrail.py": {
+    "destination": "modules/audit/scripts/watch_guardrail.py",
+    "installed_sha256": "20bba81979ffa974120f1b91bdeb4c279a04149275fa42a0496b30d614d67dc4",
+    "mode": "same",
+    "source_sha256": "20bba81979ffa974120f1b91bdeb4c279a04149275fa42a0496b30d614d67dc4"
+  },
+  "self-driving-seo/scripts/weekly_scoreboard.py": {
+    "destination": "modules/audit/scripts/weekly_scoreboard.py",
+    "installed_sha256": "97916ff2c7a0d8634b2fa6d7303fce24065aafc89ba0946493f8fd826b6b2beb",
+    "mode": "same",
+    "source_sha256": "97916ff2c7a0d8634b2fa6d7303fce24065aafc89ba0946493f8fd826b6b2beb"
+  },
+  "wp-content-api/SKILL.md": {
+    "destination": "modules/wordpress/guide.md",
+    "installed_sha256": "15ddfdbc4bdb9e8047122e22dbba24a60d5eb2e94840bca966a36d58838577ce",
+    "mode": "adapted",
+    "public_sha256": "29aa57811d893d23154d97ee2ddc79e075f32ffc3d39de5bae65da6130bc0dab",
+    "source_sha256": "71cb2bc32fd86e24b84a074afad18b8b02372774ebbbdba65b133380c3042e7d"
+  },
+  "wp-content-api/agents/openai.yaml": {
+    "destination": "agents/openai.yaml",
+    "installed_sha256": "b65f5a3032e8c244f5c6fc73adb29de057b7c9de7d7166325bb86a91addeff0d",
+    "mode": "shared_entry",
+    "source_sha256": "cfc0f8e90dd5115d56fb5a6527f251ad342610b32fdcd7c3f2bb3fa0b21806ec"
+  },
+  "wp-content-api/references/api-resources.md": {
+    "destination": "modules/wordpress/references/api-resources.md",
+    "installed_sha256": "2534242832f4ca852dbc9adde93eae7cbe38e560fed7171f1d6ebf1caa9d2961",
+    "mode": "same",
+    "public_sha256": "b979faf6bb91fefe39131718e92f5405344ea189aea1413741f2a17cc23cdd5b",
+    "source_sha256": "2534242832f4ca852dbc9adde93eae7cbe38e560fed7171f1d6ebf1caa9d2961"
+  },
+  "wp-content-api/references/manifest.md": {
+    "destination": "modules/wordpress/references/manifest.md",
+    "installed_sha256": "9be5738ff1e4e34935c0e71229f3cc436ec62f57edae76622330e1dc73bb9cd3",
+    "mode": "same",
+    "public_sha256": "ed3601060dd1d78de55b670233599dd61e9d38ec5fc16bac1bd5a4b11f54103d",
+    "source_sha256": "9be5738ff1e4e34935c0e71229f3cc436ec62f57edae76622330e1dc73bb9cd3"
+  },
+  "wp-content-api/references/siteseo-terms.md": {
+    "destination": "modules/wordpress/references/siteseo-terms.md",
+    "installed_sha256": "e3d2090adcd720f9ff7eaef9c924ff7b131f4c8f3dacf31ee317943ca5adb0a7",
+    "mode": "same",
+    "public_sha256": "f790675c1acc3843799cde70b8bd580ac353dbe779cd5746dd2b3b6e2bf38f60",
+    "source_sha256": "e3d2090adcd720f9ff7eaef9c924ff7b131f4c8f3dacf31ee317943ca5adb0a7"
+  },
+  "wp-content-api/references/siteseo.md": {
+    "destination": "modules/wordpress/references/siteseo.md",
+    "installed_sha256": "9b63212548bd39c657ad9b7c023f979f408ad4af99db966a6835b3ebf75fe263",
+    "mode": "same",
+    "public_sha256": "db09436fff24cbb593aeae8dfe9fcc1830c96f5d998eb8a913fd1b5edbc6b3c7",
+    "source_sha256": "9b63212548bd39c657ad9b7c023f979f408ad4af99db966a6835b3ebf75fe263"
+  },
+  "wp-content-api/scripts/content_api.py": {
+    "destination": "modules/wordpress/scripts/content_api.py",
+    "installed_sha256": "eb38ac1376a6e4ab228d31288ebafb6fe4ac0e6b12edcaf6c014ca82aa5b2458",
+    "mode": "same",
+    "source_sha256": "eb38ac1376a6e4ab228d31288ebafb6fe4ac0e6b12edcaf6c014ca82aa5b2458"
+  },
+  "wp-content-api/scripts/fixtures/term-edit-siteseo-1.4.2.html": {
+    "destination": "modules/wordpress/scripts/fixtures/term-edit-siteseo-1.4.2.html",
+    "installed_sha256": "ed45681d1d2e1a6ec70f05f18d1f9bbe62c9dd294ebec0dca02775cc9e9faa5c",
+    "mode": "same",
+    "public_sha256": "105344420c1d8036017a4e7db734dc865739847c1fcd1c78b199985520a8884b",
+    "source_sha256": "ed45681d1d2e1a6ec70f05f18d1f9bbe62c9dd294ebec0dca02775cc9e9faa5c"
+  },
+  "wp-content-api/scripts/siteseo.py": {
+    "destination": "modules/wordpress/scripts/siteseo.py",
+    "installed_sha256": "a6b413ef34f6b5412bc8c3d8d6bf296b00690b11e5e056f18b2628855c9a800c",
+    "mode": "same",
+    "source_sha256": "a6b413ef34f6b5412bc8c3d8d6bf296b00690b11e5e056f18b2628855c9a800c"
+  },
+  "wp-content-api/scripts/siteseo_abilities.py": {
+    "destination": "modules/wordpress/scripts/siteseo_abilities.py",
+    "installed_sha256": "67469d0455a6a14ffacf7ab53f685181b3e6fe8571409e9f834e342efc267316",
+    "mode": "same",
+    "public_sha256": "55a35e3f043f8909b73a9ff4071f1dedd9789da185d0129e689984bf0303210f",
+    "source_sha256": "67469d0455a6a14ffacf7ab53f685181b3e6fe8571409e9f834e342efc267316"
+  },
+  "wp-content-api/scripts/siteseo_terms.py": {
+    "destination": "modules/wordpress/scripts/siteseo_terms.py",
+    "installed_sha256": "8a0de26da6b2622b80336b20d2da462c62f96a2b98b412b2763d585a2f1176ea",
+    "mode": "same",
+    "source_sha256": "8a0de26da6b2622b80336b20d2da462c62f96a2b98b412b2763d585a2f1176ea"
+  },
+  "wp-content-api/scripts/test_content_api.py": {
+    "destination": "modules/wordpress/scripts/test_content_api.py",
+    "installed_sha256": "6b0887965dfafebb8ff6a46bca10a769178291b3dbaf4aec7f89be714bd92047",
+    "mode": "same",
+    "public_sha256": "9c86914d47640bc1f97e8942d50c59c2145bd1e4c694d2909a0be91668ad6a13",
+    "source_sha256": "6b0887965dfafebb8ff6a46bca10a769178291b3dbaf4aec7f89be714bd92047"
+  },
+  "wp-content-api/scripts/test_siteseo.py": {
+    "destination": "modules/wordpress/scripts/test_siteseo.py",
+    "installed_sha256": "e0c5e045ccab4c57e96b00a8dca09dcf908485b28391f850eca76e224d2841a0",
+    "mode": "same",
+    "source_sha256": "e0c5e045ccab4c57e96b00a8dca09dcf908485b28391f850eca76e224d2841a0"
+  },
+  "wp-content-api/scripts/test_siteseo_abilities.py": {
+    "destination": "modules/wordpress/scripts/test_siteseo_abilities.py",
+    "installed_sha256": "c1544cc9cc90bdfdda458affc15e9b77189c0cd04431d89c0effa7e413934e03",
+    "mode": "same",
+    "public_sha256": "7f23e099f9a99fdc14754ecf72febe619eac803510f00eb11f4f24f7aaa1788a",
+    "source_sha256": "c1544cc9cc90bdfdda458affc15e9b77189c0cd04431d89c0effa7e413934e03"
+  },
+  "wp-content-api/scripts/test_siteseo_terms.py": {
+    "destination": "modules/wordpress/scripts/test_siteseo_terms.py",
+    "installed_sha256": "e63590078353fa3dd28b29b868cb1b682a0dbee270ccb16379f648ce346addd7",
+    "mode": "same",
+    "public_sha256": "f076b9386a6008e0dda11e3462434ccbf69c84a08ae0241621e9ad932fe45f03",
+    "source_sha256": "e63590078353fa3dd28b29b868cb1b682a0dbee270ccb16379f648ce346addd7"
+  }
+}

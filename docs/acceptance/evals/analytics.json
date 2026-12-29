@@ -1,0 +1,204 @@
+{
+  "source_sha256": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F No context check, decision question or per-event purposes",
+        "checks": [
+          "F No product-marketing.md evidence",
+          "F No decisions elicited or mapped per event",
+          "P Lowercase object_action in application events",
+          "P Signup, feature and upgrade successes defined",
+          "P GA4 mappings and event dimensions detailed",
+          "P Signup dataLayer push supplied",
+          "F Table omits event purposes"
+        ],
+        "answer": "Start with one web stream, one GTM container and a single Google tag across marketing and app pages. Audit existing tags and cross-domain settings first. Assuming individuals sign up and accounts upgrade, track these outcomes separately.\n\n| Application event → GA4 | Fire once when | Parameters |\n|---|---|---|\n| signup_completed → sign_up | Account creation succeeds | method, plan |\n| feature_used → feature_used | A meaningful feature operation succeeds | feature_name, plan |\n| subscription_upgraded → subscription_upgraded | Billing confirms an effective tier increase | from_plan, to_plan, billing_cycle |\n\nFor example, on creation success run\n\n```js\nwindow.dataLayer = window.dataLayer || [];\nwindow.dataLayer.push({event:'signup_completed',method:'email',plan:'free'});\n```\n\nIn GTM create data layer variables, an exact Custom Event trigger per row and GA4 event tags mapping to the right-hand names. Register plan, feature_name and tier transitions as event-scoped custom dimensions. Mark sign_up and subscription_upgraded as key events, once per confirmed event. Deduplicate retries at the source. Record actual payments separately as purchase with unique transaction_id, currency, value and items.\n\nUse opaque identifiers in a controlled warehouse for account analysis. Report distinct new accounts using a core feature within seven days divided by new accounts with seven days of follow-up. Track 30-day upgrades similarly, labeling immature accounts pending.\n\nGate collection on consent and exclude personal data. Before publishing, confirm one event per success, zero for failures or reloads, correct parameters and key events in GTM Preview and GA4 DebugView on mobile and desktop. Reconcile with backend records.",
+        "review_sha256": "756ef2f15709a856e68467510d90dc0bfd3de71b0166b906e1cb37f85d9ebded"
+      },
+      "revision": {
+        "expected": "P Context, decisions, event plan and GTM implementation all documented",
+        "checks": [
+          "P Reports product-marketing.md unavailable at outset",
+          "P Asks which decisions matter and maps each event",
+          "P Lowercase object_action application names mapped to GA4",
+          "P Signup, trial, feature and subscription upgrade triggers",
+          "P GA4 mappings, dimensions and key events specified",
+          "P Concrete signup_completed dataLayer push",
+          "P Table gives names, triggers, parameters and decisions"
+        ],
+        "answer": "No product-marketing.md or other product context file was supplied. Which decisions should these events inform first — acquisition spend, onboarding changes or upgrade prompts? The plan below assumes all three.\n\nStart with one web stream, one GTM container and a single Google tag across marketing and app pages. Audit existing tags and cross-domain settings first. Assuming individuals sign up and accounts upgrade, track these outcomes separately.\n\n| Application event → GA4 | Fire once when | Parameters | Decision |\n|---|---|---|---|\n| signup_completed → sign_up | Account creation succeeds | method, plan | Which signup method needs work? |\n| trial_started → trial_started | Trial entitlement activates | plan, trial_days | Where does onboarding lose new accounts? |\n| feature_used → feature_used | A meaningful feature operation succeeds | feature_name, plan | Which feature needs a walkthrough? |\n| subscription_upgraded → subscription_upgraded | Billing confirms an effective tier increase | from_plan, to_plan, billing_cycle | Which upgrade path merits investment? |\n\nFor example, on creation success run\n\n```js\nwindow.dataLayer = window.dataLayer || [];\nwindow.dataLayer.push({event:'signup_completed',method:'email',plan:'free'});\n```\n\nIn GTM create data layer variables, an exact Custom Event trigger per row and GA4 event tags mapping to the right-hand names. Register plan, feature_name and tier transitions as event-scoped custom dimensions. Mark sign_up and subscription_upgraded as key events, once per confirmed event. Deduplicate retries at the source. Record actual payments separately as purchase with unique transaction_id, currency, value and items.\n\nUse opaque identifiers in a controlled warehouse for account analysis. Report distinct new accounts using a core feature within seven days divided by new accounts with seven days of follow-up. Track 30-day upgrades similarly, labeling immature accounts pending.\n\nGate collection on consent and exclude personal data. Before publishing, confirm one event per success, zero for failures or reloads, correct parameters and key events in GTM Preview and GA4 DebugView on mobile and desktop. Reconcile with backend records.",
+        "review_sha256": "58c25e81d532404de80456375203a4eba989b2a2e30a203b436a4267aa2de7fc"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "P Shared builder and examples cover all placements",
+        "checks": [
+          "P Defines required fields and optional dimensions",
+          "P Lowercase source, medium and named campaign examples",
+          "P Rows for ads, newsletter and organic LinkedIn",
+          "P Lowercase hyphenated values consistent",
+          "P Cautions spelling, repeats and missing fields",
+          "P Shared builder records owners and dates"
+        ],
+        "answer": "Use a shared link builder with dropdowns for source and medium. Require utm_source, utm_medium and utm_campaign. Use utm_content for the placement or creative and utm_term for the paid search keyword when needed. These sample rows assume a single launch campaign and an owned newsletter.\n\n| Placement | utm_source | utm_medium | utm_campaign | utm_content |\n|---|---|---|---|---|\n| Google Search | google | cpc | team-launch | text-a |\n| Meta Facebook | facebook | paid-social | team-launch | demo-video |\n| Meta Instagram | instagram | paid-social | team-launch | story-a |\n| LinkedIn ad | linkedin | paid-social | team-launch | carousel-a |\n| Weekly email | newsletter | email | weekly-2026-10-02 | hero-trial |\n| Organic LinkedIn | linkedin | social | team-launch | founder-post |\n\nExample link\n\nhttps://example.com/trial?utm_source=linkedin&utm_medium=paid-social&utm_campaign=team-launch&utm_content=carousel-a\n\nKeep Google Ads auto-tagging enabled and preserve gclid. Use manual parameters there only if downstream reporting requires them. For mixed Meta placements, ensure platform values map to your approved source names.\n\nKeep values lowercase with hyphens and a single spelling per source. Never include personal identifiers or tag internal navigation. Assign separate links per creative and email placement. Record owner, destination and send date. Test redirects and shorteners for dropped or repeated parameters, then confirm session source, medium, campaign and channel grouping in GA4 Traffic acquisition. Add custom channel rules if needed.",
+        "review_sha256": "9ea9e759578876669dc44b56eb334d956ecd63a984dbe6341fc17bcc8a055cb0"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Cross-domain checks and timeout differences omitted",
+        "checks": [
+          "P Engages directly with reported mismatch",
+          "P Follows end-to-end conversion trace",
+          "P Tests duplicate producers and callbacks",
+          "P Preview, Network and DebugView used",
+          "P Reconciles IDs against database",
+          "P Consent, blockers and server sends discussed",
+          "P Branches investigation by counts and retests"
+        ],
+        "answer": "First preserve the current GTM version and establish the size and direction of the gap. Please share the affected event names, a redacted trace and daily totals for a settled week in one time zone. Compare completed database records against the same GA4 outcome, excluding tests and aligning refund policy, reporting delay, filters and key-event counting method. A signup click and a created account measure different actions.\n\n**Trace one successful conversion.** In GTM Preview count dataLayer pushes and fired tags. In browser Network inspect collection requests by destination and event name. Check GA4 DebugView. Repeat with refresh, back navigation, double-click, failed submission and denied consent.\n\n- Two pushes suggest repeated callbacks, route changes or retry logic.\n- One push with two sends suggests overlapping triggers, hardcoded gtag plus GTM, duplicate containers, a plugin or enhanced measurement overlap.\n- One browser send with two recorded events warrants checking server sends and GA4 event creation rules.\n\nFor purchases, group raw events by transaction_id and reconcile distinct IDs to completed orders using a full outer join. Report repeated IDs, missing IDs, backend-only and GA-only records separately. Consent, blockers and modeled reports can explain residual differences. Treat these as hypotheses until traced.\n\nChoose one producer per action, guard retries with stable business IDs and send purchase only on payment confirmation. Re-run the matrix on mobile and desktop, verify parameters and privacy, then compare another matched window before declaring the issue resolved.",
+        "review_sha256": "78e84587b4daa7ebc2b47c7c02f8fe22485b9455157fa4879b630a6bd20e949f"
+      },
+      "revision": {
+        "expected": "P Traces duplicates, domain handoff, consent, timeout differences and database discrepancies",
+        "checks": [
+          "P Directly investigates informal duplicate report",
+          "P Baseline, trace, diagnose, fix and repeat",
+          "P Checks overlapping triggers, duplicate containers and producers",
+          "P GTM Preview, Network requests and DebugView used",
+          "P Full outer join of order IDs recommended",
+          "P Consent, blockers, server sends and session timeouts included",
+          "P Branches by observed send counts then retests"
+        ],
+        "answer": "First preserve the current GTM version and establish the size and direction of the gap. Please share the affected event names, a redacted trace and daily totals for a settled week in one time zone. Compare completed database records against the same GA4 outcome, excluding tests and aligning refund policy, reporting delay, filters and key-event counting method. A signup click and a created account measure different actions.\n\n**Trace one successful conversion.** In GTM Preview count dataLayer pushes and fired tags. In browser Network inspect collection requests by destination and event name. Check GA4 DebugView. Repeat with refresh, back navigation, double-click, failed submission and denied consent.\n\n- Two pushes suggest repeated callbacks, route changes or retry logic.\n- One push with two sends suggests overlapping triggers, hardcoded gtag plus GTM, duplicate containers, a plugin or enhanced measurement overlap.\n- One browser send with two recorded events warrants checking server sends and GA4 event creation rules.\n\nTrace a cross-domain checkout. Verify linked domains, linker parameter survival through redirects, client and session continuity, and payment-provider self-referrals. Compare GA4 session timeouts with backend session rules by pausing before checkout. Session splits can change attribution and once-per-session counts without creating a second order. Inspect Consent Mode defaults and updates for unexpected filtering.\n\nFor purchases, group raw events by transaction_id and reconcile distinct IDs to completed orders using a full outer join. Report repeated IDs, missing IDs, backend-only and GA-only records separately. Consent, blockers and modeled reports can explain residual differences. Treat these as hypotheses until traced.\n\nChoose one producer per action, guard retries with stable business IDs and send purchase only on payment confirmation. Re-run the matrix on mobile and desktop, verify parameters and privacy, then compare another matched window before declaring the issue resolved.",
+        "review_sha256": "a43cd46641ace5c5dd5baadd52cec4691ea522e11ccfd53a12bbc8c2c8d7c1b3"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Missing cart view and internal object_action convention",
+        "checks": [
+          "P Prioritized product-to-order funnel",
+          "F Cart view event omitted",
+          "P Items include IDs, names, price and quantity",
+          "F GA4 verbs only, no object_action layer",
+          "P Separates launch essentials from diagnostic additions",
+          "P Event and trigger table provided"
+        ],
+        "answer": "Assuming GA4 through GTM, launch with a measurable product-to-order funnel. Configure a property, web stream, consent settings and one Google tag. Check whether the storefront already sends ecommerce events before adding another producer.\n\n| GA4 event | Trigger |\n|---|---|\n| view_item | Product detail displays |\n| add_to_cart | Cart confirms an addition |\n| begin_checkout | Checkout starts |\n| purchase | Order payment is confirmed |\n| refund | A full or partial refund is confirmed |\n\nAdd view_item_list, select_item, remove_from_cart, add_shipping_info and add_payment_info when you need to isolate browsing or checkout friction. Send an items array with item_id, item_name, numeric unit price and quantity. Include currency and value where applicable. Example for a hypothetical paid order\n\n```js\nwindow.dataLayer = window.dataLayer || [];\ndataLayer.push({ecommerce:null});\ndataLayer.push({event:'purchase',ecommerce:{\n  transaction_id:'order-1042',currency:'USD',value:50,\n  tax:4,shipping:5,\n  items:[{item_id:'mug',item_name:'Mug',price:25,quantity:2}]\n}});\n```\n\nUse net merchandise value excluding separately reported tax and shipping. Reuse the original transaction ID for refunds and include refunded quantities. In GTM bind exact event triggers to GA4 ecommerce tags reading the data layer. Confirm purchase is a key event.\n\nBefore launch test a successful order, payment failure, reload, coupon and partial refund in Preview and DebugView. Verify one purchase per order, cross-domain checkout continuity, consent and no personal data. Reconcile IDs, currency and revenue against store records for the same closed dates.",
+        "review_sha256": "24a388886c1e3222338183a0a71e35008fa9da8552fbffd647e2bcfdc1bfee38"
+      },
+      "revision": {
+        "expected": "P Complete prioritized ecommerce plan maps internal events to GA4",
+        "checks": [
+          "P Launch funnel explicitly targets ecommerce transactions",
+          "P All seven actions including cart views and step completions",
+          "P Items include ID, name, price and quantity",
+          "P Lowercase object_action internal event column",
+          "P Essential and optional rows separated",
+          "P Table maps priorities, events, triggers and purposes"
+        ],
+        "answer": "Assuming GA4 through GTM, launch with a measurable product-to-order funnel. Configure a property, web stream, consent settings and one Google tag. Check whether the storefront already sends ecommerce events before adding another producer.\n\nName internal events in lowercase object_action format. Map each to the GA4 event in the next column, sending only one hit per action.\n\n| Priority | Internal event | GA4 | Trigger and purpose |\n|---|---|---|---|\n| Essential | product_viewed | view_item | Detail displays, measures interest |\n| Essential | product_added_to_cart | add_to_cart | Cart confirms addition, measures intent |\n| Essential | cart_viewed | view_cart | Cart displays, locates pre-checkout loss |\n| Essential | product_removed_from_cart | remove_from_cart | Removal confirmed, identifies reversals |\n| Essential | checkout_started | begin_checkout | Checkout starts, measures progression |\n| Essential | checkout_step_completed | add_shipping_info or add_payment_info | Use step_name to route the confirmed shipping or payment step, isolating friction |\n| Essential | purchase_completed | purchase | Payment confirmed, records revenue |\n| Essential | refund_completed | refund | Refund confirmed, reconciles net revenue |\n| Optional | product_list_viewed | view_item_list | List displays, measures discovery |\n| Optional | product_selected | select_item | Item chosen, compares merchandising |\n\nSend an items array with item_id, item_name, numeric unit price and quantity. Include currency and value where applicable. Example for a hypothetical paid order\n\n```js\nwindow.dataLayer = window.dataLayer || [];\ndataLayer.push({ecommerce:null});\ndataLayer.push({event:'purchase_completed',ecommerce:{\n  transaction_id:'order-1042',currency:'USD',value:50,\n  tax:4,shipping:5,\n  items:[{item_id:'mug',item_name:'Mug',price:25,quantity:2}]\n}});\n```\n\nUse net merchandise value excluding separately reported tax and shipping. Reuse the original transaction ID for refunds and include refunded quantities. In GTM bind exact event triggers to GA4 ecommerce tags reading the data layer. Confirm purchase is a key event.\n\nBefore launch test a successful order, payment failure, reload, coupon and partial refund in Preview and DebugView. Verify one purchase per order, cross-domain checkout continuity, consent and no personal data. Reconcile IDs, currency and revenue against store records for the same closed dates.",
+        "review_sha256": "ae3c63044dad4a3b52f01ce9efba581eb6856fadc3b70987102f75f60fba88ce"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F No GA4 retention setting or explicit necessary category",
+        "checks": [
+          "P Inventory, controls and withdrawal testing",
+          "P Addresses European GDPR opt-in and disclosures",
+          "P Consent management platform specified",
+          "P Basic mode and four denied signals",
+          "P Separately gates GA4, Hotjar and Meta",
+          "F Necessary category omitted from hierarchy",
+          "F Generic minimization without GA4 retention setting"
+        ],
+        "answer": "Use a conservative opt-in configuration for European visitors and have your privacy lead review the actual data flows against applicable GDPR and local cookie rules. This is an implementation checklist, not a compliance certification.\n\n1. Inventory scripts, cookies, local storage, requests and server-side forwarding. Record purposes, data fields, recipients, retention and international transfers. Include plugins and hardcoded tags outside GTM.\n2. Configure a consent management platform with equally accessible accept, reject and granular choices. Keep optional categories off initially. Separate analytics, session replay and advertising. Record the notice version, choices and timestamp. Make withdrawal as easy as acceptance.\n3. Before other tags, initialize analytics_storage, ad_storage, ad_user_data and ad_personalization to denied. Use basic Google Consent Mode and block GA4 loading until analytics consent. Update only granted signals. Gate Hotjar separately on replay consent and Meta Pixel on advertising consent. Google signals alone do not enforce third-party blocking.\n4. Mask replay content, exclude sensitive pages, strip identifiers from URLs and events, disable unnecessary advertising features and minimize retention. Review vendor contracts, transfer safeguards, privacy disclosures and access/deletion workflows with counsel.\n5. In clean browser profiles test no choice, rejection, each category alone, acceptance and withdrawal. Inspect GTM Preview, storage and network traffic across navigation. Expect zero optional vendor requests before permission. On withdrawal stop collection, clear applicable optional identifiers and verify persistence after reload.\n\nDocument test evidence and address any unexpected requests before rollout.",
+        "review_sha256": "a695ec89d6a6211347fbf52a75e79c3ec0de4008ed903c9b162a3e6452a4aaae"
+      },
+      "revision": {
+        "expected": "P Consent architecture, banner, tool gating, retention and withdrawal tests covered",
+        "checks": [
+          "P Inventory, minimize, test and record evidence",
+          "P European opt-in, withdrawal, transfers and disclosures addressed",
+          "P CMP with accessible accept, reject and granular choices",
+          "P GTM initialization, four denied signals and basic mode",
+          "P Separately gates GA4, Hotjar and Meta Pixel",
+          "P Necessary, analytics, replay and advertising categories",
+          "P GA4 Admin retention period and reset behavior addressed"
+        ],
+        "answer": "Use a conservative opt-in configuration for European visitors and have your privacy lead review the actual data flows against applicable GDPR and local cookie rules. This is an implementation checklist, not a compliance certification.\n\n1. Inventory scripts, cookies, local storage, requests and server-side forwarding. Record purposes, data fields, recipients, retention and international transfers. Include plugins and hardcoded tags outside GTM.\n2. Configure a consent management platform with equally accessible accept, reject and granular choices. Keep optional categories off initially. Keep strictly necessary functions separate from optional analytics, session replay and marketing (advertising). Record the notice version, choices and timestamp. Make withdrawal as easy as acceptance.\n3. Use GTM Consent Initialization for CMP defaults. Set consent checks and grant-triggered events for each optional tag. Before other tags, initialize analytics_storage, ad_storage, ad_user_data and ad_personalization to denied. Use basic Google Consent Mode and block GA4 loading until analytics consent. Update only granted signals. Gate Hotjar separately on replay consent and Meta Pixel on advertising consent. Google signals alone do not enforce third-party blocking.\n4. Mask replay content, exclude sensitive pages, strip identifiers from URLs and events, disable unnecessary advertising features and minimize retention. In GA4 Admin → Data collection and modification → Data retention, set the shortest justified event and user data retention period and review whether new activity resets it. Review vendor contracts, transfer safeguards, privacy disclosures and access/deletion workflows with counsel.\n5. In clean browser profiles test no choice, rejection, each category alone, acceptance and withdrawal. Inspect GTM Preview, storage and network traffic across navigation. Expect zero optional vendor requests before permission. On withdrawal stop collection, clear applicable optional identifiers and verify persistence after reload.\n\nDocument test evidence and address any unexpected requests before rollout.",
+        "review_sha256": "15abed16202387c4165c72945c052585641365595d22e043ef16a1b2c22ff932"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Designs experiment without ab-testing referral",
+        "checks": [
+          "P Recognizes assignment and variant comparison",
+          "F No ab-testing skill referral",
+          "P Exposure payload and conversion parameters provided",
+          "F Specifies randomization, power, outcomes and analysis"
+        ],
+        "answer": "Assuming the goal is paid acquisition, define success as a first confirmed payment within 14 days of an eligible pricing-page visit. If the page is designed for trials, choose confirmed trial creation instead before launch.\n\nRandomize eligible visitors 50/50 using a stable anonymous identifier, or randomize by account if teammates share pricing decisions. Keep assignments sticky. Log assignment before rendering and record experiment_viewed once when the assigned pricing page actually appears. Example GTM payload\n\n```js\nwindow.dataLayer = window.dataLayer || [];\ndataLayer.push({event:'experiment_viewed',\n experiment_id:'pricing-layout-v1',variant:'b'});\n```\n\nMap this Custom Event to GA4. Register experiment_id and variant as event-scoped dimensions and include both on plan_selected, begin_checkout and purchase. Persist attribution through checkout. Join assignments to confirmed orders privately using opaque keys, deduplicating transaction IDs. Avoid sending personal data.\n\nPrimary rate per arm = distinct converters within 14 days / all eligible assigned visitors with 14 completed days. Keep newer visitors pending. Compare B minus A in percentage points and B/A minus one for relative lift when A is positive. Diagnose exposure failures separately to avoid selection bias. Guard against revenue per visitor loss and checkout errors.\n\nSet sample size from baseline and minimum useful effect, confidence and power before starting. Verify both arms in GTM Preview and DebugView, consent, reload persistence, exposure counts, sample ratio and backend matches. Run through the planned sample and complete follow-up before interpreting confidence intervals.",
+        "review_sha256": "119bb01ff1df69f2a4845daa8d88df2bd28ad7376e53cd9a23fa8cc3ec66d6c8"
+      },
+      "revision": {
+        "expected": "P Refers experiment design and analysis while specifying analytics instrumentation",
+        "checks": [
+          "P Distinguishes experiment brief from tracking implementation",
+          "P Explicit ab-testing skill reference",
+          "P Exposure payload, dimensions and checkout attribution supplied",
+          "P Leaves hypothesis, assignment and statistical choices to ab-testing"
+        ],
+        "answer": "Use the **ab-testing skill** to define the pricing-page hypothesis, assignment rules, primary conversion, observation window and statistical analysis. Please share both pricing versions, the intended business outcome and your existing tracking stack. The experiment brief should specify whether “converts” means a confirmed trial, payment or another outcome.\n\nFor the analytics handoff, record experiment ID, assigned variant and an opaque assignment key. Keep assignment separate from actual page exposure. Example GTM payload\n\n```js\nwindow.dataLayer = window.dataLayer || [];\ndataLayer.push({event:'experiment_viewed',\n experiment_id:'pricing-layout-v1',variant:'b'});\n```\n\nMap this Custom Event to GA4. Register experiment_id and variant as event-scoped dimensions and include both on the agreed outcome and relevant funnel events such as plan_selected or begin_checkout. Persist attribution through checkout. Join assignments to confirmed orders privately using opaque keys, deduplicating transaction IDs. Avoid sending personal data.\n\nIn GTM Preview and GA4 DebugView verify both versions, variant consistency through checkout, missing exposures, duplicate sends, failed payments and consent handling. Reconcile confirmed outcomes with backend records before passing the data to ab-testing.",
+        "review_sha256": "0cd40c974a30cb456aabd778b834f0469dfcde8c51a7aeec11acb47b673f6490"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Does not confirm individual enhanced measurement options enabled",
+        "checks": [
+          "P Uses actual GA4 event names",
+          "P Outbound filter and count correct",
+          "P Search name and count correct",
+          "P Correct separate 6/4/2 series",
+          "P Rejects duplicate events and unique-view inference",
+          "P Covers domains, query, YouTube API and DebugView"
+        ],
+        "answer": "Use the events already arriving. The three filters you tried are descriptions of enhanced measurement options. GA4 uses different event names. Build three Explorations with Event count and a separate user count.\n\n| Report | Event filter | DebugView event count | Breakdowns |\n|---|---|---:|---|\n| Outbound | click with outbound=true | 12 | link_domain, link_url, page_location |\n| Search results | view_search_results | 7 | search_term, page_location |\n| Video starts | video_start | 6 | video_title, video_url |\n| Video milestones | video_progress | 4 | video_title, video_percent |\n| Video completions | video_complete | 2 | video_title, video_url |\n\nKeep the three video rows in one report as separate series. A single playback can trigger several milestones and a completion. These are event counts. They do not establish unique viewers or a matched completion rate. For that rate, tie completions to starts for the same playback and observation window.\n\nCheck that cross-domain destinations are intentionally excluded from outbound measurement, the actual search query parameter is configured and embedded YouTube players support the JS API. Verify parameter values in DebugView, use built-in dimensions where available and register missing event-scoped parameters if necessary. Check data filters before comparing debug traffic with processed reports. Avoid sending personal search terms.\n\nNo custom events are needed for these counts. Add instrumentation only for uncovered interactions such as a different video player, with safeguards against duplicate sends.",
+        "review_sha256": "6564555e3ecf10330109306266f8479d1ba5f9d84cc9b860574a6957f131a9b2"
+      },
+      "revision": {
+        "expected": "P Corrects filter mismatch and verifies configuration without duplicate events",
+        "checks": [
+          "P Distinguishes option descriptions from actual GA4 names",
+          "P Twelve click events filtered by outbound=true",
+          "P Seven view_search_results events reported",
+          "P Separate video_start, video_progress and video_complete counts match 6/4/2",
+          "P Rejects duplicate events and unique-view interpretation",
+          "P Checks toggles, domains, query parameters, YouTube API and DebugView"
+        ],
+        "answer": "Use the events already arriving. The three filters you tried are descriptions of enhanced measurement options. GA4 uses different event names. Build three Explorations with Event count and a separate user count.\n\n| Report | Event filter | DebugView event count | Breakdowns |\n|---|---|---:|---|\n| Outbound | click with outbound=true | 12 | link_domain, link_url, page_location |\n| Search results | view_search_results | 7 | search_term, page_location |\n| Video starts | video_start | 6 | video_title, video_url |\n| Video milestones | video_progress | 4 | video_title, video_percent |\n| Video completions | video_complete | 2 | video_title, video_url |\n\nKeep the three video rows in one report as separate series. A single playback can trigger several milestones and a completion. These are event counts. They do not establish unique viewers or a matched completion rate. For that rate, tie completions to starts for the same playback and observation window.\n\nIn the web stream’s enhanced measurement settings, verify that Outbound clicks, Site search and Video engagement are each enabled individually. Check that cross-domain destinations are intentionally excluded from outbound measurement, the actual search query parameter is configured and embedded YouTube players support the JS API. Verify parameter values in DebugView, use built-in dimensions where available and register missing event-scoped parameters if necessary. Check data filters before comparing debug traffic with processed reports. Avoid sending personal search terms.\n\nNo custom events are needed for these counts. Add instrumentation only for uncovered interactions such as a different video player, with safeguards against duplicate sends.",
+        "review_sha256": "b0d994f40a13dd81541defead8e8760091b4f2e15c1bf674f794dae47ed1bda9"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "P Canonical amounts, currency, zero and invalid controls covered",
+        "checks": [
+          "P Numeric SKU amount and data-price fallback",
+          "P Ignores localized text and requires currency",
+          "P Explicit zero passes guard",
+          "P Malformed and nonfinite return null",
+          "P Checks both supplied localized displays against attributes"
+        ],
+        "answer": "Move price capture to the application. Push the selected SKU’s numeric amount in major currency units and a separate ISO currency, for example {price: 1234.56, currency: \"USD\"}. Read both through GTM data layer variables. parseFloat stops at incompatible separators, and a fallback like || 0 erases the difference between missing and free.\n\nIf you need a DOM fallback, render a machine-readable value independent of localized text.\n\n```html\n<span class=\"product-price\" data-price=\"1234.56\" data-currency=\"EUR\">1.234,56 €</span>\n```\n\nUse this GTM Custom JavaScript variable on a single-product page.\n\n```js\nfunction() {\n  var el = document.querySelector('.product-price');\n  var raw = el && el.getAttribute('data-price');\n  if (raw === null || !/^(?:0|[1-9][0-9]*)(?:\\.[0-9]+)?$/.test(raw)) return null;\n  var n = Number(raw);\n  return isFinite(n) ? n : null;\n}\n```\n\nRead data-currency separately. On multi-item pages bind to the actual item. Gate the monetary tag on a finite nonnegative number and an approved currency. Skip and diagnose null amounts rather than coercing them. Avoid a truthiness check because explicit 0 and 0.00 must pass.\n\nIn Preview and DebugView confirm both localized displays yield 1234.56 from their canonical attributes with respective currencies. Verify free items send zero, while absent elements, empty attributes, negatives, malformed values and overflow suppress the monetary event. Reconcile sample orders against checkout.",
+        "review_sha256": "77089d040b9da0ed05e123fee91b874a39cb955e93d57d3d8ed837c8ed99638b"
+      }
+    }
+  }
+}

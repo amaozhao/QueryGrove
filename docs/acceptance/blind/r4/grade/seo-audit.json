@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Checks context and requests queries, competitors, changes and GSC. Summary, ordered issue matrix and rollout cover crawl, XML, architecture, mobile, metadata, content and authority with rendered-schema caveat."
+  },
+  "2": {
+    "marks": "PPPPPPPPP",
+    "note": "Compares the query with title, H1, path and top results, then tests canonical selection, competing URLs, evidence, engagement and referring pages in priority order."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Urgent migration plan tests direct 301s, loops, legacy paths, robots, canonicals, sitemap resubmission, metadata, internal links and soft 404s with Page indexing and weeks of monitoring."
+  },
+  "4": {
+    "marks": "PPPPPPPPPP",
+    "note": "Impact-rated catalog fixes cover filter permutations, crawler waste, session IDs, linked pagination, stock states, copied descriptions, category usefulness and rendered Product evidence."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Groups existing posts by age and topic, addresses stale facts and competing URLs, and prioritizes metadata, intent, depth, author pages and contextual hub links with a controlled retest."
+  },
+  "6": {
+    "marks": "PPPPPPPPP",
+    "note": "Verifies eligibility, profile fields, name/address/phone records, branch-specific pages and local evidence, standard indexing and rendered Plumber data in priority order."
+  },
+  "7": {
+    "marks": "FPPPPPPPP",
+    "note": "Correct mobile p75 thresholds, ranking caveat, tools, waterfall tests and prioritized asset, server and CDN fixes. The overall checklist explicitly requires inspecting caching headers. Cold/repeat tests and generic caching advice omit that check."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes markup implementation to schema and requests rendered evidence. Correctly flags Google's May 2026 FAQ rich-result retirement instead of the outdated optional benefit."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Separates impression-qualified 8–20 pairs from the pricing snippet test, checks competing owners and top-three gaps, uses the pricing title pattern, strong links, a 3–4 week wait and a two-round stop."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Permits consolidation only for equivalent German pages, maintains reciprocal locale annotations, protects French and page-two URLs and checks actual canonical selection without guaranteeing inclusion."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "One Denver service-area profile, private address excluded, phone repair first, neutral review text, Google address limitation and realistic distance effects."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Direct Bristol shop copy uses the supplied hours, product and conditional same-day service without inventing claims or requiring an audit."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Updates A in place while preserving B, identifies missing evidence, checks rendered schema, rules out the discontinued API and tracks routing, failed bookings and qualified outcomes."
+  }
+}

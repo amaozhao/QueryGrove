@@ -1,0 +1,42 @@
+{
+  "site": "academy.example", "as_of": "2026-12-28",
+  "targets": [
+    {"country":"DE","language":"de","engine":"google","device":"all"},
+    {"country":"AT","language":"de","engine":"google","device":"all"}
+  ],
+  "keywords": [{"task":"reading","query":"Noten lesen lernen"}],
+  "topics": [
+    {"task":"reading","need":"Learn to read music without an instrument","format":"article","coverage":"gap",
+     "history":"clear","inventory":"Synthetic empty course site and schedule","location_independent":true,
+     "criteria":["examples","answer key"],"difference":"Practice with a worked answer",
+     "deliverable":"Three questions with solutions","asset_plan":"Draw original examples","next_step":"Try the exercise"}
+  ],
+  "records": [
+    {"id":"D1","task":"reading","kind":"question","country":"DE","country_basis":"explicit_location",
+     "country_proof":"Fictional learner explicitly describes a course in Germany","verified":true,
+     "match":"direct","access":"original","locator":"Initial question","text":"How can I check my answers?",
+     "url":"https://community.example/notes/1","date":"2026-12-01","checked":"2026-12-28",
+     "publisher":"community.example","channel":"support"},
+    {"id":"U1","task":"reading","kind":"question","country":"UNKNOWN","verified":true,
+     "match":"direct","access":"original","locator":"Original post","text":"How to practise sight reading?",
+     "url":"https://forum.example/posts/2","date":"2026-12-05","checked":"2026-12-28"}
+  ],
+  "alternatives":[
+    {"task":"reading","country":"DE","market_proof":"Example of a German school curriculum",
+     "url":"https://library.example/course","locator":"Chapter 1","proof":"Exercises without solutions",
+     "access":"original","verified":true,"checked":"2026-12-28","covers":["examples"],"missing":["answer key"]}
+  ],
+  "metrics": [
+    {"country":"DE","language":"de","engine":"google","device":"all","query":"Noten lesen lernen",
+     "provider":"Synthetic provider","reference":"example-1","verified":true,"checked":"2026-12-28",
+     "period":"12 full months through November 2026","snapshot":"2026-11","match":"exact",
+     "volume":120,"kd":34,"kd_kind":"organic","kd_scale":100},
+    {"country":"AT","language":"all","engine":"google","device":"all","query":"Noten lesen lernen",
+     "provider":"Synthetic planning export","reference":"example-2","verified":true,"checked":"2026-12-28",
+     "period":"12 full months through November 2026","snapshot":"2026-11","match":"close_variants",
+     "volume":"10 – 100","kd":85,"kd_kind":"advertising","kd_scale":100}
+  ],
+  "import_scope":{"provider":"Synthetic scoped export","reference":"example-3","verified":true,
+    "checked":"2026-12-28","snapshot":"2026-11","period":"last 12 months","country":"DE",
+    "language":"de","device":"all","engine":"google","match":"exact"}
+}

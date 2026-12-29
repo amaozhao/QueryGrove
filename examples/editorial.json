@@ -1,0 +1,32 @@
+{
+  "site": "https://example.org/library/",
+  "items": [
+    {
+      "key": "edition-guide",
+      "stage": "local",
+      "revision": "edition-v2",
+      "title": "怎样核对同一本书的不同版次",
+      "intent": "对照版权页判断版次",
+      "url": "https://example.org/library/editions/",
+      "checks": {
+        "S01": {"status":"pass","evidence":{"question":"读者需要确认自己手中的版次","comparison":"目录只列书名和语言，现有草稿索引没有版权页对照"}},
+        "S02": {"status":"pass","evidence":{"sources":"两份获准书目记录 A 和 B 的版权页","answer":"第 2 段对照版次与印次，示例使用虚构书名"}},
+        "S03": {"status":"pass","evidence":{"topic":"标题、首段都写版次核对","wording":"相关词印次只用于第 2 节的差异说明"}},
+        "S04": {"status":"pass","evidence":{"title":"怎样从版权页判断版次","description":"对照版次、印次与语言，找出同名书的差异。"}},
+        "S05": {"status":"pass","evidence":{"slug":"editions 位于 library 目录，未占用已有公开路径"}},
+        "S06": {"status":"pass","evidence":{"heading":"页面模板提供一个主标题","outline":"正文按查看版权页、辨别印次两个 H2 展开"}},
+        "S07": {"status":"pass","evidence":{"context":"核对语言段落中的书目入口指向目录的版本区"}},
+        "S08": {"status":"na","reason":"逐处核对全文，唯一链接指向本站目录"},
+        "S09": {"status":"na","reason":"本站允许纯文字指南，逐段核查无插图或封面"},
+        "S10": {"status":"pass","evidence":{"social":"本站无独立分享图片，标题和摘要按文稿字段继承","author_date":"稿件署名为示例编辑部，未设置虚构发布日期"}}
+      },
+      "hrefs": ["../catalog/#editions"],
+      "links": [
+        {"href":"../catalog/#editions","anchor":"核对书目版本","final":"https://example.org/library/catalog/#editions","http":200,
+         "checked":"2026-12-27","method":"合成夹具","visible":true,"soft_404":false,"matches":true,
+         "fragment_found":true,"proof":"模拟目录页含 editions 锚点和版次对照表"}
+      ],
+      "images":{"required":false,"count":0}
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "site": "lessons.example",
+  "language": "en",
+  "as_of": "2026-12-28",
+  "roots": [{"term":"accessible sheet music","lenses":["learning"]}],
+  "topics": [{
+    "task":"practice","root":"accessible sheet music",
+    "need":"Compare two notation settings for legibility on a small screen",
+    "location_independent":true,"coverage":"gap","format":"article","history":"clear",
+    "inventory":"Synthetic example. Empty library, no planned or declined lessons.",
+    "criteria":["contrast","staff spacing"],
+    "difference":"Compare the same passage at fixed zoom with controlled spacing",
+    "deliverable":"An accessible side-by-side practice sheet",
+    "asset_plan":"Render two versions of an original four-bar exercise",
+    "next_step":"Try the reading exercise"
+  }],
+  "records":[
+    {"id":"Q1","task":"practice","kind":"question","publisher":"library.example",
+     "channel":"community","date":"2026-12-21","country":"UNKNOWN",
+     "text":"A student cannot read low-contrast scores on a tablet.",
+     "public_title":"How to read low contrast scores on a tablet",
+     "url":"https://forum.library.example/questions/42","locator":"Opening post",
+     "checked":"2026-12-28","access":"original","verified":true,"match":"direct"},
+    {"id":"Q2","task":"practice","kind":"request","publisher":"notation.example",
+     "channel":"support","date":"2026-11-11","country":"UNKNOWN",
+     "text":"A reader needs more space between staves without increasing zoom.",
+     "public_title":"Staff spacing without zoom",
+     "url":"https://notation.example/requests/5","locator":"Initial request",
+     "checked":"2026-12-28","access":"original","verified":true,"match":"direct"}
+  ],
+  "alternatives":[
+    {"task":"practice","url":"https://manual.example/accessibility","locator":"Display controls",
+     "covers":["contrast"],"missing":["staff spacing"],"proof":"Contrast slider described, spacing not discussed.",
+     "checked":"2026-12-28","access":"original","verified":true}
+  ]
+}

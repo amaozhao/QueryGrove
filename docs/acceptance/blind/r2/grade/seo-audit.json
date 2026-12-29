@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "FPPPPFPPFPF",
+    "note": "Brief check, intake, ordered audit queue, sitemap sampling and rendered-schema caveat are present. H1 alone omits heading hierarchy. Scope and questions lack a summarized priority assessment, and issue rows lack distinct impact ratings alongside priority and evidence."
+  },
+  "2": {
+    "marks": "FPPPPPPPP",
+    "note": "Covers top-three intent, competition, authority, target metadata, competing URLs, index and canonical checks with ordered fixes. Overall misses a crawl-access check and a substantive user engagement assessment beyond search clicks and trials."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Urgent old-path inventory and direct 301 tests cover chains, soft errors, robots, canonicals, metadata, XML submission, navigation and Search Console exclusions. Allows weeks for recovery."
+  },
+  "4": {
+    "marks": "PPPPPPPPPP",
+    "note": "Rated fixes include bot-log segmentation, filter normalization, session removal, sequential links, category quality, duplicate copy, stock lifecycle and rendered Product validation."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Cohort and per-post audit identifies decay, competing URLs, topic hubs, links, author evidence, heading hierarchy, intent and depth. Prioritizes fixes with a controlled cluster retest."
+  },
+  "6": {
+    "marks": "FPPFPPPPP",
+    "note": "Checks branch eligibility, listings and contact consistency, local pages, indexing, internal links, contacts and location-level measurement. Missing local schema checks and the rendered-markup detection caveat."
+  },
+  "7": {
+    "marks": "PPPPPPPPP",
+    "note": "Separates reported delay from LCP and gives inclusive good CWV thresholds, ranking context, field and lab tools, mobile diagnosis and ordered server, asset, JavaScript and layout fixes."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes implementation to schema, requests visible questions and template details and correctly flags Google FAQ rich-result retirement in May 2026 instead of promising display."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Separates high-impression opportunities from pricing metadata only, checks competing URLs, compares three leaders, adds contextual links and retests after 3–4 weeks with a two-round stop."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Allows equivalent German copies to consolidate with reciprocal regional signals, preserves French and page-two canonicals and verifies selected URLs without promising indexing."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "One service-area base, private address protected, old number corrected first, neutral review request and explicit Google address requirement and distance limits."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Supplies concise shop copy with Bristol, commuter bikes, conditional same-day repair and exact hours. Prefatory notes add clutter but no unsupported claims or audit requirement."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Treats profile details as reported, seeks IDs and location evidence, updates only the moved practice, requires rendered checks, rejects retired Q&A API and tracks contact paths and bookings."
+  }
+}

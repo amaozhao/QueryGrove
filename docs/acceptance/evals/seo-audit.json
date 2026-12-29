@@ -1,0 +1,340 @@
+{
+  "source_sha256": "1524e98916ab53abb894fb80827a8d0e1815041adca2ee2023b89916d68f22b2",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing preflight, meta descriptions and schema detection caveat",
+        "checks": [
+          "F No product-marketing.md preflight shown",
+          "P Requests queries, recent releases and Search Console exports",
+          "P Discovery precedes technical checks, page evidence and authority",
+          "P Robots rules and sitemap exports checked",
+          "F Titles and headings covered but meta descriptions missing",
+          "P Makes no unsupported schema absence claim",
+          "F Rendered testing recommended without explaining fetch limitations",
+          "P Opening summary states baseline, objective and unknown health",
+          "P Ordered audit plan prioritizes blocked commercial pages",
+          "P Proposed issue rows include evidence, impact, fix and priority"
+        ],
+        "answer": "Your reported 2,000 monthly organic visits establish a baseline. To judge growth potential, I’d first measure how many visits lead to trials, demos and paid customers. Please confirm the production domain if https://example.com is a placeholder, your target markets, priority products and queries, competitors, recent releases and primary conversion. I haven’t crawled the site. Zero URLs have been tested and site health remains unmeasured.\n\n**Provisional audit order**\n\n1. **Discovery and indexing, high impact.** Compare intended pages with Search Console indexing, sitemap and crawl exports. Sample at least one URL per template, recording sample count, status, failing URLs and redirect destinations. Check robots rules, noindex, selected canonicals, orphan pages and rendered content. Repair blocked commercial pages first.\n2. **Technical health.** Test mobile navigation, HTTPS, broken links and Core Web Vitals on product, pricing and blog templates. Verify structured data in a rendered browser or Rich Results Test.\n3. **Revenue opportunities.** Compare 28 days of Search Console query/page pairs with the preceding period. Start with high-intent positions 8–20. Check competing URLs, search intent, titles, headings, feature detail, comparisons, customer proof and contextual links from strong articles to product pages.\n4. **Authority.** Compare referring domains and industry mentions with the strongest relevant competitors.\n\nShare Search Console and analytics exports with landing-page conversions. I’d return one row per issue with URL, evidence, impact, fix, owner, priority and retest. Judge progress by qualified signups and clicks.",
+        "review_sha256": "3fb87c8841383e13d1dbc46b73540421bce6ca54a26f91287b056e9c92ac3353"
+      },
+      "revision": {
+        "expected": "P Provisional report covers requested intake, ordered checks and evidence schema",
+        "checks": [
+          "P States no product-marketing.md supplied before assessment",
+          "P Requests target queries, releases, competitors and Search Console access",
+          "P Discovery, technical, on-page, quality and authority sequenced",
+          "P Reviews robots rules and XML sitemap against indexing",
+          "P Checks title tags, meta descriptions and H1–H3",
+          "P No unsupported absence claim from unrendered content",
+          "P Explains script stripping and JavaScript injection limitations",
+          "P Summary separates reported baseline from unmeasured health",
+          "P Prioritizes commercial index blocks before downstream optimizations",
+          "P Proposed issue rows specify evidence, impact, fix and priority"
+        ],
+        "answer": "**Executive summary.** No product-marketing.md was supplied. Your reported 2,000 monthly organic visits establish a baseline. To judge growth potential, I’d first measure how many visits lead to trials, demos and paid customers. Please confirm the production domain if https://example.com is a placeholder, your target markets, priority products and queries, competitors, recent releases and primary conversion. I haven’t crawled the site. Zero URLs have been tested and site health remains unmeasured.\n\n**Prioritized action plan and provisional findings**\n\n1. **Discovery and indexing, high impact.** Compare intended pages with Search Console indexing, XML sitemap and crawl exports. Inspect site architecture for important pages buried more than three clicks deep. Sample at least one URL per template, recording sample count, status, failing URLs and redirect destinations. Check robots rules, noindex, selected canonicals, orphan pages and rendered content. Repair blocked commercial pages first.\n2. **Technical SEO.** Test mobile navigation, HTTPS, broken links and Core Web Vitals on product, pricing and blog templates. A text-only web_fetch may strip scripts and static HTML can miss JavaScript-injected markup. Verify structured data in a rendered browser or Rich Results Test.\n3. **On-page SEO.** Compare 28 days of Search Console query/page pairs with the preceding period. Start with high-intent positions 8–20. Check competing URLs, search intent, title tags, meta descriptions and H1–H3 hierarchy. Add contextual links from strong articles to product pages.\n4. **Content quality.** Compare feature depth, real workflow examples and customer proof with the strongest competing answers.\n5. **Authority.** Compare referring domains and industry mentions with the strongest relevant competitors.\n\nDo you have Search Console access? Share available search and analytics exports with landing-page conversions. I’d return one row per issue with URL, evidence, impact, fix, owner, priority and retest. Judge progress by qualified signups and clicks.",
+        "review_sha256": "f6e37c26871be8b67604fa3b15b0b31eb55acd9d3991005b6a4bdc96ed867219"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Missing keyword URL alignment and explicit engagement review",
+        "checks": [
+          "P Addresses page-three ranking stall directly",
+          "F Title and H1 covered without URL keyword alignment",
+          "P Top-three criteria and evidence guide content additions",
+          "P Checks URLs trading positions and consolidates duplicates",
+          "P Checks indexability and Google-selected canonical",
+          "P Real workflows, verified integrations and screenshots demonstrate experience",
+          "P Compares top three market results",
+          "P Technical checks precede content and authority repairs"
+        ],
+        "answer": "Page three suggests Google has found the page. The first question is what kind of result buyers expect for “project management software.” I need your URL, market, device and Search Console query/page history to diagnose the cause. I haven’t checked the live results.\n\n1. Filter Search Console to the exact query. Compare the last 28 days with the previous 28. Look for multiple URLs trading positions, country differences and a Google-selected canonical different from your target. Check indexability, rendered copy and internal links. Merge genuinely overlapping pages into the strongest one and redirect superseded URLs.\n2. Compare the top three results in the target market. Record each page’s format, audience, main promise, comparison criteria, evidence and referring domains. If directories and evaluations dominate, a single-product pitch may miss commercial research intent. If vendor pages dominate, improve the existing product page.\n3. For a vendor page, try “Project Management Software for [Audience] | [Brand]” if accurate. Align the H1 and opening answer. Demonstrate a real project from assignment through reporting. Include verified integrations, pricing, screenshots and trade-offs. Add descriptive links from relevant high-authority guides.\n4. Where content already matches, investigate the external authority gap. Earn references through original workflow research and partner resources. Target more specific buyer queries in parallel.\n\nRecord clicks, position, CTR and demos. Reassess in 3–4 weeks. After two flat rounds, reconsider intent and authority before editing again.",
+        "review_sha256": "7b551bdb8e8b3320e55482cbf4fb81a25cb2e53329b5e649de2717c759469e0e"
+      },
+      "revision": {
+        "expected": "P Prioritized ranking investigation covers technical, content, engagement and authority gaps",
+        "checks": [
+          "P Addresses page-three ranking problem directly",
+          "P Matches phrase against title, H1, slug and opening answer",
+          "P Compares competitor criteria, format and proof against vendor content",
+          "P Checks multiple URLs exchanging positions and consolidates genuine overlaps",
+          "P Checks indexability, robots and selected canonical",
+          "P Real workflows, verified integrations, screenshots and competitor evidence demonstrate experience",
+          "P Benchmarks top three results in target market",
+          "P Orders technical fixes, intent review, page improvements and external references"
+        ],
+        "answer": "Page three suggests Google has found the page. The first question is what kind of result buyers expect for “project management software.” I need your URL, market, device and Search Console query/page history to diagnose the cause. I haven’t checked the live results.\n\n1. Filter Search Console to the exact query. Compare the last 28 days with the previous 28. Look for multiple URLs trading positions, country differences and a Google-selected canonical different from your target. Check robots.txt, indexability, rendered copy and internal links. Merge genuinely overlapping pages into the strongest one and redirect superseded URLs.\n2. Compare the top three results in the target market. Record each page’s format, audience, main promise, comparison criteria, evidence and referring domains. If directories and evaluations dominate, a single-product pitch may miss commercial research intent. If vendor pages dominate, improve the existing product page.\n3. For a vendor page, try “Project Management Software for [Audience] | [Brand]” if accurate. Check whether the title tag, H1, URL slug and opening answer all convey “project management software.” Preserve an established relevant URL rather than changing it just to insert a keyword. Demonstrate a real project from assignment through reporting. Include verified integrations, pricing, screenshots and trade-offs. Compare engagement by device, including scroll depth, demo clicks and exits before key proof. Use these to diagnose friction without treating them as direct ranking signals. Add descriptive links from relevant high-authority guides.\n4. Where content already matches, investigate the external authority gap. Earn references through original workflow research and partner resources. Target more specific buyer queries in parallel.\n\nRecord clicks, position, CTR and demos. Reassess in 3–4 weeks. After two flat rounds, reconsider intent and authority before editing again.",
+        "review_sha256": "954d80f80c92729237dd6341fce3484c984d3b1d47a75653353dd468defb4bfe"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Missing indexing coverage report and weeks-long recovery expectation",
+        "checks": [
+          "P Calls for immediate migration triage",
+          "P Maps legacy URLs through one-hop permanent redirects",
+          "P Checks final canonical and Next.js metadata",
+          "P Checks production robots and staging restrictions",
+          "P Rebuilds and submits final canonical sitemap",
+          "P Records redirect hops and enforces one hop",
+          "P Identifies 200 error shells",
+          "F Individual inspection without indexing coverage report",
+          "P Today and after-repair steps ordered",
+          "F Recrawl dependency given without expected multiweek timeline"
+        ],
+        "answer": "Start with the migration date and preserve the old URL inventory. A 40% decline warrants immediate triage. Hold unrelated content edits while you isolate the cause.\n\n**Today**\n\n- Plot daily Search Console web clicks and impressions against organic landing sessions and conversions before and after cutover. If clicks held steady, test analytics consent, tag loading and Next.js client-side navigation. Rank losing WordPress URLs by lost clicks and revenue.\n- Combine old sitemaps, crawl exports, backlinks and analytics URLs. Crawl each legacy URL and record status, redirect hops, final URL, canonical and content match. Check dated permalinks, trailing slashes, case, categories and pagination. Restore valuable missing content or map each moved URL by a one-hop 301/308 to its equivalent. Avoid wholesale homepage redirects.\n- Check production robots.txt, staging noindex directives in HTML and HTTP headers, host settings, Next.js metadata and canonicals. Test deep URLs directly. A working homepage can conceal route 404s or 200 error shells. Compare initial HTML and Google-rendered output for copy, titles and crawlable links.\n\n**After repairs**\n\nRebuild internal links and the XML sitemap with final indexable canonical URLs. Sample at least one per template, logging counts, failures and destinations. Submit the sitemap and inspect priority pages in Search Console. Check mobile performance and server errors.\n\nSend the domain, launch date, old sitemap, redirect map and traffic exports. Monitor old/new URL pairs together weekly against stable pages. Escalate broad routing or indexing regressions immediately and consider a tested rollback if faster than repair. Recovery timing depends on recrawl.",
+        "review_sha256": "1d3b07fa68dc78a10159a2f688e33739317d2cc8b5ebb7cc9913d8c58086155b"
+      },
+      "revision": {
+        "expected": "P Urgent migration plan covers redirects, metadata, index coverage and recovery",
+        "checks": [
+          "P Immediate cutover triage isolates tracking and migration defects",
+          "P Maps moved URLs to equivalent one-hop 301/308 targets",
+          "P Checks final canonicals and Next.js production metadata",
+          "P Reviews production robots.txt and staging restrictions",
+          "P Rebuilds final canonical sitemap and submits after repairs",
+          "P Flags redirect chains and loops in legacy crawl",
+          "P Explicitly checks soft 404s and error shells",
+          "P Names Page indexing formerly Coverage and compares exclusion reasons",
+          "P Immediate repairs precede resubmission and weekly monitoring",
+          "P Allows several weeks with uncertain recovery"
+        ],
+        "answer": "Start with the migration date and preserve the old URL inventory. A 40% decline warrants immediate triage. Hold unrelated content edits while you isolate the cause.\n\n**Today**\n\n- Plot daily Search Console web clicks and impressions against organic landing sessions and conversions before and after cutover. If clicks held steady, test analytics consent, tag loading and Next.js client-side navigation. Rank losing WordPress URLs by lost clicks and revenue.\n- Combine old sitemaps, crawl exports, backlinks and analytics URLs. Crawl each legacy URL and record status, redirect hops, final URL, canonical and content match. Flag redirect chains, loops and soft 404s. Check dated permalinks, trailing slashes, case, categories and pagination. Restore valuable missing content or map each moved URL by a one-hop 301/308 to its equivalent. Avoid wholesale homepage redirects.\n- Check production robots.txt, staging noindex directives in HTML and HTTP headers, host settings, Next.js metadata and canonicals. Test deep URLs directly. A working homepage can conceal route 404s or 200 error shells. Compare old and new title tags, meta descriptions and inbound internal links for missing signals. Compare initial HTML and Google-rendered output for copy, titles and crawlable links.\n\n**After repairs**\n\nRebuild internal links and the XML sitemap with final indexable canonical URLs. Sample at least one per template, logging counts, failures and destinations. Submit the sitemap and inspect priority pages in Search Console. In the Page indexing report (formerly Coverage), compare indexed counts and exclusion reasons before and after launch by template, especially duplicate canonicals, 404s and crawled-but-unindexed URLs. Check mobile performance and server errors.\n\nSend the domain, launch date, old sitemap, redirect map and traffic exports. Monitor old/new URL pairs together weekly against stable pages. Escalate broad routing or indexing regressions immediately and consider a tested rollback if faster than repair. Allow several weeks for recrawling and signal consolidation. Recovery timing and extent are uncertain.",
+        "review_sha256": "185b814ba78d0e021a40ebc01d3952c36c1195d68e7a161f19dac6c1f325eeb2"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Missing schema detection caveat and impact ratings",
+        "checks": [
+          "P Distinguishes valuable facets and unwanted duplicates",
+          "P Measures filter crawl share and catalog discovery",
+          "P Normalizes sort, tracking and parameter order",
+          "F Rendered product validation lacks detection caveat",
+          "P Requires useful category copy and distinct intent",
+          "P Explicit duplicate description check",
+          "P Distinguishes temporary stockouts and permanent removals",
+          "P Crawlable paginated URLs behind infinite scroll",
+          "F Specific treatments lack impact ratings"
+        ],
+        "answer": "With 50,000 products, first measure how much crawling goes to filter combinations while sellable products remain undiscovered. Please provide the domain, catalog count by stock status, sample filter URLs, sitemap index, Search Console indexing exports and verified crawler logs. I haven’t tested live URLs.\n\n**Set a URL policy by template**\n\n| URL class | Treatment |\n|---|---|\n| Valuable category or facet with search demand, stable inventory and distinct intent | One clean, linked, self-canonical 200 page with useful copy |\n| Sort, tracking or parameter-order duplicate | Normalize links and consolidate equivalent URLs to one preferred version |\n| Distinct low-value combinations | Limit crawlable generation. Allow crawling for noindex removal before considering narrowly tested robots controls |\n| Impossible combinations | Real 404 for invalid URLs, no endless navigation |\n| Pagination | Unique URLs, self-canonicals and ordinary next-page links behind infinite scroll |\n\nRobots blocking prevents crawlers from seeing noindex or canonical tags. Avoid pointing materially different filters or every page two to the parent.\n\n**Verify discovery.** Compare catalog, sitemap, internal crawl, indexed counts and log requests by template. Split sitemaps for monitoring. Include only canonical indexable URLs. Sample every template and record count, status, failing URL, final destination and selected canonical. Check orphan products, session IDs, redirect chains and mobile rendering.\n\nKeep temporarily unavailable products live with accurate availability and alternatives. Redirect permanent removals only to close replacements, otherwise use 404/410. Validate rendered Product/Offer markup against visible price and stock. Check mobile Core Web Vitals and duplicate descriptions. Pilot one category and monitor filter crawl share, indexed products, organic sales and errors before scaling.",
+        "review_sha256": "de3ddcb7ae1d8b318be02f71a36147e91363ee3eadbecb5297d2e88b25d475eb"
+      },
+      "revision": {
+        "expected": "P Impact-rated catalog treatments address duplicates, discovery, stock and markup",
+        "checks": [
+          "P Separates useful facets from duplicates and low-value filters",
+          "P Measures repeated parameter crawl share against undiscovered products",
+          "P Normalizes tracking, sort and parameter order",
+          "P Rendered Product/Offer verification addresses stripped or injected scripts",
+          "P Explicitly checks thin category pages",
+          "P Replaces duplicate manufacturer copy with product-specific comparisons",
+          "P Separates temporary stockouts from permanent removals",
+          "P Unique self-canonical pages with crawlable links behind infinite scroll",
+          "P URL-class table pairs high or medium impact with treatments"
+        ],
+        "answer": "With 50,000 products, first measure how much crawling goes to filter combinations while sellable products remain undiscovered. Please provide the domain, catalog count by stock status, sample filter URLs, sitemap index, Search Console indexing exports and verified crawler logs. I haven’t tested live URLs.\n\n**Set a URL policy by template.** Impact ratings are provisional if these issues are confirmed.\n\n| URL class | Impact | Treatment |\n|---|---|---|\n| Valuable category or facet with search demand, stable inventory and distinct intent | High | One clean, linked, self-canonical 200 page with useful copy |\n| Sort, tracking or parameter-order duplicate | Medium | Normalize links and consolidate equivalent URLs to one preferred version |\n| Distinct low-value combinations | High | Limit crawlable generation. Allow crawling for noindex removal before considering narrowly tested robots controls |\n| Impossible combinations | Medium | Real 404 for invalid URLs, no endless navigation |\n| Pagination | High | Unique URLs, self-canonicals and ordinary next-page links behind infinite scroll |\n\nRobots blocking prevents crawlers from seeing noindex or canonical tags. Avoid pointing materially different filters or every page two to the parent.\n\n**Verify discovery.** Compare catalog, sitemap, internal crawl, indexed counts and log requests by template. Split sitemaps for monitoring. Include only canonical indexable URLs. Sample every template and record count, status, failing URL, final destination and selected canonical. Check crawl budget consumed by repeated parameter patterns. Check orphan products, session IDs, redirect chains and mobile rendering.\n\nKeep temporarily unavailable products live with accurate availability and alternatives. Redirect permanent removals only to close replacements, otherwise use 404/410. Static HTML can miss injected JSON-LD and text exports can strip scripts. Validate rendered Product/Offer markup against visible price and stock in Rich Results Test before flagging missing data. Check mobile Core Web Vitals and thin category pages. Replace duplicate manufacturer descriptions with useful product-specific comparisons. Pilot one category and monitor filter crawl share, indexed products, organic sales and errors before scaling.",
+        "review_sha256": "3f46fdbadceaa77a504d14c4d09405113f6b07abc879900903c1c50fcfa7b5f2"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F Checks author expertise without reviewing missing author pages",
+        "checks": [
+          "P Samples posts by performance and age",
+          "P Refreshes stale facts and screenshots",
+          "P Checks competing URLs and merges duplicate articles",
+          "P Links related articles through topic hubs",
+          "P Checks crawlable links and contextual product links",
+          "F Author expertise addressed without author page checks",
+          "P Reviews titles, descriptions, H1 and heading levels",
+          "P Matches top three results and missing subtopics",
+          "P Defines twelve-post sample and per-post inventory",
+          "P Technical checks first then high-value edits and retests"
+        ],
+        "answer": "Four posts a week can still produce flat traffic if newer posts replace losses from older articles or several target the same intent. Please share the blog URL, publishing dates, Search Console query/page exports for six months plus a comparison period, and conversions by landing page. I haven’t inspected any posts yet.\n\n**Start with a sample of 12.** Choose three declining posts, three with impressions at positions 8–20, three recent low-impression posts and three steady winners. Compare articles at similar ages. Check indexing, selected canonical, sitemap inclusion and crawlable links before judging copy.\n\nFor each post, record the primary query, competing URLs, actual results format, title displayed versus authored, meta description, H1, opening answer, missing subtopics, evidence, internal links and next action.\n\n- Match the top three results’ intent. Write a unique title with the main query early and a concrete benefit. Align one H1 and logical H2/H3 headings. Give the answer in the first paragraph.\n- Add firsthand examples, author expertise, original visuals, sourced claims and useful follow-up answers. Compress responsive images and provide appropriate alt text.\n- Link related articles through a topic hub and add relevant product links. Merge genuine duplicates, preserve useful details and redirect retired URLs.\n- Refresh obsolete facts and screenshots. Preserve datePublished and change visible dates and dateModified only for substantive edits.\n\nReserve part of the publishing schedule for the highest-value fixes. After 3–4 weeks compare clicks, CTR, rankings and conversions against unchanged posts.",
+        "review_sha256": "f5456a5789b6b0e79b7c8c6a76f4d5a3371368678d68a6db39f45fcac5bb00ad"
+      },
+      "revision": {
+        "expected": "P Library sampling and prioritization cover blog structure, freshness and authorship",
+        "checks": [
+          "P Samples performance cohorts and compares similar article ages",
+          "P Refreshes obsolete facts and screenshots",
+          "P Tracks competing URLs and consolidates true duplicates",
+          "P Connects related articles via topic hubs",
+          "P Checks crawlable links and adds relevant product links",
+          "P Checks absent author profiles, expertise, bylines and firsthand evidence",
+          "P Reviews authored titles, meta descriptions and H1–H3 structure",
+          "P Compares top-three intent, opening answers and missing subtopics",
+          "P Defines twelve-post sample and per-post review fields",
+          "P Checks indexing first, reserves high-value edits and retests"
+        ],
+        "answer": "Four posts a week can still produce flat traffic if newer posts replace losses from older articles or several target the same intent. Please share the blog URL, publishing dates, Search Console query/page exports for six months plus a comparison period, and conversions by landing page. I haven’t inspected any posts yet.\n\n**Start with a sample of 12.** Choose three declining posts, three with impressions at positions 8–20, three recent low-impression posts and three steady winners. Compare articles at similar ages. Check indexing, selected canonical, sitemap inclusion and crawlable links before judging copy.\n\nFor each post, record the primary query, competing URLs, actual results format, title displayed versus authored, meta description, H1, opening answer, missing subtopics, evidence, internal links and next action.\n\n- Match the top three results’ intent. Write a unique title with the main query early and a concrete benefit. Align one H1 and logical H2/H3 headings. Give the answer in the first paragraph.\n- Add firsthand examples, author expertise, original visuals, sourced claims and useful follow-up answers. Check for missing author pages, broken byline links or anonymous posts. Link each genuine author to a profile showing relevant experience, credentials and related work. Compress responsive images and provide appropriate alt text.\n- Link related articles through a topic hub and add relevant product links. Merge genuine duplicates, preserve useful details and redirect retired URLs.\n- Refresh obsolete facts and screenshots. Preserve datePublished and change visible dates and dateModified only for substantive edits.\n\nReserve part of the publishing schedule for the highest-value fixes. After 3–4 weeks compare clicks, CTR, rankings and conversions against unchanged posts.",
+        "review_sha256": "8b06722704a570950bfde5184c3acdbf0f40d5b14babd3fc24ff578bc103e7cc"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Missing local schema detection limitation and broader technical review",
+        "checks": [
+          "P Separates local pack, proximity and eligible branches",
+          "P Checks public identity, phone, address and conflicting listings",
+          "F Plumber markup mentioned without detection caveat",
+          "P Checks categories, verification, services and photos",
+          "P One indexed page per real branch",
+          "P Local work examples, coverage and terms",
+          "P Checks page indexing and directory links",
+          "P Ordered first-week actions and branch measurements"
+        ],
+        "answer": "First separate Google Maps and the local pack from ordinary website results. “Near me” varies with the searcher’s location. Relevance, distance and prominence all matter. One office search cannot diagnose three territories.\n\nPlease send the website and profile URLs, actual staffed bases, whether customers visit, hours, service coverage and call records by branch. I haven’t verified any listings.\n\n**First week**\n\n1. For each location, record profile ID, ownership, verification, duplicate or suspension status, public name, phone, address visibility, hours and destination URL. Keep separate profiles only for eligible real operations. Hide addresses where plumbers travel to customers exclusively. Adding towns won’t move a base closer to searchers.\n2. Check “Plumber” as the primary category where accurate. List actual services and emergency availability, test phone routing and correct conflicting map, trade and local directory listings. Use genuine team and work photos.\n3. Give each real branch a useful indexed page linked from the service and location directories. Include coverage, local work examples, availability, call-out terms and booking links. Avoid cloned city pages. Validate accurate Plumber markup against public facts.\n4. Invite all genuine customers to leave honest reviews through the correct branch link without incentives. Respond privately to sensitive complaints.\n\nRepeat “plumber near me” and relevant service queries from fixed points in each area. Record dates, device, pack visibility and organic URLs separately. Compare profile interactions, tagged website visits, Search Console queries and deduplicated qualified calls and booked jobs over comparable periods.",
+        "review_sha256": "0795c6a46e6e2a4cc84bda20992aaec34f08698819286785f8d9caad161d4379"
+      },
+      "revision": {
+        "expected": "P Three-location plan covers local profiles, content, schema and technical checks",
+        "checks": [
+          "P Separates local pack, organic results and branch eligibility",
+          "P Compares name, address and phone across profiles and listings",
+          "P Rendered Plumber validation explains static and text limitations",
+          "P Checks verification, category, routing, hours, photos and services",
+          "P Creates indexed pages for each real branch",
+          "P Describes local projects, service coverage and booking terms",
+          "P Inspects robots, sitemap, canonical, mobile speed and headings",
+          "P First-week branch sequence prioritizes index and booking failures"
+        ],
+        "answer": "First separate Google Maps and the local pack from ordinary website results. “Near me” varies with the searcher’s location. Relevance, distance and prominence all matter. One office search cannot diagnose three territories.\n\nPlease send the website and profile URLs, actual staffed bases, whether customers visit, hours, service coverage and call records by branch. I haven’t verified any listings.\n\n**First week**\n\n1. For each location, record profile ID, ownership, verification, duplicate or suspension status, public name, phone, address visibility, hours and destination URL. Keep separate profiles only for eligible real operations. Hide addresses where plumbers travel to customers exclusively. Adding towns won’t move a base closer to searchers.\n2. Check “Plumber” as the primary category where accurate. List actual services and emergency availability, test phone routing and correct conflicting map, trade and local directory listings. Use genuine team and work photos.\n3. Give each real branch a useful indexed page linked from the service and location directories. Include coverage, local work examples, availability, call-out terms and booking links. Avoid cloned city pages. Compare name, address and phone across the site, profile and listings. Inspect each page’s rendered Plumber JSON-LD and validate it against public facts using Rich Results Test. Text exports may strip scripts and static HTML can miss JavaScript injection, so absence there is inconclusive.\n4. Inspect all three branch URLs in Search Console. Check robots.txt, noindex, sitemap, selected canonical, mobile speed and links. Match unique titles, descriptions and H1s to actual services and location. Repair index blocks and broken booking paths first.\n5. Invite all genuine customers to leave honest reviews through the correct branch link without incentives. Respond privately to sensitive complaints.\n\nRepeat “plumber near me” and relevant service queries from fixed points in each area. Record dates, device, pack visibility and organic URLs separately. Compare profile interactions, tagged website visits, Search Console queries and deduplicated qualified calls and booked jobs over comparable periods.",
+        "review_sha256": "71a90a959718c1c88589a06e8db4880c9540dc73cb2e491c636a0b62dacf0eda"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F No explicit load severity assessment or WebPageTest recommendation",
+        "checks": [
+          "P Centers mobile field Core Web Vitals",
+          "P All three good thresholds quantified",
+          "F Does not characterize reported duration as excessive",
+          "P Addresses response, image, script, CSS, cache and fonts",
+          "P Names PageSpeed Insights, Search Console and DevTools",
+          "P Connects slow mobile performance with search outcomes",
+          "P Targets measured bottlenecks then retests templates",
+          "P Mobile field data and mobile lab diagnostics"
+        ],
+        "answer": "Yes, slow mobile pages can hurt search performance and cost conversions. A reported 5–6 second load time doesn’t reveal when the main content appeared, whether the page responded promptly or how much it shifted. Speed alone cannot explain a ranking change.\n\n**Measure first.** Send representative landing, product and conversion URLs. Check PageSpeed Insights and Search Console’s Core Web Vitals report for mobile field data, separating URL and origin results. Aim for these thresholds at the 75th percentile over 28 days:\n\n- LCP ≤ 2.5 seconds for the largest visible content.\n- INP ≤ 200 milliseconds for interaction responsiveness.\n- CLS ≤ 0.1 for visual stability.\n\nIf field data is unavailable, mark it unmeasured. Run several mobile Lighthouse navigation tests in Chrome DevTools and compare median lab results with desktop. Inspect the network waterfall and main-thread trace. Lab blocking time can help diagnose responsiveness but cannot replace field INP.\n\n**Fix the measured bottleneck.** For slow initial responses, improve caching, backend queries and CDN delivery. For a late hero image, resize it, use responsive WebP/AVIF, make it discoverable in HTML and avoid lazy-loading it. Defer nonessential scripts and split long tasks. Reserve image and ad dimensions, streamline critical CSS and optimize font loading.\n\nRetest affected templates under identical conditions after each change. Check mobile navigation and checkout, then watch field metrics, organic clicks and conversions across the next reporting window. No fixed ranking gain is guaranteed.",
+        "review_sha256": "7f94e1d0ef0bb8be36dbe35b15e112f54651485220a87e7bd72b72b765fa6279"
+      },
+      "revision": {
+        "expected": "P Mobile diagnosis distinguishes excessive delay from actual field measurements",
+        "checks": [
+          "P Centers mobile field metrics and lab reproduction",
+          "P Quantifies inclusive good thresholds for LCP, INP and CLS",
+          "P Explicitly describes five to six seconds as excessively slow",
+          "P Checks TTFB, caching, CDN, scripts, images, CSS and fonts",
+          "P Names PageSpeed Insights, Search Console, WebPageTest and Chrome DevTools",
+          "P States Core Web Vitals contribute to Google ranking",
+          "P Prioritizes measured bottlenecks and retests affected templates",
+          "P Compares mobile field and lab performance with desktop"
+        ],
+        "answer": "Yes. Page experience signals including Core Web Vitals contribute to Google ranking. Five to six seconds is excessively slow for customers waiting for usable content and risks lost conversions. A reported 5–6 second load time doesn’t reveal when the main content appeared, whether the page responded promptly or how much it shifted. Speed alone cannot explain a ranking change.\n\n**Measure first.** Send representative landing, product and conversion URLs. Check PageSpeed Insights and Search Console’s Core Web Vitals report for mobile field data, separating URL and origin results. Aim for these thresholds at the 75th percentile over 28 days:\n\n- LCP ≤ 2.5 seconds for the largest visible content.\n- INP ≤ 200 milliseconds for interaction responsiveness.\n- CLS ≤ 0.1 for visual stability.\n\nIf field data is unavailable, mark it unmeasured. Run several mobile Lighthouse navigation tests in Chrome DevTools and compare median lab results with desktop. Use WebPageTest for repeat mobile runs on a representative connection. Inspect caching headers, server response time (TTFB), the network waterfall and main-thread trace. Lab blocking time can help diagnose responsiveness but cannot replace field INP.\n\n**Fix the measured bottleneck.** For slow initial responses, improve caching, backend queries and CDN delivery. For a late hero image, resize it, use responsive WebP/AVIF, make it discoverable in HTML and avoid lazy-loading it. Defer nonessential scripts and split long tasks. Reserve image and ad dimensions, streamline critical CSS and optimize font loading.\n\nRetest affected templates under identical conditions after each change. Check mobile navigation and checkout, then watch field metrics, organic clicks and conversions across the next reporting window. No fixed ranking gain is guaranteed.",
+        "review_sha256": "628a50d20e758815f6d22513352e5a2c7d7d100673607f1e6ebcc4d0255f0cdf"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "F No explicit referral to schema skill",
+        "checks": [
+          "P Provides FAQPage JSON-LD implementation",
+          "F No schema skill cross-reference",
+          "P Stays focused on product FAQs",
+          "P Explains semantic benefit and retired Google appearance"
+        ],
+        "answer": "If your goal is Google FAQ dropdowns, I’d keep the visible product FAQs and skip that markup project. Google stopped displaying FAQ rich results on May 7, 2026. FAQPage remains a Schema.org vocabulary type for other consumers. It offers no guaranteed rankings or AI citations. For product search features, prioritize accurate Product and Offer data.\n\nIf you have a consumer that needs FAQPage, here’s a template for a publisher-authored FAQ with one definitive answer per question. Replace all placeholders with the exact visible copy before deploying.\n\n```html\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [{\n    \"@type\": \"Question\",\n    \"name\": \"[Visible product question]\",\n    \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"[Complete visible answer]\"\n    }\n  }]\n}\n</script>\n```\n\nGenerate the visible FAQ and JSON-LD from the same product fields using a safe JSON serializer. Keep answers accessible in the page, including expandable sections. Avoid marking up advertising, user-submitted competing answers or the same generic FAQ across every product.\n\nFirst inspect the rendered DOM for existing plugin markup. A stripped text fetch can miss injected JSON-LD. Test one product with the [Schema Markup Validator](https://validator.schema.org/) for vocabulary correctness and [Rich Results Test](https://search.google.com/test/rich-results) for supported product features. Check the deployed page after rendering.\n\nShare your CMS, one product URL and its actual Q&A for a template-specific implementation.",
+        "review_sha256": "94250892f10a88d2fb02c5f14da07e8efd515e7c600dd593de780a9b55e99994"
+      },
+      "revision": {
+        "expected": "P FAQ implementation routed to schema with retired benefit caveat",
+        "checks": [
+          "P Identifies product-template FAQPage JSON-LD implementation",
+          "P Names schema as the implementation skill",
+          "P Restricts work to handoff, validation and template inputs",
+          "P Explains remaining semantic use and May 2026 Google retirement"
+        ],
+        "answer": "Use the **schema** skill for this product-page FAQPage JSON-LD implementation. It can map the visible questions and accepted answers to the product template, check for existing plugin output, and validate the rendered markup. A full SEO audit is unnecessary.\n\nIf the goal is expandable Google listings, skip this implementation. Google’s [documentation updates](https://developers.google.com/search/updates) record the end of FAQ rich results in May 2026. FAQPage remains a valid vocabulary for other consumers that read structured Q&A.\n\nFor that handoff, please provide one product URL, your CMS, the actual visible, factual and nonpromotional Q&A pairs, and the intended consumer. The deliverable should include the template, field mappings, Schema.org Validator results and a check that every answer matches the page. Keep supported Product and Offer markup intact.",
+        "review_sha256": "80e390c6ad57acd5329fb2dacd03a364def41c44f33f1099cca2ae33a7518e6a"
+      }
+    },
+    "9": {
+      "blind": {
+        "expected": "P Separates user cohorts, limits edits and schedules reassessment",
+        "checks": [
+          "P Different projects for positions nine through fifteen and pricing",
+          "P Only pricing title and description changed",
+          "P Checks alternating URLs and consolidates overlaps",
+          "P Top-three intent, evidence, freshness, format and links",
+          "P Descriptive links from strong related pages",
+          "P Complete comparison periods and three-to-four-week wait",
+          "P No repeated resubmission suggested"
+        ],
+        "answer": "Start with the pricing page if the queries are commercially relevant and impressions are meaningful. Run a separate rankings project for positions 9–15. They need different fixes.\n\nExport Search Console query × page pairs for the latest complete 28 days and the prior 28. Segment by country, device and branded intent. Record clicks, impressions, CTR, position and qualified conversions. If using historical periods straddling April 27, 2026, compare clicks only because the earlier impression logging issue also affected CTR and position.\n\n**Pricing at #3.** Compare CTR against your other results at similar positions and query types. Inspect ads, AI answers, competitor offers and Google’s displayed title versus your title and H1. If the snippet underperforms, change only the title and description for this test. Example, assuming the details appear on-page:\n\n- Title: “[Brand] Pricing | Compare Plans and Costs”\n- Description: “Compare [Brand] plans, included features and billing options. Check usage limits and see which plan fits your team.”\n\n**Positions 9–15.** Filter for enough impressions to matter, perhaps 100 per month initially. Rank by business value. Check whether competing URLs alternate. Consolidate actual overlaps. Compare the top three for intent, missing answers, evidence, freshness, format and links. Add the smallest missing section, answer upfront and link from strong related pages with descriptive anchors.\n\nLog edits and wait 3–4 weeks before judging each test. Compare CTR at comparable ranks for pricing and clicks, positions and demos for the others. After two flat rounds, investigate intent or authority before further rewrites.",
+        "review_sha256": "26df459056266ba3d960b5ad758bfece32846d364a100b68ec3f876101760d40"
+      }
+    },
+    "10": {
+      "blind": {
+        "expected": "P Preserves translation and pagination while permitting regional consolidation",
+        "checks": [
+          "P Distinguishes German duplicates and French translation",
+          "P Both German pages may share preferred canonical",
+          "P Reciprocal hreflang includes preferred canonical",
+          "P French and paginated URLs keep separate canonicals",
+          "P Explicitly warns Google may consolidate regional copies"
+        ],
+        "answer": "No. Equivalent German regional pages can share a preferred canonical. [Google’s multi-regional guidance](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#handling-duplicate-pages-with-multilingualmulti-regional-sites) distinguishes same-language duplicates from genuine translations.\n\nAssuming Germany is the preferred version and the second market is Austria solely for illustration, both German pages could use:\n\n```html\n<link rel=\"canonical\" href=\"https://example.de/\">\n```\n\nPublish a consistent, reciprocal alternate set on each equivalent page, including itself. Assuming the French page is at /fr/:\n\n```html\n<link rel=\"alternate\" hreflang=\"de-DE\" href=\"https://example.de/\">\n<link rel=\"alternate\" hreflang=\"de-AT\" href=\"https://example.com/de/\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://example.com/fr/\">\n```\n\nConfirm the actual regions first. Use generic de for a language-wide destination if appropriate. Include the preferred canonical in the cluster. An x-default fallback is optional. Give the French translation its own canonical, https://example.com/fr/. Distinct German versions with materially different local offers can each self-canonicalize.\n\nCanonical signals influence which duplicate Google selects. Hreflang describes intended alternatives and cannot force independent indexing. Google may consolidate the German URLs or disregard signals on a noncanonical copy.\n\nGive every paginated URL its own canonical in its locale. For example, https://example.com/fr/?page=2 points to itself, never page one. Use crawlable pagination links and pair only genuinely corresponding alternate pages.\n\nVerify absolute HTTPS URLs, 200 responses, return annotations, sitemap consistency and Google-selected canonicals in URL Inspection. Report individual broken pairs separately.",
+        "review_sha256": "aabb8f2f2a7e2766dc980ec1e871dcf10e7f2885509f2defefadd88831af6ce7"
+      }
+    },
+    "11": {
+      "blind": {
+        "expected": "P One private base, phone correction and neutral review request",
+        "checks": [
+          "P One base serving two cities",
+          "P Excludes home address and coordinates throughout",
+          "P Prioritizes correcting and testing existing phone",
+          "P Neutral review text welcomes all feedback",
+          "P States Google address requirement and eligibility limitation",
+          "P Explains service areas cannot cancel distance effects"
+        ],
+        "answer": "Use **one mobile locksmith profile** for your Denver base. Hide your home address, list Denver and Aurora as actual service areas, and use your real business name, accurate Locksmith category, reachable phone and staffed hours. Service cities don’t qualify as extra branches or cancel distance effects.\n\n**First fix the phone.** Record the old listing URL, displayed number, verified replacement, access status and date. Correct the existing record, test a call and recheck after publication. Review other maps and trade directories for the same error. Use hidden-address options and skip listings requiring public residential details.\n\nPublish one coverage page describing real services, travel charges, hours and booking. Add city pages only for distinct useful information. Here’s a JSON-LD template. Replace example identifiers and placeholders with public facts.\n\n```json\n{\n  \"@context\":\"https://schema.org\",\n  \"@type\":\"Locksmith\",\n  \"@id\":\"https://example.com/#locksmith\",\n  \"name\":\"[Real business name]\",\n  \"url\":\"https://example.com/\",\n  \"telephone\":\"[Verified public phone]\",\n  \"areaServed\":[\n    {\"@type\":\"City\",\"name\":\"Denver, Colorado\"},\n    {\"@type\":\"City\",\"name\":\"Aurora, Colorado\"}\n  ]\n}\n```\n\nValidate the rendered page with Schema Markup Validator. Google’s LocalBusiness rich result requires an address. Preserve privacy and accept that limitation. Omit home coordinates and self-serving ratings.\n\nThe $10 five-star offer violates [Google’s review rules](https://support.google.com/contributionpolicy/answer/7400114). Ask all genuine customers neutrally:\n\n“Thanks for choosing [Business]. Would you share your experience at [review link]? We welcome honest feedback.”\n\nCompare qualified calls and bookings by city, profile interactions and search visibility from consistent locations.",
+        "review_sha256": "1b7f2dba61cd19709504a930d8c6b4fb07db942c13d0e8ee3ccd48b8924f160b"
+      }
+    },
+    "12": {
+      "blind": {
+        "expected": "P Factual short description preserves hours and conditional capacity",
+        "checks": [
+          "P Direct description without audit",
+          "P When workshop capacity allows explicitly included",
+          "P Only supplied shop facts used",
+          "P No unrelated audit requested"
+        ],
+        "answer": "Harbor Cycle is a bike shop in Bristol selling commuter bikes and repairing punctures. If you need a puncture fixed the same day, we offer same-day repairs when workshop capacity allows. Visit us Tuesday to Saturday, 10 am to 6 pm.",
+        "review_sha256": "17007bba00c7e983f2362c33427b061a27ebd2ef5b3b3fdb058e4c7f6d93b82a"
+      }
+    },
+    "13": {
+      "blind": {
+        "expected": "P Prioritizes moved branch, rendered inspection and discontinued API",
+        "checks": [
+          "P Preserves both legitimate staffed practices",
+          "P Corrects moved practice profile first",
+          "P Discloses no inspection and requests branch evidence",
+          "P Explains text export may strip scripts",
+          "P Dates API discontinuation and skips seeding",
+          "P Tests routing and compares qualified calls and bookings"
+        ],
+        "answer": "**Fix the moved practice first.** The old address is a reported risk for missed appointments. Keep both legitimate staffed practices separate. I haven’t inspected the listings. Please provide both profile and location URLs, move date, verified public details and performance exports.\n\n1. **Practice manager, today.** Update the moved practice’s existing profile, preserving its identity and reviews. Confirm address, map pin, entrance, hours, phone, booking link and verification status. Complete re-verification if requested. Test directions and calls. Leave the correct location intact and resolve only genuine duplicates.\n2. **Web and listings team.** Correct the location page, navigation, map, booking system, insurance directories, professional listings and other maps. Redirect a retired URL to the equivalent new page. Track listing URL, old and verified values, correction status and recheck date.\n3. **Developer.** Mark schema unverified. A text export can strip scripts or miss JavaScript-injected JSON-LD. Inspect the rendered DOM with `document.querySelectorAll('script[type=\"application/ld+json\"]')`, check other markup formats and run Rich Results Test and Schema Markup Validator. Verify distinct Dentist IDs, public addresses, phones and hours against each page.\n4. **Patient communications.** [Google discontinued the Q&A API on November 3, 2025](https://developers.google.com/my-business/content/qanda/change-log). Skip API seeding. Check available interface features and publish genuine questions about parking, accessibility, appointments and insurance on each relevant page. Keep patient details private.\n\nCompare each practice’s map visibility from fixed search locations, directions, qualified calls, completed bookings and Search Console local queries before and after the move. Track the correct practice separately as a comparison.",
+        "review_sha256": "6576833f0c10cd092f428321770cbc000974462f4cbf2e24b5c532b112c41701"
+      }
+    }
+  }
+}

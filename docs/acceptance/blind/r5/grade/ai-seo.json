@@ -1,0 +1,62 @@
+{
+  "1": {
+    "marks": "FPPPPPFP",
+    "note": "Names two discovery bots and CDN logs but omits examining robots.txt rules. Covers the three pillars and measurement. Correctly uses Table 1 source links +27% and statistics +31% over the conflicting rubric figures."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Separates training opt-outs from open discovery, request-time exceptions and Google-Extended, with a concrete robots policy and vendor checks."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Qualifies historical comparison and guide shares, gives a quotable definition and evidence-rich sample, and correctly distinguishes the GEO metric from citation likelihood."
+  },
+  "4": {
+    "marks": "PPPPPPPP",
+    "note": "Separates Overview absence from competitor citations and traces eligibility, fan-out, authority and answer-first edits through to manual rechecks."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "Gives a seven-engine baseline, pending evidence by pillar, per-path bot checks, JSON-LD validation, link quality review and prioritized fixes."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Hands the quarterly loss investigation to seo-audit with matched dates, tracking, indexing and segmented performance evidence."
+  },
+  "7": {
+    "marks": "PPPPPPPP",
+    "note": "Uses the 224/323 finding and four visibility stages to justify one honest guide, external endorsements and three attribution methods."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Diagnoses on-screen-only answers through the accessible text layer, covering spoken entities, captions, question headings, chapters, description, pin and discovery."
+  },
+  "9": {
+    "marks": "PPPPPP",
+    "note": "Combines is-agentic with HTML, access, discovery and Markdown checks and counters reported Reddit volatility with a measured cross-channel portfolio."
+  },
+  "10": {
+    "marks": "P",
+    "note": "Quantifies dated Peec declines and changed searches, pilots buyer-useful comparisons alongside official sources and measures repeated rates with denominators."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Notes a practitioner-reported dip, baselines both segments and uses fan-out to sequence outside profiles before staged enterprise pages."
+  },
+  "12": {
+    "marks": "PPPPPPP",
+    "note": "Contrasts dated post and article trends by engine, cautions on canonical and noindex, and favors original site-first adaptations over engagement metrics."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Computes topic-level rival gaps over matched runs, inspects winning URLs, repairs discovery and existing pages first, then repeats the frozen set."
+  },
+  "14": {
+    "marks": "PPPPPP",
+    "note": "Covers the Brave crawl hint, referrals and Claude agents plus Bing AI Performance and its limits on prompt, click and citation mapping."
+  },
+  "15": {
+    "marks": "PPPPPPP",
+    "note": "Applies the fact-consistency guide's seven mismatch classes, verbatim dated ledger, billing authority, repeated CRM and trial question pairs and owner review."
+  }
+}

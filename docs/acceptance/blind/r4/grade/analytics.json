@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks context, asks which decision matters and maps named SaaS transitions to confirmed triggers, parameters, GA4 and a GTM push."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Five channel-specific examples use one lowercase naming system with required fields, duplicate-key warnings and a maintained builder."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces duplicate pushes, overlapping tags and consent or linker gaps through Preview, network, DebugView and a keyed backend reconciliation."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Prioritized store plan includes item-level fields, cart changes, accepted checkout steps, transaction and refund handling."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "CMP categories and denied defaults precede tag initialization, with GA4, replay and Pixel gating rules, GTM consent checks, banner choices, retention and withdrawal tests."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Leaves experiment design and interpretation with ab-testing and limits analytics to assignment, exposure and outcome QA."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Correctly filters 12 external clicks and 7 searches, splits 6/4/2 video events, and checks configuration without duplicate sends."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Selects canonical amounts with explicit currency. Independent mock check returned 1234.56 and zero correctly, null for grouped, localized, missing and overflowing inputs."
+  }
+}

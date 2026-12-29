@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks the brief, asks about activation versus upgrades and maps committed SaaS actions to parameters, GTM pushes and GA4 decisions. A literal newline escape joins two rows, but both are specified."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Defines lowercase publisher, channel and initiative fields for all placements, a shared generator and checks for aliases, dropped and duplicate keys."
+  },
+  "3": {
+    "marks": "PPPPPPPP",
+    "note": "Traces pushes through Preview, network and DebugView, tests retries and domain boundaries and reconciles consent, processing and count units against database IDs."
+  },
+  "4": {
+    "marks": "FPFPPPP",
+    "note": "Names shipping and payment steps and gives item parameters, priorities and GA4 mappings. Removals are deferred without defining the required cart-removal event, leaving the taxonomy incomplete."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "Specifies purpose-level opt-ins, CMP banner choices and withdrawal, denied Consent Initialization defaults, per-vendor blocking, retention and privacy review."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Delegates the experiment framework to ab-testing and scopes analytics to assignment, exposure and deduplicated outcome checks."
+  },
+  "7": {
+    "marks": "PPPPPPP",
+    "note": "Correctly reports outbound click 12, searches 7 and video stages 6/4/2 separately with cross-domain, query, YouTube and DebugView checks."
+  },
+  "8": {
+    "marks": "PPPPPP",
+    "note": "Canonical decimal and separate currency preserve zero and reject missing or malformed inputs. Ten independent stub checks reproduced the numeric and null behavior, including both localized forms."
+  }
+}

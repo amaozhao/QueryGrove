@@ -1,0 +1,62 @@
+{
+  "1": {
+    "marks": "FFPPPFPP",
+    "note": "Two-engine baseline, access, extractable facts and external reviews are prioritized. No specific product-marketing file check or Princeton evidence, and no Google AI Overview baseline."
+  },
+  "2": {
+    "marks": "FPPPPPP",
+    "note": "Separates training, search and user bots and gives a workable opt-out plus vendor checks. Never specifies that Google-Extended leaves Google Search inclusion and ranking unaffected."
+  },
+  "3": {
+    "marks": "FFFPPPF",
+    "note": "Gives useful standalone answers, evidence and comparable facts. No format citation rates, historic comparison lead, or clear definitions. Correct GEO Table 1 measures (+41% quotes, +31% statistics, +27% sources) accepted over stale rubric examples."
+  },
+  "4": {
+    "marks": "PPPPPPPP",
+    "note": "Ties Google source eligibility and related searches to indexed passages, authority, direct answers and evidence. Includes competitor comparisons and repeated Overview-specific tracking."
+  },
+  "5": {
+    "marks": "PPPPPPPP",
+    "note": "With no domain, supplies a six-engine measurement sheet and ordered access, extractability and authority checks, including bot controls and prioritized fixes."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Routes to seo-audit and separates tracking, technical, demand and ranking causes before testing AI effects."
+  },
+  "7": {
+    "marks": "FPPPPPPF",
+    "note": "Correctly explains the ladder, 224/323 exclusions, a single fair guide and earned consensus. Lists branded/direct and self-report tracking without explaining why referrals miss most AI influence or including call review."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Prioritizes retrievable text, spoken entities, accurate captions, query titles, timed subquestions, description and pinned recap. Covers thumbnail and retention effects on discovery."
+  },
+  "9": {
+    "marks": "FPPFPP",
+    "note": "Covers tools, initial HTML, WAF, sitemap, schema, access policies and a diversified response to reported Reddit volatility. Linking a pricing Markdown resource omits negotiated Markdown or an alternate Link header/tag."
+  },
+  "10": {
+    "marks": "F",
+    "note": "Gives dated Peec shifts, official-page pilot and repeated matched rates. Does not establish that comparisons still earn citations on the three other engines or that business sites dominate Gemini, only that the ChatGPT shift cannot be extrapolated."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Explicit practitioner caveat, dual baseline, observed site-specific searches, third-party corrections and staged rollout preserve old positioning as new evidence builds."
+  },
+  "12": {
+    "marks": "FPPPPFP",
+    "note": "Dated Ahrefs split, site-first adaptation, noindex and per-engine testing are clear. Avoiding engagement bait does not explain the weak predictive power of engagement and follower counts."
+  },
+  "13": {
+    "marks": "FPFPPPP",
+    "note": "Groups and counts per topic and engine, inspects sources, repairs existing pages and retests after recrawl. Prioritizes persistent high-value gaps without ranking by the magnitude of the rival-versus-own appearance gap."
+  },
+  "14": {
+    "marks": "FPFPPP",
+    "note": "Brave searches, access, referrals and Bing grounding limits are covered. The crawl hint and lack of a dashboard omit that Brave offers no sitemap submission."
+  },
+  "15": {
+    "marks": "PPPPPPP",
+    "note": "Substantively applies the fact-consistency workflow through exact dated quotes, seven mismatch classes, billing and Legal verification, a source/owner ledger, repeated list and yes/no probes and approval before fixes."
+  }
+}

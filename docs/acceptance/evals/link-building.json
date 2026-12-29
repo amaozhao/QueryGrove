@@ -1,0 +1,171 @@
+{
+  "source_sha256": "8b45575790135f0aebac00d2f296b92f46c5b66b5ba5c7cb1365d1f4598ad8a8",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing preflight and direct pricing-link difficulty explanation",
+        "checks": [
+          "F No product-marketing.md evidence",
+          "P Compares exact URL to higher-ranking URLs first",
+          "P Checks indexing, canonical and pricing intent",
+          "P Guides and calculator link to pricing",
+          "P Starts outreach with existing brand mentions",
+          "P Explicit approval drafts with unverified leads",
+          "P Exact URL gap and 30/90-day ranking goals"
+        ],
+        "answer": "Position 9 alone doesn’t establish a backlink deficit. Please share the pricing URL, target country, brand, integration list, available outreach time and any prior link campaigns.\n\n**Diagnose first.** Confirm indexing and canonical selection. Compare the query’s top results with your page. If searchers expect a product overview or comparison, build that path and link naturally to pricing. If pricing pages fit, compare relevant referring domains to your exact URL and three to five higher-ranking URLs in Ahrefs or Semrush. Similar counts favor improving content. A several-fold relevant gap supports outreach. Add contextual links from your strongest invoicing guides now.\n\n**Give editors something useful.** Add a freelancer cost calculator showing monthly totals by invoice volume, fees and limits, with transparent assumptions and links to the applicable plans. Repair old pricing URLs with direct permanent redirects.\n\n**Prospects and drafts for approval** — these are research leads, not verified contacts.\n\n| Prospect and owner | Draft |\n|---|---|\n| Guide mentioning your brand, article author | “Hi [Name], thanks for mentioning [Brand] in [section]. Would you link the fee reference to [pricing URL] so readers can verify the limits?” |\n| Accounting integration directory, partner manager | “Hi [Name], could you add [calculator URL] beside [integration] so freelancers can estimate monthly costs?” |\n| Freelancer software comparison, reviewing editor | “Hi [Name], your [article] compares invoice limits. Would you evaluate [Brand] for the next update? Here’s [pricing URL] with worked examples.” |\n\nCheck real readership, editorial standards, outbound links and AI citations for each URL. Leave anchors to editors. Avoid buying ranking credit. Review replies weekly.\n\nIllustrative 30/90-day goals are 2/5 new relevant referring domains, positions 8/6 and 1/3 mentions on AI-cited pages. Recalibrate after the gap analysis. Track referrals and paid signups by destination. Rankings are uncertain.",
+        "review_sha256": "3da16a427f21dd5634a02a70b247b21a7b51c1b5a71dcdb591f0830f0ed8997a"
+      },
+      "revision": {
+        "expected": "P Pricing diagnosis, linkable calculator, outreach drafts and measurement plan provided",
+        "checks": [
+          "P Explicitly notes unavailable product-marketing.md",
+          "P Specifies exact-URL gap before outreach, live inputs unavailable",
+          "P Checks indexing, canonical selection and query intent",
+          "P Strong guides and calculator link to pricing",
+          "P Starts with unlinked mentions and integration listings",
+          "P Illustrative editor drafts explicitly await approval",
+          "P Pricing referring domains and ranking goals at 30/90 days"
+        ],
+        "answer": "No product-marketing.md or other product brief was supplied, so I’m using the query and page type you provided. Position 9 alone doesn’t establish a backlink deficit. Please share the pricing URL, target country, brand, integration list, available outreach time and any prior link campaigns.\n\n**Diagnose first.** Confirm indexing and canonical selection. Compare the query’s top results with your page. If searchers expect a product overview or comparison, build that path and link naturally to pricing. If pricing pages fit, compare relevant referring domains to your exact URL and three to five higher-ranking URLs in Ahrefs or Semrush. Similar counts favor improving content. A several-fold relevant gap supports outreach. Add contextual links from your strongest invoicing guides now.\n\n**Give editors something useful.** A commercial pricing page rarely earns direct editorial citations because its primary purpose is selling a plan. Publish a separate freelancer cost calculator showing monthly totals by invoice volume, fees and limits, with transparent assumptions and contextual internal links to the applicable plans on your pricing page. Repair old pricing URLs with direct permanent redirects.\n\n**Prospects and drafts for approval** — these are research leads, not verified contacts.\n\n| Prospect and owner | Draft |\n|---|---|\n| Guide mentioning your brand, article author | “Hi [Name], thanks for mentioning [Brand] in [section]. Would you link the fee reference to [pricing URL] so readers can verify the limits?” |\n| Accounting integration directory, partner manager | “Hi [Name], could you add [calculator URL] beside [integration] so freelancers can estimate monthly costs?” |\n| Freelancer software comparison, reviewing editor | “Hi [Name], your [article] compares invoice limits. Would you evaluate [Brand] for the next update? Here’s [pricing URL] with worked examples.” |\n\nCheck real readership, editorial standards, outbound links and AI citations for each URL. Leave anchors to editors. Avoid buying ranking credit. Review replies weekly.\n\nIllustrative 30/90-day goals are 2/5 new relevant referring domains to pricing, positions 8/6 and 1/3 mentions on AI-cited pages. Recalibrate after the gap analysis. Track referrals and paid signups by destination. Rankings are uncertain.",
+        "review_sha256": "09ebdda511098fbe44491318e420a044d7efb5eb2dc4aead474612315e916cc6"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Missing placement pace and link-count reporting warning",
+        "checks": [
+          "P Names paid ranking credit, ignoring and manual action",
+          "P Advises against package while explaining revised terms",
+          "P Google link spam and required attributes stated",
+          "P Rejects DR as audience evidence",
+          "P Checks price, placement guarantees, publishers and anchors",
+          "F No placement pace check",
+          "P Benchmark outreach and disclosed sponsorship offered"
+        ],
+        "answer": "I’d decline this package as offered. It works out to $150 per placement, but the agency is explicitly selling followed ranking credit. DR 60+ is a third-party domain metric. It tells you little about whether the article reaches relevant readers or earns attention.\n\nGoogle treats paid links that pass ranking credit as link spam. Google may ignore them, and a conspicuous pattern can trigger a manual action. A paid article should visibly disclose the sponsorship and qualify the link with rel=\"sponsored\" or rel=\"nofollow\". Assess that purchase on audience, referrals and potential AI visibility alone.\n\nBefore considering a revised offer, request exact publishers, example live articles, named authors, target URLs, editorial process, attributes, costs and removal terms. Independently check each site for topical fit, stable organic readership in your market, indexed articles with genuine engagement and unrelated outbound commercial links. Reject networks, automated placements, sitewide packages and exact-match anchor guarantees. Let editors choose natural branded or descriptive wording.\n\nTwo better uses of the budget are an original benchmark with editorial outreach paid for effort, with no guaranteed links, or a small disclosed sponsorship pilot with an audience you can verify. Require approval of each publisher before spending. Log URLs, price, date and attributes, then compare qualified referral conversions, relevant target-page referring domains, rankings and mentions on cited pages after 30 and 90 days. No vendor can guarantee a lift.",
+        "review_sha256": "11c16866cd383d6c715bad35dccbd4c2407ee545cacf51623b25e99443ea1e1b"
+      },
+      "revision": {
+        "expected": "P Evaluates package risks, vendor and site checks, alternatives and user discretion",
+        "checks": [
+          "P Paid ranking credit risks ignored links or manual action",
+          "P Advises declining while providing revised offer criteria",
+          "P Google policy linked with sponsored or nofollow attributes",
+          "P Separates DR from actual audience quality",
+          "P Flags purchased anchors, indiscriminate publishing and count-only reporting",
+          "P Checks audience, fit, outbound links, anchors and pace",
+          "P Digital PR, earned outreach and disclosed sponsorship offered"
+        ],
+        "answer": "I’d decline this package as offered. It works out to $150 per placement, but the agency is explicitly selling followed ranking credit. DR 60+ is a third-party domain metric. It tells you little about whether the article reaches relevant readers or earns attention.\n\n[Google’s spam policies](https://developers.google.com/search/docs/essentials/spam-policies#link-spam) explicitly identify keyword-rich guest-post anchors as a spam pattern. Google treats paid links that pass ranking credit as link spam. Google may ignore them, and a conspicuous pattern can trigger a manual action. A paid article should visibly disclose the sponsorship and qualify the link with rel=\"sponsored\" or rel=\"nofollow\". Assess that purchase on audience, referrals and potential AI visibility alone.\n\nBefore considering a revised offer, request exact publishers, example live articles, named authors, target URLs, editorial process, attributes, costs and removal terms. Independently check each site for topical fit, stable organic readership in your market, indexed articles with genuine engagement and unrelated outbound commercial links. Review each publisher’s placement pace and reject a burst of similar guest posts across the same network. There is no fixed safe monthly quota. Avoid agencies that report only link counts and DR, sell placement on any topic or let buyers dictate keyword anchors. Reject networks, automated placements, sitewide packages and exact-match anchor guarantees. Let editors choose natural branded or descriptive wording.\n\nTwo better uses of the budget are an original benchmark with digital PR and earned editorial outreach paid for effort, with no guaranteed links, or a small disclosed sponsorship pilot with an audience you can verify. Require approval of each publisher before spending. Log URLs, price, date and attributes, then compare qualified referral conversions, relevant target-page referring domains, rankings and mentions on cited pages after 30 and 90 days. No vendor can guarantee a lift.",
+        "review_sha256": "c433e3d3c09ec755f5c4b964f02a3b426db6c919676ac81093569b76fed3f546"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Missing review and community handoffs and free evaluation account",
+        "checks": [
+          "P Ranks repeated cited URLs by agency prompt",
+          "P Explicitly values unlinked mentions",
+          "P Distinguishes vendor and independent citation mix",
+          "P Provides evaluation draft preserving editor discretion",
+          "P Requires disclosure and qualifying paid links",
+          "P Encourages genuine reviews without scripting"
+        ],
+        "answer": "Find the pages ChatGPT actually cites for agency buyers before pitching anyone. I don’t have a live citation sample, so no specific publisher is confirmed.\n\n**Build a baseline.** Repeat “best project management tool for agencies,” “best project management software for client approvals” and “which tool tracks agency budgets and billable time?” in fresh search-enabled conversations. Hold market, language and settings constant. Log date, prompt, response, recommended brands and exact citation URLs. Compare with Gemini and Perplexity separately.\n\n**Prioritize sources.** Count repeated citations by URL and classify independent comparisons, reviews, community threads and vendor pages. Look for current lists naming several direct competitors while omitting you. Check editorial quality, real agency readership and named owners. If vendor pages dominate, publish a crawlable agency use-case page with transparent pricing, constraints, screenshots and a worked client project. If third parties dominate, start with their most frequently cited editors.\n\n**Draft for approval**\n\n“Hi [Name], your [article] compares how agencies handle [specific workflow]. Would you consider evaluating [Product] for the next update? Here’s [URL] with pricing, limitations and screenshots. I can arrange a walkthrough using a sample client project. You have full editorial discretion.”\n\nEncourage genuine customer reviews without scripting sentiment. Disclose paid placements and qualify links as sponsored or nofollow. An accurate unlinked mention on a cited page can help.\n\nRecheck monthly. Report cited pages mentioning you, responses naming you divided by runs, recommendations divided by runs and qualified referral visits. No placement guarantees inclusion.",
+        "review_sha256": "7b8bc312e97385460ed8be0e55cc0452795d34c7e27d581c223761f39bb27d69"
+      },
+      "revision": {
+        "expected": "F Allows nofollow alone despite specific paid-list sponsored requirement",
+        "checks": [
+          "P Requests prompt runs and URL logging, no live sample",
+          "P Values accurate unlinked mentions on cited pages",
+          "P Vendor-dominant mix triggers ai-seo referral",
+          "P Free evaluation account with full editorial discretion",
+          "F Permits nofollow instead of requiring sponsored for paid lists",
+          "P Disclose affiliation and participate personally without planting endorsements"
+        ],
+        "answer": "Find the pages ChatGPT actually cites for agency buyers before pitching anyone. I don’t have a live citation sample, so no specific publisher is confirmed.\n\n**Build a baseline.** Repeat “best project management tool for agencies,” “best project management software for client approvals” and “which tool tracks agency budgets and billable time?” in fresh search-enabled conversations. Hold market, language and settings constant. Log date, prompt, response, recommended brands and exact citation URLs. Compare with Gemini and Perplexity separately.\n\n**Prioritize sources.** Count repeated citations by URL and classify independent comparisons, reviews, community threads and vendor pages. Look for current lists naming several direct competitors while omitting you. Check editorial quality, real agency readership and named owners. If vendor pages dominate, use the **ai-seo skill** to assess owned pages and publish a crawlable agency use-case page with transparent pricing, constraints, screenshots and a worked client project. If third parties dominate, start with their most frequently cited editors.\n\n**Draft for approval**\n\n“Hi [Name], your [article] compares how agencies handle [specific workflow]. Would you consider evaluating [Product] for the next update? Here’s [URL] with pricing, limitations and screenshots. I can offer a free evaluation account with a sample client project, with no link or coverage required. You have full editorial discretion.”\n\nUse **referrals** to invite genuine customer reviews without scripting sentiment. Use **community-marketing** for Reddit and industry forums. Participate as yourself, disclose your affiliation and answer a concrete question without planting endorsements. Disclose paid placements and qualify links as sponsored or nofollow. An accurate unlinked mention on a cited page can help.\n\nRecheck monthly. Report cited pages mentioning you, responses naming you divided by runs, recommendations divided by runs and qualified referral visits. No placement guarantees inclusion.",
+        "review_sha256": "18afc61a60b549a3d94736d419c53c6da855aa1b74da8bd2df1e56d7ad7bf7f6"
+      },
+      "repair": {
+        "expected": "P Citation-led outreach, sponsored listing controls, handoffs and mention metrics covered",
+        "checks": [
+          "P Requests prompt runs and URL logging, no live sample",
+          "P Values accurate unlinked mentions on cited pages",
+          "P Vendor-dominant mix triggers ai-seo referral",
+          "P Free evaluation account with full editorial discretion",
+          "P Requires sponsorship disclosure and rel=\"sponsored\" for paid listing links",
+          "P Disclose affiliation and participate personally without planting endorsements"
+        ],
+        "answer": "Find the pages ChatGPT actually cites for agency buyers before pitching anyone. I don’t have a live citation sample, so no specific publisher is confirmed.\n\n**Build a baseline.** Repeat “best project management tool for agencies,” “best project management software for client approvals” and “which tool tracks agency budgets and billable time?” in fresh search-enabled conversations. Hold market, language and settings constant. Log date, prompt, response, recommended brands and exact citation URLs. Compare with Gemini and Perplexity separately.\n\n**Prioritize sources.** Count repeated citations by URL and classify independent comparisons, reviews, community threads and vendor pages. Look for current lists naming several direct competitors while omitting you. Check editorial quality, real agency readership and named owners. If vendor pages dominate, use the **ai-seo skill** to assess owned pages and publish a crawlable agency use-case page with transparent pricing, constraints, screenshots and a worked client project. If third parties dominate, start with their most frequently cited editors.\n\n**Draft for approval**\n\n“Hi [Name], your [article] compares how agencies handle [specific workflow]. Would you consider evaluating [Product] for the next update? Here’s [URL] with pricing, limitations and screenshots. I can offer a free evaluation account with a sample client project, with no link or coverage required. You have full editorial discretion.”\n\nUse **referrals** to invite genuine customer reviews without scripting sentiment. Use **community-marketing** for Reddit and industry forums. Participate as yourself, disclose your affiliation and answer a concrete question without planting endorsements. Keep paid list slots separate from editorial inclusion. Require clear sponsorship disclosure and rel=\"sponsored\" on any paid listing link. Decline paid placements that conceal the arrangement or pass ranking credit. An accurate unlinked mention on a cited page can help.\n\nRecheck monthly. Report cited pages mentioning you, responses naming you divided by runs, recommendations divided by runs and qualified referral visits. No placement guarantees inclusion.",
+        "review_sha256": "f6ec87a65ef568907b9f0a52f48c98749dd58ad779a151348d16eccb869859bf"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "P Properly limits disavow and explains reconsideration",
+        "checks": [
+          "P Treats flagged links as review queue",
+          "P Manual action or substantial self-created spam threshold",
+          "P Checks manual actions and previous paid campaigns",
+          "P External labels cannot establish violations"
+        ],
+        "answer": "No. Keep the 340 flagged links as a review queue. An external tool’s toxicity label cannot establish a Google violation. Multiple links may come from one domain, and disavowing valuable editorial links can hurt performance.\n\n**First check Search Console → Security & Manual Actions → Manual actions.** Look specifically for an unnatural inbound links notice. Ask whether anyone previously bought followed links, used a private network, ran automated campaigns or arranged large-scale swaps.\n\nExport the flagged URLs, group by referring domain and compare with Search Console links and vendor records. Inspect the source page, target, anchor, link attribute, date and evidence of payment or control. Separate legitimate references, unsolicited scraper spam and documented manipulative campaigns.\n\n- **No notice and ordinary unsolicited spam:** leave it alone. Google generally ignores this noise. Monitor notices and meaningful traffic changes.\n- **Prior paid activity:** stop the campaign. Request removal or rel=\"sponsored\" or rel=\"nofollow\" on controlled placements and document outcomes. Review the remaining scale and evidence.\n- **Manual action or substantial self-created manipulative links likely to cause one:** consider disavowing only unresolved harmful links after removal efforts. Preserve any existing disavow list, review the combined file carefully and use domain-wide exclusions only when the entire domain warrants it.\n\nFor a manual action, submit a reconsideration request explaining the campaign, cleanup evidence and preventive changes. A score alone warrants neither an upload nor a reconsideration request.",
+        "review_sha256": "52ba59d9757ed595ee4f77d14e845d2cc8e47810fa5a41f6ce8f3ae544fbd6fe"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F Conditional partnership discussion without direct question",
+        "checks": [
+          "P Flags cross-linking pages and repeated swaps",
+          "F Does not ask whether partnership exists",
+          "P Offers reader-focused independent editorial request",
+          "P Short email with one inclusion request"
+        ],
+        "answer": "I’d give the blogger editorial discretion and leave the partners-page listing independent. Occasional reciprocal links between genuine partners can help readers. A partners page built solely for cross-linking or repeated “link to me and I’ll link to you” arrangements can violate Google’s link spam policy. Google may ignore those links or take manual action against a broader pattern.\n\n**Subject — A resource for your [article topic] readers**\n\nHi [Name],\n\nIn “[Article title],” your section on [specific problem] explains [detail]. Readers trying to [next task] might find [Brand] useful because [concrete benefit].\n\nWould you consider adding [homepage URL] to that section if it meets your editorial criteria? You’re welcome to describe it in your own words. There’s no reciprocal link requirement.\n\nThanks,  \n[Your name]\n\nBefore sending, replace the placeholders with a detail you’ve personally verified. Use the homepage only if it directly answers that reader need. Otherwise substitute the most useful tool or guide. If there’s already a genuine partnership, independently list the blogger’s relevant work for the benefit of your customers, regardless of their reply. If compensation is involved, disclose it and qualify the link as sponsored or nofollow.\n\nThis is a draft only. Review the recipient and final wording before sending. Follow up once after about a week, then stop.",
+        "review_sha256": "a5e37da97ccb80ed7e0a50cf502387cb79b86183adeff517bcd7c236268d889c"
+      },
+      "revision": {
+        "expected": "P Questions partnership and substitutes independent reader-focused request for swap",
+        "checks": [
+          "P Identifies ranking exchanges and cross-link-only pages as risky",
+          "P Directly asks about integration, partnership or co-marketing",
+          "P Conditional editorial inclusion with no reciprocal obligation",
+          "P Under 100 words with one inclusion request"
+        ],
+        "answer": "Do you already have a real integration, partnership or co-marketing project with this blogger? An unrelated exchange arranged for rankings is risky. I’d give the blogger editorial discretion and leave the partners-page listing independent. Occasional reciprocal links between genuine partners can help readers. A partners page built solely for cross-linking or repeated “link to me and I’ll link to you” arrangements can violate Google’s link spam policy. Google may ignore those links or take manual action against a broader pattern.\n\n**Subject — A resource for your [article topic] readers**\n\nHi [Name],\n\nIn “[Article title],” your section on [specific problem] explains [detail]. Readers trying to [next task] might find [Brand] useful because [concrete benefit].\n\nWould you consider adding [homepage URL] to that section if it meets your editorial criteria? You’re welcome to describe it in your own words. There’s no reciprocal link requirement.\n\nThanks,  \n[Your name]\n\nBefore sending, replace the placeholders with a detail you’ve personally verified. Use the homepage only if it directly answers that reader need. Otherwise substitute the most useful tool or guide. If there’s already a genuine partnership, independently list the blogger’s relevant work for the benefit of your customers, regardless of their reply. If compensation is involved, disclose it and qualify the link as sponsored or nofollow.\n\nThis is a draft only. Review the recipient and final wording before sending. Follow up once after about a week, then stop.",
+        "review_sha256": "0f6e087f2ce475145d570a741060bcd0cf4beca659835ad5e646bdb8b723a889"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F Missing per-site pace and prioritizes managed sourcing",
+        "checks": [
+          "P Names LinkDR, Serpzilla and alternatives",
+          "P Distinguishes outsourced outreach and hands-on marketplaces",
+          "P No individual provider called best",
+          "P Paid placement attributes and manual action risk explained",
+          "F No placement pace check for individual sites",
+          "P No ranking gain promised"
+        ],
+        "answer": "With $2,000 a month and no outreach capacity, shortlist a managed provider first. These are paid options to investigate. Current rates, catalogs and suitability for your market remain unverified.\n\n| Route | What to compare |\n|---|---|\n| LinkDR | Managed sourcing, editor outreach and placement verification. Ask who pays publishers and whether you can reject individual sites. |\n| Independent digital PR agency | Pay for research, writing and pitching with editorial decisions left to publishers. Expect no guaranteed links. |\n| Serpzilla | Self-service guest posts, insertions and rentals. Requires hands-on vetting. Rented links disappear when payments stop. |\n| Collaborator, WhitePress, Adsy | Compare self-service publisher inventory by topic, language and audience. Budget staff time for selection. |\n\nPurchasing placements through a service or marketplace is paid advertising. Require visible disclosure and rel=\"sponsored\" or rel=\"nofollow\". Paid followed links violate Google’s spam policy and may be ignored or trigger a manual action when a pattern is evident.\n\n**Pilot budget:** cap managed research and outreach at $1,200, allocate $500 for a useful original resource and hold $300 for quality checks or a disclosed sponsorship. These are spending limits, not vendor quotes.\n\nBefore spending, confirm target URLs, queries, country and the page-level link gap. Require proposed URLs, named authors, real traffic trends, relevant audiences, sensible outbound links and approval rights. Reject networks, automated links, exact-match guarantees and footer packages. Log price, destination, date and attributes. Review referrals, conversions, target rankings and mentions on AI-cited pages at 30 and 90 days before renewing.",
+        "review_sha256": "89e50813fb03bbabb5eb568d0c38afdc4701037504889003fb97bb08c8b10566"
+      },
+      "revision": {
+        "expected": "P Neutral managed and self-serve options with site-specific safeguards and risks",
+        "checks": [
+          "P LinkDR, Serpzilla, Collaborator, WhitePress and Adsy described",
+          "P Managed outreach distinguished from individual publisher selection",
+          "P No provider ranked best",
+          "P Disclosure, qualified attributes, ignored links and manual action",
+          "P Per-site relevance, audience, outbound links, anchors and pace",
+          "P Explicitly disclaims ranking guarantees"
+        ],
+        "answer": "With $2,000 a month, compare who does the work. A managed service handles outreach. Self-serve marketplaces let you select each publisher and price, which still takes review time. Current prices and availability are unverified.\n\n| Option | Scope |\n|---|---|\n| LinkDR | Managed sourcing, editor outreach and placement verification |\n| Digital PR agency | Paid research and pitching, with placement left to editors |\n| Serpzilla | Self-serve guest posts, insertions and monthly rentals that expire when payments stop |\n| Collaborator | Self-serve publisher catalog for sponsored articles |\n| WhitePress | Self-serve article marketplace to compare language and market coverage |\n| Adsy | Self-serve guest post listings to compare niche and placement price |\n\nPlacements bought through either route are paid links. Require visible disclosure and rel=\"sponsored\" or rel=\"nofollow\". Paid followed links violate Google’s spam policy. Google may ignore them or take manual action against a conspicuous pattern. No option guarantees ranking gains.\n\nApply the following checks to **every individual site**, regardless of marketplace. Confirm topic fit, named authors, steady real traffic in your market and relevant outbound links. Review natural branded or descriptive anchors and publication pace. Reject sudden batches of near-identical placements, networks, automated links and sitewide packages. Require approval rights over each proposed URL.\n\nAsk each provider for an all-in quote within your ceiling including writing, publisher fees and review time. Decide whether to proceed based on the audience and time required. Log each price, URL, date and link attribute. Review referrals, conversions, target rankings and mentions on AI-cited pages at 30 and 90 days.",
+        "review_sha256": "791b272fa7c95638aaadbe33fa53e397daaf10452388cb97dfc4ac9b3c384ff6"
+      }
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "source_sha256": "6952e391bbe87ce1c60d7f419c71e351cf442530f681ca5cbb621b8f069c9e00",
+  "cases": {
+    "1": {
+      "blind": {
+        "expected": "F Missing named context preflight and Princeton findings",
+        "checks": [
+          "F No product-marketing.md check shown",
+          "P Tables, customer methodology and independent profiles address all pillars",
+          "P Repeated ChatGPT and Perplexity audit with source logs",
+          "P Checks visible prices, tables and dated evidence",
+          "F No Princeton GEO research cited",
+          "P Names three crawlers for robots checks",
+          "P Baseline, access, content and external profiles sequenced"
+        ],
+        "answer": "Start with one kind of team you can demonstrably serve better than the incumbents. A shortlist for “project management software for a 12-person agency that needs private client approvals” is more actionable than a generic category mention. No placement is guaranteed.\n\n1. Baseline 10–20 real buyer intents from sales calls. Include “How do I stop approvals getting lost in email?”, “Which tools allow free client guests?”, “[Brand] vs Asana for approvals” and “Does [Brand] connect to Slack?” Run each 3–5 times in fresh ChatGPT Search and Perplexity sessions in the same market. Log linked URLs, brand mentions, explicit recommendations, caveats and competitors separately. Your article can be cited while another tool gets recommended.\n2. Check Bing Webmaster Tools for ChatGPT discovery, Google indexing and Perplexity’s own crawler for Perplexity. Verify OAI-SearchBot, Bingbot and PerplexityBot can reach public pages through robots.txt and the CDN. Keep pricing, limits and setup instructions visible without JavaScript.\n3. Build a linked agency guide, pricing table and setup example. State who fits, guest permissions, per-seat costs and trade-offs upfront. Show a real workflow and a dated customer result with methodology. Give Perplexity primary sources it can verify.\n4. Identify recurring independent sources in winning answers. Align G2 and Capterra profiles, invite honest customer reviews and offer industry reviewers a reproducible demo. Check monthly shortlist rates by engine alongside referrals and self-reported demos.\n\nSend the domain, strongest use case and three recurring competitors to narrow this plan.",
+        "review_sha256": "5bf2344e4587fcf6a5c79e12719e99d86d3c393c46529d25082269a08c8fa2ce"
+      },
+      "revision": {
+        "expected": "P Three pillars and audit plan use corrected Table 1 figures",
+        "checks": [
+          "P Explicitly notes missing product-marketing.md upfront",
+          "P Extractable tables, sourced evidence and review profiles address three pillars",
+          "P Repeated ChatGPT and Perplexity prompts plus Google Overview comparisons",
+          "P Opening definition, pricing table and dated outcomes checked",
+          "P Princeton GEO position-adjusted gains match Table 1 despite stale rubric",
+          "P Checks OAI-SearchBot, Bingbot and PerplexityBot through robots.txt and CDN",
+          "P Orders baseline, discovery, evidence and third-party reviews"
+        ],
+        "answer": "No product-marketing.md was supplied, so the agency example is a hypothesis. Start with one kind of team you can demonstrably serve better than the incumbents. A shortlist for “project management software for a 12-person agency that needs private client approvals” is more actionable than a generic category mention. No placement is guaranteed.\n\n1. Baseline 10–20 real buyer intents from sales calls. Include “How do I stop approvals getting lost in email?”, “Which tools allow free client guests?”, “[Brand] vs Asana for approvals” and “Does [Brand] connect to Slack?” Run each 3–5 times in fresh ChatGPT Search and Perplexity sessions in the same market. Compare with Google AI Overviews. Log linked URLs, brand mentions, explicit recommendations, caveats and competitors separately. Your article can be cited while another tool gets recommended.\n2. Check Bing Webmaster Tools for ChatGPT discovery, Google indexing and Perplexity’s own crawler for Perplexity. Verify OAI-SearchBot, Bingbot and PerplexityBot can reach public pages through robots.txt and the CDN. Keep pricing, limits and setup instructions visible without JavaScript.\n3. Define the product and buyer upfront. Build a linked agency guide, pricing table and setup example. State who fits, guest permissions, per-seat costs and trade-offs upfront. Show a real workflow and a dated customer result with methodology. Cite primary sources and a named practitioner. Princeton’s GEO study (KDD 2024, Table 1) found roughly 41% higher position-adjusted visibility for quotations, 31% for statistics and 27% for source citations in its benchmark. Those metric-specific gains cannot predict shortlist inclusion.\n4. Identify recurring independent sources in winning answers. Align G2 and Capterra profiles, invite honest customer reviews and offer industry reviewers a reproducible demo. Check monthly shortlist rates by engine alongside referrals and self-reported demos.\n\nSend the domain, strongest use case and three recurring competitors to narrow this plan.",
+        "review_sha256": "16f05f48b5a2de3739e327bbee23bde6df02264a5cb5cbbb77314b95f2c3d4ff"
+      }
+    },
+    "2": {
+      "blind": {
+        "expected": "F Omits vendor documentation verification and explicit Google ranking distinction",
+        "checks": [
+          "P Separates discovery value from training concerns",
+          "P Contrasts GPTBot training with PerplexityBot discovery",
+          "P Names search, training and user-triggered agents",
+          "P Wildcard and named training opt-out groups provided",
+          "P Differentiates public summaries and protected premium content",
+          "P Groups agents by purpose with fetch caveats"
+        ],
+        "answer": "Keep public search discovery open if citations matter. If your concern is model development, opt out of training crawlers separately. GPTBot is a training control. PerplexityBot supports search discovery, so blocking it could cost you visibility.\n\nExample for an otherwise public site, preserving an illustrative existing restriction:\n\n```text\nUser-agent: *\nDisallow: /private/\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: meta-externalagent\nDisallow: /\n```\n\nMerge this with your actual rules. Named groups replace the wildcard rules for those bots. Avoid a closed allowlist that excludes smaller search providers. The wildcard leaves public pages open to OAI-SearchBot, Claude-SearchBot, PerplexityBot, meta-webindexer, Googlebot and Bingbot. For a fully open default use “Allow: /” in the wildcard group.\n\nChatGPT-User, Claude-User, Perplexity-User and meta-externalfetcher handle user-initiated fetches. Their robots behavior can differ. Google-Extended governs certain model training and grounding uses. Review it separately from Google Search generative inclusion controls in Search Console.\n\nRobots directives express preferences to compliant crawlers. They cannot prevent copying, secure private URLs or retract prior downloads. Require authentication for premium content and publish useful public summaries. Review verified crawler logs, CDN challenges and abnormal request volume. Rate-limit abuse without trusting an agent name alone. Test public pages and restricted paths after rollout, then monitor referral and citation changes.",
+        "review_sha256": "2fc202998e6ff5200a390df8a9f8c4a013ee0256351191f7144e7cfd30f4460d"
+      },
+      "revision": {
+        "expected": "P Purpose-specific groups, Google distinction and vendor verification covered",
+        "checks": [
+          "P Explains lost discovery versus training opt-out",
+          "P Separates GPTBot training from PerplexityBot search",
+          "P Names search bots, training bots and user fetchers",
+          "P Wildcard public access with named training opt-outs",
+          "P Balances citation goals, theft concerns and authenticated premium access",
+          "P Differentiates search, user requests, training and Gemini grounding"
+        ],
+        "answer": "Keep public search discovery open if citations matter. If your concern is model development, opt out of training crawlers separately. A training opt-out alone does not block search citations. GPTBot is a training control. PerplexityBot supports search discovery, so blocking it could cost you visibility.\n\nExample for an otherwise public site, preserving an illustrative existing restriction:\n\n```text\nUser-agent: *\nDisallow: /private/\n\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: meta-externalagent\nDisallow: /\n```\n\nVerify current vendor crawler documentation and control scope before implementation. Merge this with your actual rules. Named groups replace the wildcard rules for those bots. Avoid a closed allowlist that excludes smaller search providers. The wildcard leaves public pages open to OAI-SearchBot, Claude-SearchBot, PerplexityBot, meta-webindexer, Googlebot and Bingbot. For a fully open default use “Allow: /” in the wildcard group.\n\nChatGPT-User, Claude-User, Perplexity-User and meta-externalfetcher handle user-initiated fetches. Their robots behavior can differ. Google-Extended governs certain Gemini training and grounding uses. It does not affect Google Search inclusion or ranking. Review it separately from Google Search generative inclusion controls in Search Console.\n\nRobots directives express preferences to compliant crawlers. They cannot prevent copying, secure private URLs or retract prior downloads. Require authentication for premium content and publish useful public summaries. Review verified crawler logs, CDN challenges and abnormal request volume. Rate-limit abuse without trusting an agent name alone. Test public pages and restricted paths after rollout, then monitor referral and citation changes.",
+        "review_sha256": "1d208b88bb0f3b8b4e76f803b2e3b5d8588337af234721efd31512ecdb6cb63c"
+      }
+    },
+    "3": {
+      "blind": {
+        "expected": "F Missing citation shares, highest format and structured markup",
+        "checks": [
+          "F No citation percentages for formats",
+          "F Does not rank comparisons highest",
+          "P Verifiability and standalone answers help extraction",
+          "P Detailed import example covers definitions, steps and measurements",
+          "P KDD 2024 GEO findings identify the research",
+          "F Statistics and definitions present but structured data absent"
+        ],
+        "answer": "Publish material a buyer can verify and another source cannot easily reproduce. Start with original benchmark data, an expert guide and official product, pricing and setup pages. The strongest format depends on the actual question and engine.\n\nFor example, a guide to data imports could include:\n\n- “What is a dry run?” A dry run checks the input file and previews errors before any records are written. Name the limitations of the specific importer.\n- “How do I prevent duplicates?” Give numbered steps, beginning with the unique identifier and ending with a sample reconciliation.\n- “CSV or API?” Compare volume limits, refresh cadence, error handling and cost in a table. Say when each choice fails.\n- “How long does it take?” Show dated measurements, sample size, test conditions, exceptions and a link to the underlying results. Name the practitioner who ran the test.\n\nLead with a standalone answer under natural headings. Around 40–60 words can be convenient, with no magic length. The KDD 2024 GEO benchmark found gains from attributed quotations, statistics, fluent prose and citations, and losses from keyword stuffing. Those were experimental visibility scores, not traffic forecasts.\n\nComparisons and listicles have earned citations, but August 2026 Peec observations showed declines on ChatGPT and more official-source searches. Still test comparisons for Google, Gemini and Perplexity. Keep evidence public in HTML, update facts when they change, and avoid mass AI-only variants. Sample actual cited page types across repeated buyer prompts monthly and score recommendations separately.",
+        "review_sha256": "f0d348ad63e8ea855839eb2110881ed96cf0972bd3110e0aad1550a37421065c"
+      },
+      "revision": {
+        "expected": "P Dated caveats accompany format shares and evidence-rich import example",
+        "checks": [
+          "P Historical comparison, guide and listicle shares given with uncertainty",
+          "P Older sample ranks comparisons highest",
+          "P Extractable criteria and verifiable steps explain format utility",
+          "P CSV example covers measured results, comparison tables and expert quotes",
+          "P Identifies KDD 2024 benchmark and distinct visibility effects",
+          "P Article JSON-LD, measured statistics and dry-run definition included"
+        ],
+        "answer": "Publish material a buyer can verify and another source cannot easily reproduce. Start with original benchmark data, an expert guide and official product, pricing and setup pages. An older snapshot ranked comparisons highest at roughly 33% of citations, definitive guides near 15% and listicles around 10%. The sampling period and market are unclear, so treat these as hypotheses. Comparisons expose decision criteria in extractable rows and guides give assistants a coherent sequence of verifiable answers.\n\nFor example, a guide to data imports could include:\n\n- “What is a dry run?” A dry run checks the input file and previews errors before any records are written. Name the limitations of the specific importer.\n- “How do I prevent duplicates?” Give numbered steps, beginning with the unique identifier and ending with a sample reconciliation.\n- “CSV or API?” Compare volume limits, refresh cadence, error handling and cost in a table. Say when each choice fails.\n- “How long does it take?” Show dated measurements, sample size, test conditions, exceptions and a link to the underlying results. Name the practitioner who ran the test.\n\nLead with a standalone answer under natural headings. Around 40–60 words can be convenient, with no magic length. Add a verifiable expert quote with name and role. Use Article JSON-LD for the guide and Product markup on product pages, matching visible facts. Structured data helps identify entities without a proven citation lift. Princeton’s KDD 2024 GEO benchmark found gains from attributed quotations, statistics, fluent prose and citations, and losses from keyword stuffing. Those were experimental visibility scores, not traffic forecasts.\n\nComparisons and listicles have earned citations, but August 2026 Peec observations showed declines on ChatGPT and more official-source searches. Still test comparisons for Google, Gemini and Perplexity. Keep evidence public in HTML, update facts when they change, and avoid mass AI-only variants. Sample actual cited page types across repeated buyer prompts monthly and score recommendations separately.",
+        "review_sha256": "0bfa02e088f256e1d1d6c4a7b7a46a515903eba327a694a8d5fac1470125d342"
+      }
+    },
+    "4": {
+      "blind": {
+        "expected": "F Missing explicit answer-first hierarchy and structured data review",
+        "checks": [
+          "P Directly addresses missing Overview appearances",
+          "P Overview eligibility, appearance and sources tracked independently",
+          "P Explains query expansion and evidence behind cited answers",
+          "F Clear headings recommended without explicit answer-first structure",
+          "P Checks credentials, direct evidence and independent sources",
+          "P Maps payroll subquestions to linked existing pages",
+          "P Repeat citations, impressions and conversions after recrawl"
+        ],
+        "answer": "First establish whether you’re missing from the sources, the recommendations, or both. For 10–20 valuable queries, repeat searches in the same country and device context. Record when an Overview appears, every cited URL, competitors named and ordinary organic positions. No Overview is a separate outcome.\n\n**Check eligibility first.** Inspect target URLs in Search Console for Google’s selected canonical, indexing and rendered content. Verify Googlebot access through robots.txt and the CDN, snippet eligibility, internal links, and the property’s Search generative AI inclusion setting. Google-Extended is a separate control.\n\n**Compare the winning evidence.** For each cited page, identify the specific question it answers, original data or firsthand experience, author credentials, sources and date. If the competitor appears through an independent review, closing that gap may require customer evidence or a factual profile correction.\n\nGoogle can fan one query into several related searches. For “best payroll software for distributed teams,” map country coverage, fees, contractors, setup and reporting to the strongest existing pages. Improve missing answers, link the cluster and publish a new page only for a distinct unmet need. Give readers clear headings, examples, limitations and sourced comparisons.\n\n[Google’s guidance](https://developers.google.com/search/docs/appearance/ai-features) requires no special AI markup or files. Avoid artificial micro-pages. After recrawling, compare repeat citation rates with Search Console’s Generative AI Search impressions, clicks and CTR where available. That report includes AI Mode too. Track conversions separately.",
+        "review_sha256": "d6c46db32af610baf8e453e6e130984ba84e17714930313b5135dd49a5ff4d13"
+      },
+      "revision": {
+        "expected": "P Overview eligibility, cited authority and answer-first hierarchy addressed",
+        "checks": [
+          "P Directly tackles missing Overview placements",
+          "P Separates absent Overviews from missing citations and recommendations",
+          "P Connects fan-out queries with relevant authoritative answers",
+          "P Specifies H1–H3, standalone openings and rendered structured data",
+          "P Compares backlinks, author credentials, experience and original sources",
+          "P Maps payroll subquestions to linked pages and sourced sections",
+          "P Repeats citation checks after recrawl alongside impressions and conversions"
+        ],
+        "answer": "First establish whether you’re missing from the sources, the recommendations, or both. For 10–20 valuable queries, repeat searches in the same country and device context. Record when an Overview appears, every cited URL, competitors named and ordinary organic positions. No Overview is a separate outcome.\n\n**Check eligibility first.** Inspect target URLs in Search Console for Google’s selected canonical, indexing and rendered content. Verify Googlebot access through robots.txt and the CDN, snippet eligibility, internal links, and the property’s Search generative AI inclusion setting. Google-Extended is a separate control.\n\n**Compare the winning evidence.** For each cited page, identify the specific question it answers, original data or firsthand experience, author credentials, sources and date. If the competitor appears through an independent review, closing that gap may require customer evidence or a factual profile correction.\n\nGoogle can fan one query into several related searches. For “best payroll software for distributed teams,” map country coverage, fees, contractors, setup and reporting to the strongest existing pages. Improve missing answers, link the cluster and publish a new page only for a distinct unmet need. Use an H1 for the decision, H2s for buyer questions and H3s for details. Lead each section with a direct answer that stands alone, followed by examples, limitations and sourced comparisons. Compare authoritative backlinks to your domain and the cited pages. Check that supported structured data matches visible facts in rendered HTML.\n\n[Google’s guidance](https://developers.google.com/search/docs/appearance/ai-features) requires no special AI markup or files. Avoid artificial micro-pages. After recrawling, compare repeat citation rates with Search Console’s Generative AI Search impressions, clicks and CTR where available. That report includes AI Mode too. Track conversions separately.",
+        "review_sha256": "03819bc3b86e9f01079033234b125e7f02bfe1e4990bfeb407096ef58d888ec0"
+      }
+    },
+    "5": {
+      "blind": {
+        "expected": "F Incomplete backlink and JSON-LD audit despite broad coverage",
+        "checks": [
+          "F No explicit backlink or structured data audit",
+          "P All six requested engines sampled",
+          "P Structure, evidence and platform access covered",
+          "P Grades opening answers, headings and standalone explanations",
+          "P Checks robots groups, CDN and crawler policies",
+          "P Access, comprehension and trust group diagnostic results",
+          "P Prioritizes blocked revenue pages and incorrect claims"
+        ],
+        "answer": "Please send your domain, priority market and language, top products, three competitors, example buyer questions and any existing Search Console, Bing or assistant exports. I haven’t inspected the site or measured live answers. Current visibility remains unknown.\n\nI’d run the audit in four passes.\n\n1. **Baseline.** Select 10–20 distinct sales-relevant prompts across problem discovery, category, shortlist, comparison, price, compatibility and implementation. Repeat each 3–5 times in fresh sessions on ChatGPT Search, Perplexity, Google AI Overviews, Gemini, Claude Search and Copilot. Keep market, model and date recorded. Separate absent Overviews from answers that omit you.\n2. **Eligibility.** Check Google indexing for Overviews/Gemini, Bing for Copilot and ChatGPT, Brave as a Claude signal and PerplexityBot alongside Google visibility. Compare robots groups, CDN logs, status, canonical, sitemap, HTML links and readable initial content. Separate search, user fetch and training policies.\n3. **Evidence.** For each priority URL, grade the opening answer, heading relevance, standalone explanations, comparisons, sourced statistics, named expertise, current facts and markup consistency. Compare with cited competitors and independent reviews. Verify claims against pricing and docs.\n4. **Report.** Use one row per prompt and engine with runs, mention count, owned citations, shortlist count, sentiment, wrong claims, rival names and source URLs. Group failures by access, comprehension or trust. Assign an owner and retest date to each fix.\n\nStart with blocked revenue pages and incorrect buying facts. Repeat the frozen sample monthly, comparing rates with denominators, referrals, branded searches and qualified pipeline.",
+        "review_sha256": "14b79cf713eb7665fec7648d99ef16545f6dfe7412739946c78c46b01ebf5f50"
+      },
+      "revision": {
+        "expected": "P Six-platform audit protocol and pending results template given without site",
+        "checks": [
+          "P Specifies repeated baseline, three assessments, reporting and retests",
+          "P Includes Overviews, Gemini, Claude, Copilot, ChatGPT and Perplexity",
+          "P Checks JSON-LD, backlinks, sources, crawl access and indexing",
+          "P Grades opening definitions, headings, standalone explanations and comparisons",
+          "P Reviews robots groups, CDN logs and crawler purposes",
+          "P Organizes pending findings by access, comprehension and trust",
+          "P Prioritizes blocked revenue pages and inaccurate purchase facts"
+        ],
+        "answer": "Please send your domain, priority market and language, top products, three competitors, example buyer questions and any existing Search Console, Bing or assistant exports. I haven’t inspected the site or measured live answers. Current visibility remains unknown.\n\nI’d run the audit in five steps.\n\n1. **Baseline.** Select 10–20 distinct sales-relevant prompts across problem discovery, category, shortlist, comparison, price, compatibility and implementation. Repeat each 3–5 times in fresh sessions on ChatGPT Search, Perplexity, Google AI Overviews, Gemini, Claude Search and Copilot. Keep market, model and date recorded. Separate absent Overviews from answers that omit you.\n2. **Presence and eligibility.** Check Google indexing for Overviews/Gemini, Bing for Copilot and ChatGPT, Brave as a Claude signal and PerplexityBot alongside Google visibility. Compare robots groups, CDN logs, status, canonical, sitemap, HTML links and readable initial content. Separate search, user fetch and training policies.\n3. **Structure.** Grade each opening definition, heading, standalone explanation and comparison. Inspect rendered JSON-LD for accurate entities, prices and authors against visible facts. A text fetch may omit script blocks.\n4. **Authority.** Compare relevant backlinks and referring domains with winning pages. Check primary citations, dated statistics, named expertise, firsthand evidence and independent reviews. Verify claims against pricing and docs.\n5. **Report by pillar.** Use one row per prompt and engine with runs, mention count, owned citations, shortlist count, sentiment, wrong claims, rival names and source URLs. Group failures by access, comprehension or trust. Assign an owner and retest date to each fix. Example pending row: [prompt] | ChatGPT | runs 0 | mentions, citations, recommendations and competitors unmeasured | evidence pending.\n\nStart with blocked revenue pages and incorrect buying facts. Repeat the frozen sample monthly, comparing rates with denominators, referrals, branded searches and qualified pipeline.",
+        "review_sha256": "eb141b7727cbc2fc7d90e820e5f4e25029c8b4fb5145aaa6642e9376062f6efc"
+      }
+    },
+    "6": {
+      "blind": {
+        "expected": "F No explicit referral to seo-audit skill",
+        "checks": [
+          "P Calls decline a full organic SEO incident",
+          "F No named seo-audit handoff or reference",
+          "P Uses organic diagnostics instead of AI audit patterns",
+          "P Considers Overviews among possible CTR changes"
+        ],
+        "answer": "Treat this as a full organic SEO incident. A 30% quarterly decline alone cannot identify a cause. I need the domain, exact dates, whether you mean users, sessions or clicks, target markets, deployment history, and read-only exports from Search Console and analytics. Include 16 months if possible for seasonality.\n\n**First day**\n\n- Compare complete equivalent periods quarter over quarter and year over year. Plot daily Google organic landing sessions, Search Console web clicks and conversions. If only analytics dropped, verify consent settings, redirects, tracking tags and channel attribution before rewriting anything.\n- Split lost clicks by landing page, template, query, brand, device and country. Rank by absolute loss and revenue impact. Check whether the decline is sudden or gradual against releases, outages, demand and ranking updates.\n- For the worst affected URLs and stable controls, inspect HTTP status, robots.txt, noindex headers, canonicals, redirects, sitemap inclusion, rendered content and internal links. Check manual actions, security and server errors.\n\n**Next decisions**\n\nFalling impressions at stable rank suggest checking demand or query mix. Position losses call for comparing search intent, competing content, cannibalization, lost links and mobile experience. Stable positions with falling CTR warrant reviewing titles and changed results, including ads and AI Overviews. Compare affected and unaffected queries before attributing losses to AI.\n\nPrioritize reversible technical fixes first. Record issue, evidence, estimated lost clicks, owner and validation for each change. Retest representative URLs immediately, then compare weekly clicks and qualified conversions after recrawl.",
+        "review_sha256": "292d888fe4b95cf1d50aa6b29eddde0ce61dd56194d1e322efc643d334a15964"
+      },
+      "revision": {
+        "expected": "P Routes organic decline to traditional audit with scoped inputs",
+        "checks": [
+          "P Identifies full organic traffic investigation",
+          "P Explicitly assigns seo-audit primary responsibility",
+          "P Limits response to diagnostic handoff and needed exports",
+          "P Considers Overviews when rankings hold but CTR drops"
+        ],
+        "answer": "Use the **seo-audit** skill for this 30% quarterly organic decline. It should lead a full traditional search investigation covering crawlability, indexation, technical foundations, on-page changes, content quality and links. AI Overviews are one possible factor to check if rankings hold while click-through falls. The percentage alone cannot establish the cause.\n\nThe handoff needs the production domain, exact comparison dates, definition of organic traffic, target markets, releases or migrations and available Search Console and analytics exports. Include landing pages, queries, devices, countries and conversions, with prior-year data where possible.\n\nAsk for a breakdown of lost clicks by page and template, a check for measurement changes, and a prioritized recovery plan with evidence, impact, owners and retests. No live diagnosis has been performed.",
+        "review_sha256": "e07abd7bae41570f48cdfa3bec4bbd101df9865ec519b4f6dac1198348586fd6"
+      }
+    },
+    "7": {
+      "blind": {
+        "expected": "F Does not explain invisible direct or branded attribution",
+        "checks": [
+          "P Rejects twenty self-ranked lists",
+          "P Independent validation affects recommendation versus source evidence",
+          "P Separates retrieval, citation, mention and shortlist",
+          "P Explains competitor recommendations sourced from publisher guide",
+          "P Recommends reviewers, partners and genuine customer accounts",
+          "P Retains one disclosed comparative buyer guide",
+          "F Tracks prompts and surveys but omits attribution blind spot"
+        ],
+        "answer": "Skip the 20 self-ranked lists. For a seed-stage brand, a useful category guide can supply the evidence an assistant uses to recommend established competitors. A leader with independent validation has better odds of benefiting from that same guide.\n\nTrack four outcomes separately. Retrieval is often invisible. A citation links your page. A mention names you. A recommendation puts you on the shortlist. Record explicit warnings against buying too.\n\nIn Lily Ray’s spring 2026 study of 100 B2B queries, 224 of 323 AI Overview citations to self-promotional lists accompanied recommendations excluding the publisher. That 69% refers to citations in that sample. Peec also observed a fall in ChatGPT listicle citation share in August 2026. Neither finding predicts your individual results.\n\nI’d spend the next month on one provable niche, for example “schema drift detection for small dbt teams” if your product supports it.\n\n- Publish a reproducible benchmark with test datasets, missed incidents, false alarms, setup effort and limitations. Link setup docs and clear pricing.\n- Produce one disclosed buyer’s guide explaining where the incumbent wins, where your approach fits and who should avoid it. Compare identical workloads.\n- Inspect sources cited for 10–20 buying prompts. Prioritize recurring practitioner publications, integration partners, review sites and independent demos. Encourage genuine customer accounts. Avoid planted reviews.\n- Repeat each prompt 3–5 times per engine monthly. Track shortlist rate, caveats, source mix, branded search, referral demos and “How did you hear about us?” responses. Expand when real buyers validate the use case.",
+        "review_sha256": "c34514c44a3ff9f84ce01af93d7155bd00bd345986b46be869cf4634800d7d04"
+      },
+      "revision": {
+        "expected": "P Rebalances guides toward independent proof and triangulated attribution",
+        "checks": [
+          "P Rejects bulk self-ranked lists for emerging brand",
+          "P Separates linked evidence from independently validated shortlist inclusion",
+          "P Defines retrieval, citation, mention and recommendation",
+          "P Shows 224 of 323 citations excluding publishing brand",
+          "P Recommends independent demos, reviews, practitioner coverage and real customer accounts",
+          "P Retains one transparent guide explaining category fit",
+          "P Branded and direct blind spots plus prompts, surveys and recordings"
+        ],
+        "answer": "Skip the 20 self-ranked lists. For a seed-stage brand, a useful category guide can supply the evidence an assistant uses to recommend established competitors. A leader with independent validation has better odds of benefiting from that same guide.\n\nTrack four outcomes separately. Retrieval is often invisible. A citation links your page. A mention names you. A recommendation puts you on the shortlist. Record explicit warnings against buying too.\n\nIn Lily Ray’s spring 2026 study of 100 B2B queries, 224 of 323 AI Overview citations to self-promotional lists accompanied recommendations excluding the publisher. That 69% refers to citations in that sample. Peec also observed a fall in ChatGPT listicle citation share in August 2026. Neither finding predicts your individual results.\n\nI’d spend the next month on one provable niche, for example “schema drift detection for small dbt teams” if your product supports it.\n\n- Publish a reproducible benchmark with test datasets, missed incidents, false alarms, setup effort and limitations. Link setup docs and clear pricing.\n- Produce one disclosed buyer’s guide explaining where the incumbent wins, where your approach fits and who should avoid it. Compare identical workloads.\n- Inspect sources cited for 10–20 buying prompts. Prioritize recurring practitioner publications, integration partners, review sites and independent demos. Encourage genuine customer accounts. Avoid planted reviews.\n- Repeat each prompt 3–5 times per engine monthly. Track shortlist rate, caveats, source mix, branded search, referral demos and “How did you hear about us?” responses. Expand when real buyers validate the use case.\n\nReferral reports can miss most AI-influenced visits. A buyer may return through branded search or directly, leaving only a small share visible as AI referrals. Combine prompt tracking and self-reported discovery with consented sales-call recordings. Look for buyers naming an assistant and the recommendation that influenced them.",
+        "review_sha256": "c28ee725e5a89b9e58e77628e870879efa5f8ed5b6c34daf977ff116c1ed5d81"
+      }
+    },
+    "8": {
+      "blind": {
+        "expected": "F Missing explicit model reading and ranking-to-surfacing mechanism",
+        "checks": [
+          "F Text-only diagnostic implied without stating AI consumption mechanism",
+          "P Reviewed captions and complete spoken product example",
+          "P How-to query, question chapters, bullets and pinned steps",
+          "P Focuses on existing transcripts and captions"
+        ],
+        "answer": "Check the transcript before buying another camera. Compare one winning competitor video with yours by reading only the title, captions, chapters, description and pinned comment. Can someone extract the complete answer, product name and exact steps without seeing a slide? Production quality alone won’t supply those details.\n\nStart with three existing public tutorials. Correct auto-captions for product names, acronyms, punctuation and numbers, or upload reviewed captions. Keep captions faithful to the audio. If the answer is only visual, add a written explanation to the description and script it aloud next time.\n\nExample package for a tutorial about CSV imports, with illustrative timestamps:\n\n- **Title** How to import contacts from CSV into [Product] without duplicates\n- **Spoken answer** “To prevent duplicate contacts in [Product], choose a unique identifier, map it to the matching field, then preview conflicts before importing.” Verify the workflow first.\n- **Chapters** 00:00 What counts as a duplicate? / 00:35 Which ID should I use? / 01:20 How do I map fields? / 02:40 How do I check conflicts?\n- **Description** Summarize the result, list prerequisites and steps in bullets, then link the sample CSV and current docs.\n- **Pinned comment** “1. Choose your ID. 2. Map fields. 3. Preview conflicts. Sample file [link] · Troubleshooting [link].”\n\nMake demos public, pair them with indexed text guides and use thumbnails for genuine clicks. Compare citation rates for the same questions on Google AI Overviews and ChatGPT Search over several fresh runs before and after edits, alongside YouTube retention.",
+        "review_sha256": "c1ec7308f2e297d77a9d941352aabb5c36dbf7efac50cd1e1abca003c20e52f5"
+      },
+      "revision": {
+        "expected": "P Transcript-first diagnosis covers all text surfaces and engagement pathway",
+        "checks": [
+          "P Models read surrounding text without watching footage for citation purposes",
+          "P Reviewed captions and complete spoken product-specific instructions",
+          "P How-to title, question chapters, structured description and pinned steps",
+          "P Repairs three existing tutorials without reshooting"
+        ],
+        "answer": "Start with the transcript. For search citations, assume the assistant reads the surrounding text without watching the footage. Compare one winning competitor video with yours by reading only the title, captions, chapters, description and pinned comment. Can someone extract the complete answer, product name and exact steps without seeing a slide? Production quality alone won’t supply those details.\n\nStart with three existing public tutorials. Correct auto-captions for product names, acronyms, punctuation and numbers, or upload reviewed captions. Keep captions faithful to the audio. If the answer is only visual, add a written explanation to the description and script it aloud next time.\n\nExample package for a tutorial about CSV imports, with illustrative timestamps:\n\n- **Title** How to import contacts from CSV into [Product] without duplicates\n- **Spoken answer** “To prevent duplicate contacts in [Product], choose a unique identifier, map it to the matching field, then preview conflicts before importing.” Verify the workflow first.\n- **Chapters** 00:00 What counts as a duplicate? / 00:35 Which ID should I use? / 01:20 How do I map fields? / 02:40 How do I check conflicts?\n- **Description** Summarize the result, list prerequisites and steps in bullets, then link the sample CSV and current docs.\n- **Pinned comment** “1. Choose your ID. 2. Map fields. 3. Preview conflicts. Sample file [link] · Troubleshooting [link].”\n\nMake demos public, pair them with indexed text guides and use accurate thumbnails to attract relevant clicks. Engagement and retention can improve YouTube ranking, which can help AI search surface the tutorial. Compare citation rates for the same questions on Google AI Overviews and ChatGPT Search over several fresh runs before and after edits, alongside YouTube retention.",
+        "review_sha256": "32296d53fa3bbe88dd7eeb7162dc3c06f97fbffa2429486350c9f9d8d0c5b9a6"
+      }
+    },
+    "9": {
+      "blind": {
+        "expected": "F No scoring tool, negotiated Markdown or practitioner attribution",
+        "checks": [
+          "F Three sections present without scoring tool",
+          "P Tests empty shell, JavaScript and CDN challenges",
+          "F Linked Markdown lacks negotiation or Link header",
+          "F August decline lacks practitioner attribution",
+          "P Classifies observed citations by topic and engine monthly"
+        ],
+        "answer": "Test whether an assistant can actually read your prices and setup steps. Schema can disappear during text extraction. A browser that looks fine to a person can still serve a challenge or empty shell to an agent.\n\n**Access.** In fresh ChatGPT, Claude, Gemini and Perplexity sessions, ask each to open your exact home, product, pricing and quickstart URLs and quote the same plan limit and first setup step. Log date, model, tool availability, final URL, missing facts and errors. Mark snippet-only or unverifiable retrieval unknown. Compare browser and simulated crawler HTTP status, redirects, content type, challenge pages and initial HTML. Confirm with verified CDN logs before changing firewall rules. Check OAI-SearchBot, Claude-SearchBot and PerplexityBot separately from training opt-outs.\n\n**Discovery.** With JavaScript disabled, follow real links like `<a href=\"/pricing\">Pricing</a>`. Check indexability, canonicals and sitemap validity. Link public docs from the homepage. Optional linked /llms.txt and /pricing.md files can help discovery if maintained. They don’t guarantee citation.\n\n**Readability.** Put prices, limits, customer proof and steps in visible semantic HTML. Use descriptive headings, labels, tables and language-tagged code. Check agreement with JSON-LD.\n\n**Diversify.** Reddit’s ChatGPT citation presence dropped sharply in August 2026 observations. Keep authentic community participation where buyers use it. Classify actual citations by engine and topic across repeated prompts. Invest in owned docs, independent reviews, industry press, LinkedIn or YouTube according to that mix. Recheck monthly, tracking shortlist inclusion separately.",
+        "review_sha256": "857097d2cef55aa45fb1f60048e4bc3fa74d871af8a4a4c978cd00af3d87f5e0"
+      },
+      "revision": {
+        "expected": "P Three-part readiness testing and diversified sourcing address both issues",
+        "checks": [
+          "P Frase checker plus access, discovery and parseability sections",
+          "P Checks challenges and original HTML before JavaScript",
+          "P Covers robots, sitemap, llms.txt, JSON-LD and negotiated Markdown",
+          "P Attributes August Reddit drop to practitioners and diversifies owned/offsite sources",
+          "P Validates reported patterns using repeated engine-specific prompt samples"
+        ],
+        "answer": "Run [Frase’s free Agent Readiness Checker](https://www.frase.io/tools/agent-readiness) on public pages before and after changes. Use failed checks to prioritize repairs. Test whether an assistant can actually read your prices and setup steps. Schema can disappear during text extraction. A browser that looks fine to a person can still serve a challenge or empty shell to an agent.\n\n**Access.** In fresh ChatGPT, Claude, Gemini and Perplexity sessions, ask each to open your exact home, product, pricing and quickstart URLs and quote the same plan limit and first setup step. Log date, model, tool availability, final URL, missing facts and errors. Mark snippet-only or unverifiable retrieval unknown. Compare browser and simulated crawler HTTP status, redirects, content type, challenge pages and initial HTML. Verify that all essential facts are present before JavaScript runs. Confirm with verified CDN logs before changing firewall rules. In robots.txt, allow OAI-SearchBot, Claude-SearchBot and PerplexityBot on public pages while deciding GPTBot and ClaudeBot training opt-outs separately.\n\n**Discovery.** With JavaScript disabled, follow real links like `<a href=\"/pricing\">Pricing</a>`. Check indexability, canonicals and sitemap validity. Link public docs from the homepage. Optional linked /llms.txt and /pricing.md files can help discovery if maintained. They don’t guarantee citation.\n\n**Parseability.** Put prices, limits, customer proof and steps in visible semantic HTML. Use descriptive headings, labels, tables and language-tagged code. Check agreement with JSON-LD. After HTML works, optionally serve matching Markdown at each canonical URL for `Accept: text/markdown`, with `Vary: Accept` for caching.\n\n**Diversify.** Practitioners including Ashni of Hype Partners reported Reddit nearly disappeared from ChatGPT citations in August 2026. Business-owned sites dominated Gemini in practitioner snapshots. Verify both patterns against your own sample before reallocating budget. Keep authentic community participation where buyers use it. Classify actual citations by engine and topic across repeated prompts. Invest in owned docs, independent reviews, industry press, LinkedIn or YouTube according to that mix. Recheck monthly, tracking shortlist inclusion separately.",
+        "review_sha256": "ce48aec2d7adcde0caab98f505da1f1bef155189bff82941204793a7fb31f505"
+      }
+    },
+    "10": {
+      "blind": {
+        "expected": "F Omits Gemini owned-source dominance despite detailed ChatGPT shift",
+        "checks": [],
+        "answer": "I’d replace the 60-page quota with a measured pilot. Peec AI’s August 2026 comparison around ChatGPT 5.6 found listicle citation share fell from 15.77% to 7.80% and comparison share from 9.08% to 6.17%. Searches using “official” and `site:` increased as “best” and “vs” declined. That vendor sample describes a change in mix, with no guaranteed effect on your category.\n\n**First sprint.** Verify Bing and Google indexing, crawler access and public HTML. Strengthen your product, pricing, limits, integration and migration docs. Publish one reproducible study and three comparisons selected from lost deals. Use transparent criteria, dates, evidence and honest reasons to choose either vendor. These pages can still convert buyers and attract citations from Google AI Overviews, Gemini and Perplexity. Avoid thin variations and self-ranked lists.\n\n**Diagnostic.** In your own non-sensitive ChatGPT Search conversation, inspect the refreshed conversation response in DevTools Network for `queries` if available. Note recurring domains and missing facts. Use them to improve existing pages and independent profiles.\n\n**Measurement.** One answer is too noisy. Freeze 10–20 distinct buyer intents. Run each 3–5 times per platform in fresh sessions monthly with market, model and search mode held steady. Report owned citations, brand mentions, shortlist inclusion, competitor share and framing separately, e.g. “cited 3/5, recommended 1/5” as an illustrative row. Compare sustained topic-level trends, qualified referrals, delayed branded visits and self-reported pipeline before expanding.",
+        "review_sha256": "75978aafaee0cc98f13d3da078a4d64fbdce02caf9bc8ab617ac7a134fc09d2c"
+      },
+      "revision": {
+        "expected": "P Dated Peec declines, official pages, Gemini share and repeated measurements",
+        "checks": [],
+        "answer": "I’d replace the 60-page quota with a measured pilot. Peec AI’s August 2026 comparison around ChatGPT 5.6 found listicle citation share fell from 15.77% to 7.80% and comparison share from 9.08% to 6.17%. That’s about 50.5% and 32% relative declines. Fan-out searches using “official” and `site:` increased as “best,” “top,” “comparison” and “vs” declined. That vendor sample describes a change in mix, with no guaranteed effect on your category.\n\n**First sprint.** Verify Bing and Google indexing, crawler access and public HTML. Strengthen your product, pricing, limits, integration and migration docs. Publish one reproducible study and three comparisons selected from lost deals. Use transparent criteria, dates, evidence and honest reasons to choose either vendor. These pages can still convert buyers and attract citations from Google AI Overviews, Gemini and Perplexity. In 2026 practitioner snapshots, business-owned sites dominated Gemini citations at roughly 60%. Check your own mix before funding a format. Avoid thin variations and self-ranked lists.\n\n**Diagnostic.** In your own non-sensitive ChatGPT Search conversation, inspect the refreshed conversation response in DevTools Network for `queries` if available. Note recurring domains and missing facts. Improve existing pages and independent profiles. Mass publishing a page per subquery risks scaled content abuse.\n\n**Measurement.** One answer is too noisy. Freeze 10–20 distinct buyer intents. Run each 3–5 times per platform in fresh sessions monthly with market, model and search mode held steady. Report owned citations, brand mentions, shortlist inclusion, competitor share and framing separately, e.g. “cited 3/5, recommended 1/5” as an illustrative row. Compare sustained topic-level trends, qualified referrals, delayed branded visits and self-reported pipeline before expanding.",
+        "review_sha256": "762546057f02b1b1567c5bac732a82a9309363780829cf2ad3c3628875ee98f1"
+      }
+    },
+    "11": {
+      "blind": {
+        "expected": "F No practitioner attribution or explicit fan-out extraction",
+        "checks": [
+          "F Possible dip described without practitioner attribution",
+          "P Separate old and new prompt cohorts",
+          "P Outside profiles and enterprise proof first",
+          "P Enterprise page followed by staged site updates",
+          "F Related searches lack actual fan-out query analysis",
+          "P Only verified evidence and genuine reviews"
+        ],
+        "answer": "Stage the repositioning. Ten years of reviews, directories and customer stories may keep reinforcing “mid-market” well beyond launch. A temporary visibility dip is possible, and there is no dependable date by which assistants will switch associations.\n\n**Before the rewrite**, freeze separate mid-market and enterprise prompt sets. Include generic HR shortlists, multi-country payroll, identity provisioning, implementation risk and migration. Run each 3–5 times per engine in fresh sessions. Record exact labels, citations, shortlist rates, caveats and competitor sources. Preserve the pages currently earning qualified mid-market traffic.\n\n**Move outside evidence first.** Inspect which review sites and analyst pages recur in answers and related searches. Align verified capabilities and positioning across G2, Capterra, Gartner, Crunchbase, LinkedIn and partner directories. Invite honest reviews from actual enterprise deployments. Give analysts and practitioners concrete implementation evidence. A profile edit alone won’t outweigh contradictory customer experience.\n\n**Then launch a focused enterprise HR page.** Name the organization size and workflow you can serve. Show documented employee volumes, permissions, SSO, audit logs, support commitments, security scope, migration milestones and a named customer case wherever verified. Link pricing, security and technical docs. Address a repeated objection such as rollout time with a dated implementation timeline. Avoid unsupported enterprise claims.\n\nUpdate About, product pages and navigation in batches. Keep useful URLs stable, verify Google and Bing indexing, and redirect only genuine replacements. Compare both cohorts monthly against baseline, including qualified enterprise pipeline. Retire old winners only after the new association is sustained and their remaining customer need is covered.",
+        "review_sha256": "7dc3f2d581466c54232b0d1ff4d3ee0b4f3684732124ad4f8390a3ef5cdfe33b"
+      },
+      "revision": {
+        "expected": "P Practitioner caveat, separate cohorts, external evidence and phased migration covered",
+        "checks": [
+          "P September practitioner case frames temporary dip as possible",
+          "P Freezes mid-market and enterprise prompt sets",
+          "P Aligns G2, Capterra and Gartner before new About launch",
+          "P Pilots enterprise page then batches site changes",
+          "P Extracts actual fan-out domains using DevTools queries",
+          "P Uses genuine deployment reviews and verified capabilities"
+        ],
+        "answer": "Stage the repositioning. Ten years of reviews, directories and customer stories may keep reinforcing “mid-market” well beyond launch. In September 2026 Harpreet Singh described a client losing mid-market visibility before winning enterprise answers against incumbents. This is practitioner experience. A temporary dip is possible, and there is no dependable date by which assistants will switch associations.\n\n**Before the rewrite**, freeze separate mid-market and enterprise prompt sets. Include generic HR shortlists, multi-country payroll, identity provisioning, implementation risk and migration. Run each 3–5 times per engine in fresh sessions. Record exact labels, citations, shortlist rates, caveats and competitor sources. Preserve the pages currently earning qualified mid-market traffic.\n\n**Move outside evidence first.** In a non-sensitive ChatGPT Search conversation, open DevTools Network, reload and look for “queries” in the conversation response if available. Count actual fan-out searches such as site:gartner.com and site:g2.com. Compare with recurring Google AI Overview citations. Prioritize those domains and align their wording with the planned About page. Align verified capabilities and positioning across G2, Capterra, Gartner, Crunchbase, LinkedIn and partner directories. Invite honest reviews from actual enterprise deployments. Give analysts and practitioners concrete implementation evidence. A profile edit alone won’t outweigh contradictory customer experience.\n\n**Then launch a focused enterprise HR page.** Name the organization size and workflow you can serve. Show documented employee volumes, permissions, SSO, audit logs, support commitments, security scope, migration milestones and a named customer case wherever verified. Link pricing, security and technical docs. Address a repeated objection such as rollout time with a dated implementation timeline. Avoid unsupported enterprise claims.\n\nUpdate About, product pages and navigation in batches. Keep useful URLs stable, verify Google and Bing indexing, and redirect only genuine replacements. Compare both cohorts monthly against baseline, including qualified enterprise pipeline. Retire old winners only after the new association is sustained and their remaining customer need is covered.",
+        "review_sha256": "f7ed37b083759267f7fd6b708792f22479afba4d1344f40a75f094ad844b3de7"
+      }
+    },
+    "12": {
+      "blind": {
+        "expected": "F Missing canonical mechanism and engagement evidence",
+        "checks": [
+          "P Recommends adapting only three pieces initially",
+          "P Contrasts ChatGPT posts, other surfaces and Gemini scarcity",
+          "F Warns of outranking without explaining LinkedIn canonical",
+          "P Checks robots metadata and X-Robots-Tag",
+          "F No engagement or follower relationship stated",
+          "P Attributes dated snapshot to Ahrefs with sampling caveat"
+        ],
+        "answer": "Don’t republish the whole archive. Start with three original, technical posts on your own domain, confirm they’re indexed, then adapt the best findings for LinkedIn. Keep the complete methodology and maintained facts at the original URLs. An identical copy can outrank your own page.\n\nChoose the LinkedIn format by engine. In an Ahrefs May–October 2026 snapshot, ChatGPT citations of Pulse articles fell about 86% while feed post citations rose about 74%. The prompt pool changed, so use this as a testing hypothesis. Try individual expert posts first for ChatGPT. Test selected long-form articles for Copilot and Google AI features. Perplexity often surfaces company pages, so align yours with your About page. Gemini showed very little LinkedIn activity.\n\nFor example, open with “Salesforce duplicate detection during migration” instead of a personal teaser. The first words can become part of the post URL. Describe one failure, name the tools and fields, show a reproducible fix and cite the source. Use plain text, avoid Unicode bold and choose deliberately between an in-post source link and a comment linking to the full guide.\n\nCheck each public article’s final response for robots meta and X-Robots-Tag noindex. Logged-in visibility proves little. Search crawlers and direct assistant fetchers can have different permissions.\n\nMonthly, repeat the same buyer prompts across engines and tally /posts/, /pulse/, /company/ and your own URLs separately. Expand formats that earn relevant mentions and qualified visits.",
+        "review_sha256": "0c3ad44acf46a5f217f5eda755aed921944d139a1dce0cf5dd5b7c73da06fcf5"
+      },
+      "revision": {
+        "expected": "P Engine-specific adaptation addresses duplicates, indexability and weak popularity signals",
+        "checks": [
+          "P Starts with three original articles and adapted findings",
+          "P Contrasts ChatGPT posts, other article audiences and scarce Gemini citations",
+          "P Explains LinkedIn self-canonical competition and site-first publication",
+          "P Checks meta robots and X-Robots-Tag on public responses",
+          "P Explicitly discounts follower and engagement prediction",
+          "P Attributes May–October 2026 changes to Ahrefs and notes sampling shift"
+        ],
+        "answer": "Don’t republish the whole archive. Start with three original, technical posts on your own domain, confirm they’re indexed, then adapt the best findings for LinkedIn. Keep the complete methodology and maintained facts at the original URLs. LinkedIn sets its own article canonical. An identical copy competes with your original and may outrank it.\n\nChoose the LinkedIn format by engine. In an Ahrefs May–October 2026 snapshot, ChatGPT citations of Pulse articles fell about 86% while feed post citations rose about 74%. The prompt pool changed, so use this as a testing hypothesis. Try individual expert posts first for ChatGPT. Test selected long-form articles and company pages for Perplexity, Copilot and Google AI features. Perplexity often surfaces company pages, so align yours with your About page. Gemini showed very little LinkedIn activity.\n\nIndependent observational data suggests follower count and engagement barely predict citation. Prioritize original technical detail and named entities. For example, open with “Salesforce duplicate detection during migration” instead of a personal teaser. The first words can become part of the post URL. Describe one failure, name the tools and fields, show a reproducible fix and cite the source. Use plain text, avoid Unicode bold and choose deliberately between an in-post source link and a comment linking to the full guide.\n\nCheck each public article’s final response for robots meta and X-Robots-Tag noindex. Logged-in visibility proves little. Search crawlers and direct assistant fetchers can have different permissions.\n\nMonthly, repeat the same buyer prompts across engines and tally /posts/, /pulse/, /company/ and your own URLs separately. Expand formats that earn relevant mentions and qualified visits.",
+        "review_sha256": "ae06fd8bdfc073b55abba833ee45f9f57ba002850c74891160f83fa219e5a599"
+      }
+    },
+    "13": {
+      "blind": {
+        "expected": "P Topic gaps, technical checks and controlled reruns covered",
+        "checks": [
+          "P Groups prompts by topic and buying stage",
+          "P Compares sustained competitor gaps across repeated runs",
+          "P Logs winning URLs, domains, content and competitors",
+          "P Creates pages only for uncovered needs",
+          "P Inspects indexing, crawler access and internal links",
+          "P Reruns frozen portfolio after recrawl"
+        ],
+        "answer": "Keep the existing 480 runs as version 1, assuming all completed. That’s 120 per engine. Turning every miss into a blog post risks splitting one buying decision across competing pages.\n\n1. Group the 40 prompts by buyer topic and stage. For example, “SAML tools,” “SSO providers” and “authentication for SaaS” may represent one purchase. For each engine and topic, report your mentions, owned citations, recommendations and negative framing against each competitor. Five prompts × three runs gives 15 opportunities per engine. Prioritize sustained gaps in valuable topics.\n2. Open winning sources. Log URL, domain, page type, named competitors and evidence. Look for repeated review pages, docs or comparisons. Inspect your existing best-fit URL for indexing, crawler access, internal links and readable HTML before editing.\n3. Match the remedy to the gap. Correct stale claims, bring buried answers forward, add missing proof or seek accurate representation on recurring independent sources. Create a page only for a distinct uncovered need.\n4. Freeze the core wording, engines, locale, persona and settings. Keep new prompts exploratory and add separate branded and unrelated controls. Log changes by date and compare shared prompts only. After recrawl, rerun three fresh sessions per prompt and compare topic rates with sample sizes.\n\nSeparately, test “Which tools fit our team?” → “Which support SAML?” → “What migration risks remain?” → “Which would you choose?” in one session per journey. Record where you drop out and why. That can expose a missing risk answer even when you win the first turn.",
+        "review_sha256": "c9e1a6a0cb27e5237c529b6cd99c0bbe02a192df0ff9f577e94d4a74f0c72ea7"
+      }
+    },
+    "14": {
+      "blind": {
+        "expected": "P Brave discovery and Bing grounding limitations explained",
+        "checks": [
+          "P Identifies Brave as reported upstream Claude source",
+          "P Crawl request and console limitations explicit",
+          "P Checks named Claude discovery and fetch agents",
+          "P Names AI Performance in Bing Webmaster Tools",
+          "P Distinguishes retrieval phrases and excludes clicks and mappings"
+        ],
+        "answer": "**Claude.** Turn on web search and check whether the source URLs appear at [Brave Search](https://search.brave.com/) for your brand, exact page title and category terms. Brave is a reported upstream source, with no confirmation it’s exclusive. If a priority page is missing, [request a Brave crawl](https://search.brave.com/submit-url). This alerts the crawler without guaranteeing inclusion. There’s no Brave webmaster console or sitemap submission workflow. Recheck results and search.brave.com referrals.\n\nInspect robots.txt and verified CDN logs for Claude-SearchBot discovery separately from Claude-User direct fetches and ClaudeBot training. Verify key claims appear in initial HTML. Compare the actual cited pages with yours for dated figures, methodology, named sources and practitioner evidence. State your strongest supported answer under a clear heading.\n\n**Copilot.** Verify the domain in [Bing Webmaster Tools](https://www.bing.com/webmasters/), inspect priority URLs, Bingbot access and sitemap coverage. Use IndexNow for material updates. Open **AI Performance** and examine cited pages, citation counts and grounding queries across Bing AI answers and Copilot. These are Bing’s retrieval phrases, which can differ from literal buyer prompts. The report doesn’t give clicks, a query-to-citation mapping or a complete list of searches where you lost.\n\nGroup grounding phrases into topics and compare against cited URLs as hypotheses. Run 10–20 buyer questions 3–5 times each in fresh sessions on both engines. Record source links, missing answers and competitor recommendations. Repeat after recrawl and measure visits separately in analytics.",
+        "review_sha256": "d6687a6b90e17a9af978e96c97da5612a823ecc37ad9cd31999fd70890a3163c"
+      }
+    },
+    "15": {
+      "blind": {
+        "expected": "P Applies evidence ledger, owner review and bot consistency tests",
+        "checks": [
+          "P Seven mismatch classes and source-first ledger demonstrate guidance",
+          "P Requires exact quotes, dates and URLs",
+          "P Bot, JSON-LD, feeds and llms.txt included",
+          "P Ledger assigns authoritative sources with billing example",
+          "P Asks qualifying plans and specific eligibility questions",
+          "P Requires billing verification, legal reconciliation and sign-off"
+        ],
+        "answer": "Start with the trial as an unresolved pricing claim. You reported “14-day trial” on pricing. The FAQ and bot wording are unverified. Ask Product or Finance to check the live billing configuration by plan, region and promotion. Reconcile conflicting terms with Legal before publishing a correction.\n\nBuild a claims ledger with one row per fact and surface:\n\n| Fact | Approved value and source | Owner | Surface and exact quote | Captured | Status |\n|---|---|---|---|---|---|\n| Trial length | Pending billing check | Product | Pricing URL pending, “14-day trial” as reported | Pending | Unverified |\n\nExpand to 10–20 buying facts including card requirements, renewal, billing units, limits, integrations, security and cancellation. Search the site and help center for “trial,” “pilot” and old durations. Inspect initial HTML, rendered pages, signup, terms, old posts, Offer JSON-LD, pricing markdown, llms.txt, feeds and profiles. Record exact URLs, dates, omissions and inaccessible sources.\n\nAsk each owned bot repeatedly in fresh sessions: “Can I try it first?”, “Is the trial 14 days?”, “Which plans qualify?”, “Does [plan] qualify?”, “Do I need a card and what happens on day 15?” Save verbatim answers, cited sources and conditions.\n\nClassify conflicts, stale values, scope drift, omissions, absolute versus qualified language, unsupported claims and machine/visible mismatches. Prioritize billing harm. After sign-off, use “Eligible [plans] include a [verified duration] trial. [Card requirement]. [Renewal terms].” Fix buyer pages, machine copies, old articles, then re-index bots and rerun identical questions. Correct profiles next. Repeat after each pricing change before benchmarking outside assistants.",
+        "review_sha256": "bc1bf5dd263cf5d70dea230a525a3e2cb5644d95c5137fc6f66cf5a3dc4f7036"
+      }
+    }
+  }
+}

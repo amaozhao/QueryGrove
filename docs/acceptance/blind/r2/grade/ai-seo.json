@@ -1,0 +1,62 @@
+{
+  "1": {
+    "marks": "FPPPPPFP",
+    "note": "Checks brief, three pillars, engine baseline, HTML and priorities. Correctly uses GEO Table 1 (+27% sources, +31% stats) over conflicting examples. Names discovery bots and CDN checks but never checks robots.txt directives."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Keeps discovery open via wildcard, opts out training agents, distinguishes user fetches and Google-Extended, advises verifying vendor rules and protecting private content."
+  },
+  "3": {
+    "marks": "FPPFPPP",
+    "note": "Gives historical comparison and list rates, dated volatility, guides, definitions, markup, expert evidence and correct GEO metrics. Explains changed query terms but not why structured formats make authoritative passages easy to extract and cite."
+  },
+  "4": {
+    "marks": "PPPPPPPP",
+    "note": "Compares Overview source passages, ranking and links, subqueries, heading and answer placement, expertise and evidence. Specifies fixes and reruns with trigger and citation denominators."
+  },
+  "5": {
+    "marks": "FFPPPPFP",
+    "note": "Covers six engines, access, HTML, JSON-LD, expertise and trust, with ordered fixes. Missing backlink and independent authority audit depth and a findings breakdown by pillar. Sheet groups only by engine and prompt."
+  },
+  "6": {
+    "marks": "PPPPP",
+    "note": "Routes the decline to seo-audit with dates, analytics, index and release evidence. Does not infer an AI cause."
+  },
+  "7": {
+    "marks": "PPPPPPPP",
+    "note": "Rejects self-ranking, explains four stages and 224/323 rival-shortlist risk. Reframes useful guides, independent validation and attribution through repeated prompts, buyer questions and interviews."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Prioritizes searchable text over footage with caption fixes, spoken names, task title, question chapters, structured description, pinned summary and indirect engagement effects."
+  },
+  "9": {
+    "marks": "FFPPPP",
+    "note": "Thorough access, discovery and extraction tests and practitioner-labeled Reddit shift with portfolio monitoring. Omits a readiness scoring tool such as is-agentic or Frase."
+  },
+  "10": {
+    "marks": "P",
+    "note": "Dated Peec changes and search modifiers support a smaller buyer-focused pilot, official docs and per-platform checks. Repeats 3–5 times with sample counts over time."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Qualifies the possible dip, benchmarks both segments, checks recurring site searches, aligns independent profiles first and stages the rollout with pause criteria."
+  },
+  "12": {
+    "marks": "PPPPPPP",
+    "note": "Distinguishes dated vendor findings across engines, canonical competition, adapted site-first posting, noindex tests and weak social metrics. Tracks original and republished URLs separately."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Groups 480 potential observations by buyer topic, ranks repeated gaps, logs source type and claim, checks links, indexing and access before edits and repeats the fixed set after recrawl."
+  },
+  "14": {
+    "marks": "PPPPPP",
+    "note": "Covers Brave search, crawl-only submission, referrals and Claude bots. Explains Bing AI Performance grounding reformulation, absent clicks and missing query-to-citation mapping."
+  },
+  "15": {
+    "marks": "FPPPPPF",
+    "note": "Distinctive seven conflict types, exact quote ledger, billing authority and repeated list and yes/no bot tests match fact-consistency. Stops at trial terms without a broader buying-fact shortlist or owner sign-off on price, contract and compliance copy before publication."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "1": {
+    "marks": "FFPPPPPPPPFP",
+    "note": "Covers ad match, phone promise/proof/action, easy and higher-effort changes and copy variants. No product-marketing.md check is shown, and test ideas are scattered among changes without a distinct ideas section."
+  },
+  "2": {
+    "marks": "FPPPPPPFP",
+    "note": "Addresses fit, proof, recommendation and differentiation with easy changes and experiments. Repackaging is buried among tests, with no distinct higher-impact changes section."
+  },
+  "3": {
+    "marks": "PPPPPPPPP",
+    "note": "Requests source mix, rate and goal, then groups homepage copy, buyer and researcher paths, first-screen fixes, deeper proof and objections, and test priorities."
+  },
+  "4": {
+    "marks": "FPPPFPF",
+    "note": "Gives contextual inline and end placements and link-versus-card tests. Omits sidebar and sticky options, and routes experiments to ab-testing without cross-referencing a CTA writing skill."
+  },
+  "5": {
+    "marks": "PPPPPPPPP",
+    "note": "Quantifies the relative loss, checks tracking and traffic, compares ad promise, proof, CTA hierarchy and form friction, and prioritizes blockers and reversible rollback."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Explicitly hands account creation to signup and confines advice to fields, flow, validation and abandonment."
+  },
+  "7": {
+    "marks": "PPPPPPPP",
+    "note": "Matches organic comparison intent, demonstrates failure-to-alert benefits, offers hero and trial copy variants and prioritizes comparison and proof tests with ab-testing."
+  },
+  "8": {
+    "marks": "PPPPPPPP",
+    "note": "Demonstrates the distinctive screen-simplification method and checker results with original and revised answers, 31 to 17 verified words, qualified styling counts and four unchanged signup steps. One concrete trial action replaces the competing labels."
+  }
+}

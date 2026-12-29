@@ -1,0 +1,4 @@
+interface:
+  display_name: "QueryGrove · 网站 SEO 优化"
+  short_description: "从零流量研究到全站审计、页面优化、文章制作、CMS 核验与效果复盘"
+  default_prompt: "用 $querygrove 分析我的网站，结合近期需求、页面与可用的搜索数据，找出最值得先处理的内容和技术问题，给出可验证的改进建议。"

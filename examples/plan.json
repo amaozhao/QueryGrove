@@ -1,0 +1,10 @@
+{
+  "week":"2026-11-02", "zone":"America/Los_Angeles", "owner":"editor", "minutes":360,
+  "committed":[{"id":"existing","minutes":120,"status":"done"}],
+  "candidates":[
+    {"site":"learn.example","id":"guide","weight":4,"target":"/lessons/first/","decision":"article","priority":80,"topicScore":76,"accepted":true,"brief":"B1","article_checks":{"status":"eligible"}},
+    {"site":"studio.example","id":"booking","weight":3,"target":"/availability/","decision":"refresh","priority":78,"topicScore":69,"accepted":true,"brief":"B2"},
+    {"site":"docs.example","id":"import","weight":2,"target":"/help/","decision":"section","priority":89,"topicScore":81,"accepted":true,"brief":"B3"},
+    {"site":"reader.example","id":"editions","weight":1,"target":"/editions/","decision":"refresh","priority":76,"topicScore":70,"accepted":true,"brief":"B4"}
+  ]
+}

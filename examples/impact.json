@@ -1,0 +1,32 @@
+{
+  "site": "books.example",
+  "property": "sc-domain:books.example",
+  "as_of": "2026-12-27",
+  "final_through": "2026-12-25",
+  "country": "SG",
+  "device": "mobile",
+  "changes": [
+    {
+      "id": "guide-v2",
+      "url": "https://books.example/reading-guide/",
+      "kind": "update",
+      "status": "live",
+      "effective_at": "2026-11-02T07:30:00+08:00",
+      "proof": "Demo public version V2",
+      "windows": {
+        "before": {
+          "start": "2026-10-04", "end": "2026-10-31",
+          "complete": true, "impressions": 200, "clicks": 10, "position": 16
+        },
+        "after": {
+          "start": "2026-11-02", "end": "2026-11-29",
+          "complete": true, "impressions": 250, "clicks": 20, "position": 12
+        }
+      },
+      "events": [
+        {"period":"after","source":"ga4","zone":"Asia/Singapore","channel":"Organic Search","name":"sample_open","count":7,"confirmed":true},
+        {"period":"after","source":"manual","zone":"Asia/Singapore","name":"completed_reading","count":2,"confirmed":true}
+      ]
+    }
+  ]
+}

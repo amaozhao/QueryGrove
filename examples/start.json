@@ -1,0 +1,18 @@
+{
+  "site": "racks.example", "language": "en", "country": "GB", "device": "UNKNOWN", "as_of": "2026-12-05",
+  "roots": [
+    {"term": "sample vial rack", "lenses": ["sourcing", "fit"], "uses": ["shallow drawers"], "refs": ["P1"]},
+    {"term": "vial rack label", "lenses": ["replacement"], "refs": ["P1"]}
+  ],
+  "records": [
+    {"id": "P1", "kind": "site", "reference": "Product sheet A", "summary": "可提供两种高度的样品架"},
+    {"id": "Q1", "kind": "inquiry", "task": "drawer", "reference": "Sample-01", "summary": "如何核对插入带盖样品瓶后的实际高度？", "country": "GB", "date": "2026-12-01", "verified": true},
+    {"id": "V1", "kind": "vendor", "url": "https://supplier.example/racks/", "summary": "有单独的架体尺寸表"}
+  ],
+  "tasks": [{
+    "task": "drawer", "root": "sample vial rack", "refs": ["P1", "Q1", "V1"],
+    "need": "判断装满瓶子后能否关闭抽屉", "coverage": "partial", "proof": "原品类页仅列空架高度",
+    "queries": ["vial rack height with capped vials", "how to measure drawer clearance for a vial rack"],
+    "next": "向产品负责人核对实测图，优先在尺寸表下方补一节"
+  }]
+}

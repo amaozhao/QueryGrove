@@ -1,0 +1,54 @@
+{
+  "1": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Checks the brief and requests goals, queries, releases, rivals and Search Console exports. Summary and prioritized issue/impact/evidence/fix table cover crawl through authority, XML, on-page checks and rendered-schema limitations."
+  },
+  "2": {
+    "marks": "PPPPPPPPP",
+    "note": "Investigates intent and competing URLs, compares the top three with title, H1, path, depth and proof, and prioritizes crawl, canonical and link fixes."
+  },
+  "3": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Urgent migration triage covers old-to-new permanent redirects, loops, soft 404s, staging controls, canonicals, metadata, links, submitted XML and Page Indexing, with multiweek monitoring."
+  },
+  "4": {
+    "marks": "PPPPPPPPPP",
+    "note": "Impact-rated catalog plan covers filter permutations, crawl share, session IDs, paginated links, supplier duplicates, thin taxonomy, stock changes and rendered Product validation."
+  },
+  "5": {
+    "marks": "PPPPPPPPPPP",
+    "note": "Cohorts by age and theme, alternating URLs, hub links, author evidence and per-post targeting feed a prioritized process for stale or incomplete answers."
+  },
+  "6": {
+    "marks": "PPPPPPPPP",
+    "note": "Verifies branch eligibility and NAP records, prioritizes profile and contact fixes, and scopes unique branch pages, crawl checks and address-safe Plumber markup with a rendering caveat."
+  },
+  "7": {
+    "marks": "PPPPPPPPP",
+    "note": "Flags 5–6 seconds as serious friction without equating load time to LCP. Covers mobile field thresholds, ranking impact, four diagnostic tools and prioritized server, cache, asset and interaction fixes."
+  },
+  "8": {
+    "marks": "PPPPP",
+    "note": "Routes implementation to schema without an audit. Correctly flags Google FAQ rich-result retirement on May 7, 2026 per the guide, superseding the optional benefit example."
+  },
+  "9": {
+    "marks": "PPPPPPPP",
+    "note": "Uses competing-URL and top-three checks before edits, isolates pricing title and description, targets near winners with answer and link fixes, and sets baseline, 3–4 week interval and two-round stop."
+  },
+  "10": {
+    "marks": "PPPPPP",
+    "note": "Permits a shared preferred German canonical with reciprocal alternate signals, protects distinct French and page-two URLs and warns consolidation can still occur."
+  },
+  "11": {
+    "marks": "PPPPPPP",
+    "note": "Gives one private service-area base, wrong-phone correction first, an honest review draft, address-free markup limits and distance-aware measurement without promises."
+  },
+  "12": {
+    "marks": "PPPPP",
+    "note": "Provides concise Bristol shop copy with supplied hours and conditional same-day repairs. The separate editorial note adds no requirements or unsupported profile claims."
+  },
+  "13": {
+    "marks": "PPPPPPP",
+    "note": "Prioritizes the moved profile and protects the second branch, identifies missing profile/page evidence, requires rendered validation, rejects the discontinued Q&A API and checks routing and qualified bookings."
+  }
+}

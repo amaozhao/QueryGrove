@@ -1,0 +1,38 @@
+{
+  "1": {
+    "marks": "PPPPPPPP",
+    "note": "Checks for the brief, supplies a parseable three-node graph with logo, profiles and publisher IDs, then names both validators."
+  },
+  "2": {
+    "marks": "PPPPPPP",
+    "note": "Factual correction accepted per schema guide line 72. Google retired FAQ results May 7, 2026. Includes two nested examples, objective visible answers and vocabulary validation."
+  },
+  "3": {
+    "marks": "PPPPPPP",
+    "note": "Reusable BlogPosting graph includes the Person URL, dates, image, Organization and breadcrumb trail with CMS field binding."
+  },
+  "4": {
+    "marks": "PPPPPPP",
+    "note": "Product graph includes brand, SKU, complete Offer, optional individual and aggregate reviews, navigation and the search benefits of visible offer data."
+  },
+  "5": {
+    "marks": "PPPPPPP",
+    "note": "Compares rendered and source delivery, checks nesting in both validators, distinguishes required errors from warnings and checks enhancements versus actual display."
+  },
+  "6": {
+    "marks": "PPPP",
+    "note": "Routes redesign losses to seo-audit with migration and crawl evidence and confines schema work to markup regressions."
+  },
+  "7": {
+    "marks": "PPPPPP",
+    "note": "Links official Next.js guidance, replaces every less-than after serialization and checks parsed text equality and the script boundary."
+  },
+  "8": {
+    "marks": "PPPPPPPP",
+    "note": "Cites retirement first, excludes old exceptions and explains absent reports. Requests all real pairs for another consumer and clearly labels the two examples illustrative only."
+  },
+  "9": {
+    "marks": "PPPPP",
+    "note": "Cites both Google retirements, preserves site identity and other markup and uses vocabulary validation independently of feature support."
+  }
+}
